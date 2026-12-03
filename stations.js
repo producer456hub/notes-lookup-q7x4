@@ -574,7 +574,7 @@ window.STATIONS = [
    {
     "k": "interpret",
     "q": "From the glucose data, who is lactase persistent and who is not? Support your answer with numbers and explain the mechanism.",
-    "a": "Persistent: Peter (97 → 154), Sarah (108 → 141) and Michael (94 → 143); their glucose rose 30–55 mg/dL. Nonpersistent: Rachel (96 → about 105), Katherine (95 → 102) and Arthur (97 → 83); little or no rise. Mechanism: lactase on the small-intestine brush border splits lactose into glucose and galactose, which are absorbed and raise blood glucose. Without lactase, lactose is not absorbed, so glucose stays flat; the lactose passes to the large intestine, where bacteria ferment it to gases and acids, causing bloating, gas and diarrhea.",
+    "a": "Persistent: Peter (97 → 154), Sarah (108 → 141) and Michael (94 → 143); their glucose rose 33–57 mg/dL. Nonpersistent: Rachel (96 → about 105), Katherine (95 → 102) and Arthur (97 → 83); little or no rise. Mechanism: lactase on the small-intestine brush border splits lactose into glucose and galactose, which are absorbed and raise blood glucose. Without lactase, lactose is not absorbed, so glucose stays flat; the lactose passes to the large intestine, where bacteria ferment it to gases and acids, causing bloating, gas and diarrhea.",
     "pts": [
      "Peter, Sarah, Michael persistent (large rise)",
      "Rachel, Katherine, Arthur nonpersistent (flat)",
@@ -867,7 +867,7 @@ window.STATIONS = [
    {
     "k": "interpret",
     "q": "For each of the six tubes, predict whether digestion occurs and explain why.",
-    "a": "1s: yes. Salivary amylase digests starch to sugar at pH 7. 1e: no. Amylase does not act on protein. 2s: no. Pepsin does not act on starch, and amylase is inactive at pH 2. 2e: yes. Pepsin digests protein at pH 2. 3s: yes. Pancreatic amylase digests starch at pH 7–8. 3e: yes. Trypsin digests protein at pH 7–8. Each enzyme is specific for one substrate and works only near its optimal pH.",
+    "a": "1s: yes. Salivary amylase digests starch to sugar at pH 7. 1e: no. Amylase does not act on protein. 2s: no. The tube holds pepsin, which does not act on starch (wrong substrate), so Benedict stays blue. 2e: yes. Pepsin digests protein at pH 2. 3s: yes. Pancreatic amylase digests starch at pH 7–8. 3e: yes. Trypsin digests protein at pH 7–8. Each enzyme is specific for one substrate and works only near its optimal pH.",
     "pts": [
      "1s digests, 1e does not",
      "2s does not, 2e digests",
