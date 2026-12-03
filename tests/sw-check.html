@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><title>offline cache check</title>
+<!-- Opens search.html, waits, then counts what the service worker saved for offline use. -->
+<pre id="o">run</pre>
+<iframe src="../index.html" style="width:390px;height:400px"></iframe>
+<script>
+var t0 = Date.now();
+(function poll() {
+  caches.keys().then(async function (keys) {
+    var n = 0; for (var k of keys) n += (await (await caches.open(k)).keys()).length;
+    var reg = await navigator.serviceWorker.getRegistration('../');
+    var s = 'after ' + Math.round((Date.now() - t0) / 1000) + 's: caches ' + keys.join(',') + ' files ' + n + ' sw ' + (reg ? (reg.active ? 'active' : 'installing') : 'none');
+    document.getElementById('o').textContent = s;
+    if (n < 85 && Date.now() - t0 < 25000) setTimeout(poll, 500);
+    else document.title = 'done';
+  });
+})();
+</script>

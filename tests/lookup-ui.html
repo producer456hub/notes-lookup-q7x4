@@ -1,0 +1,71 @@
+<!doctype html><meta charset="utf-8"><title>Lookup UI check</title>
+<!-- Clicks through the main flows of search.html and prints what each step showed. -->
+<pre id="o">run</pre>
+<iframe id="f" src="../index.html" style="width:390px;height:800px"></iframe>
+<script>
+var out = [], f = document.getElementById('f');
+function log(s) { out.push(s); document.getElementById('o').textContent = out.join('\n'); }
+function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+(async function () {
+  var w, d, i = 0;
+  while (!(w = f.contentWindow) || !w.LOOKUP) { await wait(50); if (++i > 200) return log('TIMEOUT'); }
+  d = w.document;
+  var q = function (s) { return d.querySelector(s); }, qa = function (s) { return d.querySelectorAll(s); };
+  var errs = []; w.addEventListener('error', function (e) { errs.push(e.message); });
+  function vis(id) { return !d.getElementById(id).hidden; }
+  log('start visible: ' + vis('start') + ', what buttons: ' + qa('#what button').length + ', quick rows: ' + qa('.qrow').length + ', groups: ' + qa('.qgroup').length);
+  log('quick group labels/labs: ' + Array.from(qa('.qgroup')).map(function (g) { var b = g.querySelector('.qrow'); return g.querySelector('.label').textContent + '=' + (b && b.dataset.lab); }).join(' | '));
+  // preset: microscope slide → picture grid
+  q('#what button[data-what="0"]').click(); await wait(50);
+  log('\n[Microscope slide] status: ' + q('#status').textContent + ' | tiles: ' + qa('#results .tile').length + ' | first: ' + (q('#results .tile span') || {}).textContent);
+  q('#unpreset').click(); await wait(50);
+  log('after clear preset start visible: ' + vis('start'));
+  // quick row: crystals (urinalysis)
+  var row = Array.from(qa('.qrow')).find(function (b) { return /^Crystals, casts/.test(b.textContent); });
+  row.click(); await wait(50);
+  log('\n[Quick row crystals] status: ' + q('#status').textContent + ' | top: ' + Array.from(qa('#results .res .rh')).slice(0, 4).map(function (e) { return e.textContent.slice(0, 50); }).join(' / '));
+  q('#unpreset').click(); await wait(50);
+  // typed search + lab filter
+  var inp = q('#q'); inp.value = 'cortex'; inp.dispatchEvent(new w.Event('input')); await wait(250);
+  log('\n[cortex, all labs] ' + q('#status').textContent);
+  q('#labs button[data-lab="6"]').click(); await wait(50);
+  log('[cortex, urinary] ' + q('#status').textContent + ' | top: ' + Array.from(qa('#results .res .rh')).slice(0, 3).map(function (e) { return e.textContent.slice(0, 50); }).join(' / '));
+  q('#kinds button[data-kind="gloss"]').click(); await wait(50);
+  log('[cortex, urinary, glossary] ' + q('#status').textContent);
+  // open first result, then go back
+  q('#kinds button[data-kind="all"]').click(); await wait(50);
+  var first = q('#results .res'); var title = first.querySelector('.rh').textContent;
+  first.click(); await wait(100);
+  log('\n[open] detail visible: ' + vis('detail') + ' | crumb: ' + q('#dcrumb').textContent + ' | marks: ' + qa('#dbody mark').length + ' | related: ' + qa('#dbody .label.rel ~ .res').length + ' | hash: ' + w.location.hash);
+  // related link → second detail → back twice
+  var rel = q('#dbody .label.rel ~ .res'); if (rel) { rel.click(); await wait(100); log('[related] crumb: ' + q('#dcrumb').textContent); }
+  w.history.back(); await wait(150);
+  log('[back 1] detail visible: ' + vis('detail'));
+  w.history.back(); await wait(150);
+  log('[back 2] detail visible: ' + vis('detail') + ' | query kept: ' + q('#q').value + ' | results: ' + q('#status').textContent);
+  // picture detail
+  q('#labs button[data-lab="-1"]').click(); inp.value = 'tooth'; inp.dispatchEvent(new w.Event('input')); await wait(250);
+  q('#results .tile').click(); await wait(100);
+  log('\n[picture] img: ' + (q('#dbody figure.big img') || {}).getAttribute('src') + ' | homes: ' + qa('#dbody .res').length);
+  q('#back').click(); await wait(150);
+  // binder link inside cheat sheet
+  w.LOOKUP.cards.some(function (c) { return c.kind === 'cheat' && c.id === 'cheat:gen-1'; }) && log('pin target exists');
+  q('.pins button').click(); await wait(100);
+  log('[pin graph checklist] ' + q('#dbody').textContent.replace(/\s+/g, ' ').slice(0, 120));
+  q('#back').click(); await wait(150);
+  // practice toggle off
+  var pr = q('#practice'); pr.checked = false; pr.dispatchEvent(new w.Event('change')); await wait(50);
+  inp.value = 'levothyroxine'; inp.dispatchEvent(new w.Event('input')); await wait(250);
+  log('\n[practice off, levothyroxine] ' + q('#status').textContent + ' | kinds: ' + Array.from(qa('#results .rk span:not(.dot)')).map(function (e) { return e.textContent; }).join(','));
+  pr.checked = true; pr.dispatchEvent(new w.Event('change'));
+  // offline cache
+  try {
+    var reg = await w.navigator.serviceWorker.ready;
+    await wait(3000);
+    var keys = await w.caches.keys(), n = 0;
+    for (var k of keys) n += (await (await w.caches.open(k)).keys()).length;
+    log('\n[service worker] active: ' + !!reg.active + ' | caches: ' + keys.join(',') + ' | files cached: ' + n);
+  } catch (e) { log('sw error ' + e); }
+  log('\nJS errors: ' + (errs.length ? errs.join(' ; ') : 'none'));
+})();
+</script>

@@ -1,0 +1,31 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Lookup check</title>
+<!-- Loads search.html in a frame and prints the top results for sample station queries.
+     Run: msedge --headless --dump-dom --virtual-time-budget=15000 http://localhost:8765/tests/lookup-check.html -->
+<pre id="out">running</pre>
+<iframe id="f" src="../index.html" style="width:400px;height:800px"></iframe>
+<script>
+var QUERIES = ['glomerulus', 'glomerlus', 'ADH', 'vasopressin', 'calcium oxalate', 'crystals', 'thyroid slide', 'villi',
+  'zona fasciculata', 'benedict', 'lymph node', 'thoracic duct', 'specific gravity', 'egg mass hypertonic',
+  'phenol red', 'hydrogen breath', 'blastocyst', 'cortical reaction', 'levothyroxine', 'gerd', 'kidney stone',
+  'teeth', 'red blood cell', 'pee', 'carbon dioxide breathing', 'sperm pathway', 'jaundice', 'aldosterone', 'enamel dentin'];
+var f = document.getElementById('f');
+var tries = 0;
+(function wait() {
+  var w = f.contentWindow;
+  if (!w || !w.LOOKUP) { if (++tries < 200) return setTimeout(wait, 50); document.getElementById('out').textContent = 'TIMEOUT ' + (w && w.document.getElementById('status') && w.document.getElementById('status').textContent); return; }
+  var L = w.LOOKUP, kinds = {};
+  L.cards.forEach(function (c) { kinds[c.kind] = (kinds[c.kind] || 0) + 1; });
+  var out = ['cards ' + L.cards.length + ' build ' + L.ms + 'ms ' + JSON.stringify(kinds)];
+  QUERIES.forEach(function (q) {
+    var t0 = performance.now();
+    var r = L.search(q, false, function (c) { return c.kind !== 'quick'; });
+    out.push('\n## ' + q + '  (' + r.list.length + ' hits, ' + Math.round(performance.now() - t0) + 'ms' + (r.partial ? ', partial' : '') + ')');
+    r.list.slice(0, 5).forEach(function (c) { out.push('  [' + c.kind + '] ' + c.title.slice(0, 100) + '  — ' + (c.sub || '').slice(0, 60)); });
+  });
+  var errs = w.document.getElementById('status').textContent;
+  out.push('\nstatus: ' + errs);
+  document.getElementById('out').textContent = out.join('\n');
+})();
+</script>
