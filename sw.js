@@ -1,6 +1,6 @@
 /* Offline cache for the whole site. Serves the saved copy first, then refreshes it in the background.
    Bump VERSION whenever files change, are added or renamed. */
-var VERSION = 'lookup-v1';
+var VERSION = 'lookup-v2';
 var FILES = [
   "./",
   "CREDITS.md",

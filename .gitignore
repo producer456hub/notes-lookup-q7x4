@@ -1,0 +1,7 @@
+ios/www/
+ios/build/
+ios/Payload/
+ios/*.xcodeproj/
+ios/*.ipa
+ios/Info.plist
+ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png

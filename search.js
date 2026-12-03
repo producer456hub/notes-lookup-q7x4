@@ -829,6 +829,7 @@
   // ---------- offline ----------
   function netStatus() {
     var el = $('net');
+    if (location.protocol === 'app:') { el.textContent = 'BUILT-IN NOTES ✓'; return; }
     var saved = localStorage.getItem('lookup.saved') === '1';
     el.textContent = navigator.onLine ? (saved ? 'SAVED OFFLINE ✓' : 'ONLINE') : (saved ? 'OFFLINE · SAVED COPY' : 'OFFLINE');
   }
