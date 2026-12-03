@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 rm -rf www build Payload StationLookup.ipa
 mkdir -p www
-cp -R ../index.html ../binder.html ../search.js ../search.css ../styles.css ../labs.js ../stations.js ../questions.js ../CREDITS.md ../img ../figs ../icons www/
+cp -R ../index.html ../binder.html ../packet.html ../search.js ../search.css ../styles.css ../labs.js ../stations.js ../questions.js ../CREDITS.md ../img ../figs ../icons www/
 sips -z 1024 1024 ../icons/icon-512.png --out Assets.xcassets/AppIcon.appiconset/icon-1024.png >/dev/null
 command -v xcodegen >/dev/null || brew install xcodegen
 xcodegen generate --quiet

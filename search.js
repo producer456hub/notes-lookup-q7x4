@@ -13,13 +13,13 @@
 
   var KIND = {
     gloss: 'Glossary', cheat: 'Cheat sheet', ans: 'Your worksheet', sheet: 'Worksheet page',
-    pic: 'Picture', station: 'Practice station', mcq: 'Multiple choice', quick: 'Quick-find'
+    pic: 'Picture', station: 'Practice station', mcq: 'Multiple choice', quick: 'Quick-find', packet: 'Exam packet'
   };
-  var PRIOR = { gloss: 1.25, cheat: 1.2, ans: 1.1, sheet: 0.55, pic: 0.9, station: 0.85, mcq: 0.75, quick: 1 };
+  var PRIOR = { gloss: 1.25, cheat: 1.2, packet: 1.2, ans: 1.1, sheet: 0.55, pic: 0.9, station: 0.85, mcq: 0.75, quick: 1 };
   var KIND_FILTERS = [
     ['all', 'Everything', null],
     ['ans', 'My answers', ['ans', 'sheet']],
-    ['cheat', 'Cheat sheet', ['cheat']],
+    ['cheat', 'Cheat sheets', ['cheat', 'packet']],
     ['gloss', 'Glossary', ['gloss']],
     ['pic', 'Pictures', ['pic']],
     ['practice', 'Practice', ['station', 'mcq']]
@@ -133,7 +133,7 @@
       if (n.nodeType !== 1) return;
       if (skip && n.matches && n.matches(skip)) return;
       if (n.tagName === 'IMG') { out.push(' ' + (n.getAttribute('alt') || '') + ' '); return; }
-      var b = BLOCK.test(n.tagName);
+      var b = BLOCK.test(n.tagName) || n.tagName === 'text' || n.tagName === 'tspan';
       if (b) out.push(' ');
       for (var c = n.firstChild; c; c = c.nextSibling) walk(c);
       if (b) out.push(' ');
@@ -277,6 +277,49 @@
     // quick-find plan
     var plan = doc.querySelector('#quick .plan');
     if (plan) add({ id: 'quick:plan', kind: 'quick', title: '15 minutes per station', sub: 'Quick-find', labs: [], body: textOf(plan), el: plan, noIndex: true });
+  }
+
+  // Exam packet: one card per topic heading (h2 and everything after it up to the next h2), plus its key terms.
+  function buildFromPacket(doc) {
+    var n = 0;
+    doc.querySelectorAll('section.page').forEach(function (page) {
+      var h1 = page.querySelector('.band h1'), pageTitle = h1 ? textOf(h1) : 'Exam packet';
+      var m = /\bc(\d)\b/.exec(page.className), num = m ? +m[1] : 0;
+      var pageLabs = num >= 1 && num <= 9 ? [num - 1] : [];
+      if (page.classList.contains('tz')) {
+        page.querySelectorAll('.glos p').forEach(function (p) {
+          var b = p.querySelector('b');
+          if (!b) return;
+          var term = textOf(b);
+          var def = textOf(p).slice(term.length).replace(/^\s*:\s*/, '').replace(/[\s\d,]+$/, '');
+          var slug = fold(term).replace(/[^a-z0-9]+/g, '-');
+          var twin = byId['gloss:' + slug];
+          add({
+            id: 'pgloss:' + slug, kind: 'gloss', title: term, sub: 'Exam packet terms',
+            labs: twin ? twin.labs.slice() : [], body: def, ddHtml: esc(def)
+          });
+        });
+        return;
+      }
+      page.querySelectorAll('h2').forEach(function (h2) {
+        if (h2.closest('.band')) return;
+        var box = doc.createElement('div');
+        box.className = 'pk';
+        var node = h2;
+        while (node) {
+          if (node !== h2 && node.nodeType === 1 && (node.tagName === 'H2' || node.tagName === 'H1')) break;
+          box.appendChild(node.cloneNode(true));
+          node = node.nextSibling;
+        }
+        var title = textOf(h2), labs = pageLabs.slice();
+        var lm = /\(Lab (\d)\)/.exec(title);
+        if (lm) labs = [+lm[1] - 1];
+        add({
+          id: 'pk:' + (n++), kind: 'packet', title: title, sub: 'Exam packet · ' + pageTitle, labs: labs,
+          body: textOf(box), el: box, hasFix: !!box.querySelector('.fix')
+        });
+      });
+    });
   }
 
   function buildFromPractice() {
@@ -502,7 +545,7 @@
   function markDom(root, hits) {
     if (!Object.keys(hits).length) return;
     var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), nodes = [], n;
-    while ((n = walker.nextNode())) if (n.parentNode.tagName !== 'MARK') nodes.push(n);
+    while ((n = walker.nextNode())) if (n.parentNode.tagName !== 'MARK' && !n.parentNode.closest('svg')) nodes.push(n);
     nodes.forEach(function (t) {
       var s = t.data, html = markText(s, hits);
       if (html.indexOf('<mark>') < 0) return;
@@ -526,7 +569,7 @@
       if (c.practice && !practiceOn) return false;
       if (kinds && kinds.indexOf(c.kind) < 0) return false;
       if (st.lab >= 0 && c.labs.length && c.labs.indexOf(st.lab) < 0) return false;
-      if (st.lab >= 0 && !c.labs.length && c.kind !== 'cheat') return false;
+      if (st.lab >= 0 && !c.labs.length && c.kind !== 'cheat' && c.kind !== 'packet') return false;
       return true;
     };
   }
@@ -586,7 +629,8 @@
     var snip = c.kind === 'pic' ? '' : snippet(c.body, hits);
     return '<button class="res k-' + c.kind + '" data-open="' + esc(c.id) + '">' + thumb +
       '<div class="rt"><div class="rk">' + labDot(c) + '<span>' + esc(KIND[c.kind]) + '</span>' +
-      (c.hasChk ? '<span class="warn">⚠ has a correction</span>' : '') + '</div>' +
+      (c.hasChk ? '<span class="warn">⚠ has a correction</span>' : '') +
+      (c.hasFix ? '<span class="fixed">✓ corrected answers</span>' : '') + '</div>' +
       '<div class="rh">' + title + '</div>' +
       (snip ? '<div class="rs">' + snip + '</div>' : '') +
       '<div class="rsub">' + esc(trunc(c.sub || '', 90)) + '</div></div></button>';
@@ -613,7 +657,7 @@
       list = r.list; hits = r.hits; partial = r.partial;
     } else {
       list = cards.filter(filter).filter(function (c) {
-        return st.kind !== 'all' || c.kind === 'cheat' || c.kind === 'pic';
+        return st.kind !== 'all' || c.kind === 'cheat' || c.kind === 'packet' || c.kind === 'pic';
       });
       if (st.kind === 'gloss') list.sort(function (a, b) { return a.ftitle < b.ftitle ? -1 : 1; });
     }
@@ -662,6 +706,10 @@
     } else if (c.kind === 'cheat') {
       html = '<p class="sub">Cheat sheet · ' + esc(c.sub) + '</p>';
       elToClone = c.el;
+    } else if (c.kind === 'packet') {
+      html = '<p class="sub">' + esc(c.sub) + '</p>' +
+        (c.hasFix ? '<div class="legend"><span class="fixnote">FIXED = corrected version of a worksheet answer</span></div>' : '');
+      elToClone = c.el;
     } else if (c.kind === 'quick') {
       elToClone = c.el;
     } else if (c.kind === 'ans' || c.kind === 'sheet') {
@@ -699,7 +747,7 @@
       if (focusSel) { var f = cl.querySelector(focusSel); if (f) f.classList.add('focus'); }
     }
     // related
-    if (c.kind === 'gloss' || c.kind === 'cheat' || c.kind === 'ans' || c.kind === 'mcq' || c.kind === 'station') {
+    if (c.kind === 'gloss' || c.kind === 'cheat' || c.kind === 'packet' || c.kind === 'ans' || c.kind === 'mcq' || c.kind === 'station') {
       var rel = search(c.kind === 'gloss' ? c.title : c.title.split(/[?:.(]/)[0], false, function (x) {
         return x !== c && x.kind !== 'quick' && x.kind !== 'pic' && (practiceOn || !x.practice) && !(x.kind === 'sheet');
       });
@@ -717,7 +765,7 @@
       setTimeout(function () { target.scrollIntoView({ block: 'center' }); }, 30);
     } else {
       var m = d.querySelector('.bind mark');
-      if (m && c.kind !== 'cheat') setTimeout(function () { m.scrollIntoView({ block: 'center' }); }, 30);
+      if (m && c.kind !== 'cheat' && c.kind !== 'packet') setTimeout(function () { m.scrollIntoView({ block: 'center' }); }, 30);
     }
   }
 
@@ -853,12 +901,20 @@
     netStatus();
     wire();
     $('status').textContent = 'Loading notes…';
-    fetch('binder.html').then(function (r) {
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      return r.text();
-    }).then(function (html) {
-      var t0 = performance.now();
-      buildFromBinder(new DOMParser().parseFromString(html, 'text/html'));
+    var get = function (url) {
+      return fetch(url).then(function (r) {
+        if (!r.ok) throw new Error(url + ' HTTP ' + r.status);
+        return r.text();
+      });
+    };
+    var packetHtml = get('packet.html').catch(function () { return null; });
+    get('binder.html').then(function (html) {
+      return packetHtml.then(function (ph) { return [html, ph]; });
+    }).then(function (pair) {
+      var html = pair[0], t0 = performance.now();
+      var parser = new DOMParser();
+      buildFromBinder(parser.parseFromString(html, 'text/html'));
+      if (pair[1]) buildFromPacket(parser.parseFromString(pair[1], 'text/html'));
       buildFromPractice();
       buildIndex();
       window.LOOKUP = { cards: cards, search: search, ms: Math.round(performance.now() - t0) };

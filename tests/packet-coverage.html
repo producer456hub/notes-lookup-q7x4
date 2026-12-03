@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>packet coverage</title>
+<!-- Checks that every part of packet.html ends up in a searchable card (nothing outside an h2 block is lost). -->
+<pre id="o">run</pre>
+<script>
+fetch('../packet.html').then(function (r) { return r.text(); }).then(function (h) {
+  var d = new DOMParser().parseFromString(h, 'text/html'), out = [];
+  d.querySelectorAll('section.page:not(.tz) .col, section.page:not(.tz) > :not(.band):not(.foot):not(.cols)').forEach(function (col) {
+    var lost = [];
+    for (var n = col.firstChild; n; n = n.nextSibling) {
+      if (n.nodeType === 1 && n.tagName === 'H2') break;
+      var t = (n.textContent || '').replace(/\s+/g, ' ').trim();
+      if (t) lost.push(t.slice(0, 90));
+    }
+    if (lost.length) out.push((col.closest('section').querySelector('h1') || {}).textContent + ' :: ' + lost.join(' | '));
+  });
+  document.getElementById('o').textContent = out.length ? out.join('\n') : 'nothing lost';
+});
+</script>

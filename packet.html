@@ -1,0 +1,1979 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>BIOL 40C Lab Final - Station Packet</title>
+<style>
+@page { size: letter; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Segoe UI", Arial, Helvetica, sans-serif; font-size: 9.1pt; line-height: 1.24; color: #111;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 8.5in; height: 11in; padding: 0.38in 0.4in 0.42in; position: relative; overflow: hidden; page-break-after: always; break-after: page; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.band { display: flex; justify-content: space-between; align-items: baseline; color: #fff; padding: 3px 8px; border-radius: 4px; margin-bottom: 6px; }
+.band h1 { font-size: 13.5pt; margin: 0; letter-spacing: .3px; }
+.band .sub { font-size: 8.5pt; opacity: .95; }
+.foot { position: absolute; bottom: 0.16in; left: 0.4in; right: 0.4in; font-size: 7.5pt; color: #666; display: flex; justify-content: space-between; border-top: 1px solid #ccc; padding-top: 2px; }
+.foot b { color: #111; font-size: 9pt; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; height: 9.6in; }
+.col { overflow: hidden; }
+.full { grid-column: 1 / span 2; }
+h2 { font-size: 10.2pt; margin: 5px 0 2px; padding: 1px 5px; border-left: 5px solid var(--c); background: var(--l); }
+h3 { font-size: 9.3pt; margin: 4px 0 1px; color: var(--c); }
+p { margin: 1px 0 3px; }
+ul, ol { margin: 1px 0 3px; padding-left: 14px; }
+li { margin: 0 0 1px; }
+table { border-collapse: collapse; width: 100%; margin: 2px 0 4px; font-size: 8.4pt; line-height: 1.17; }
+th, td { border: 1px solid #bbb; padding: 1px 3px; vertical-align: top; text-align: left; }
+th { background: var(--l); }
+.k { font-weight: 700; color: var(--c); }
+.arrow { font-family: "Segoe UI", Arial, sans-serif; }
+.chain { background: #f6f6f6; border: 1px solid #ddd; border-radius: 3px; padding: 2px 4px; margin: 2px 0 4px; }
+.fix { background: #fff3cd; border: 1px solid #e0b800; border-radius: 3px; padding: 2px 5px; margin: 3px 0; font-size: 8.4pt; }
+.fix::before { content: "FIXED: "; font-weight: 700; color: #8a6d00; }
+.tip { background: #e8f4ff; border: 1px solid #8cc4f0; border-radius: 3px; padding: 2px 5px; margin: 3px 0; font-size: 8.4pt; }
+.tip::before { content: "SAY THIS: "; font-weight: 700; color: #1b5e9a; }
+.data { background: #eef7ee; border: 1px solid #9ccc9c; border-radius: 3px; padding: 2px 5px; margin: 3px 0; font-size: 8.4pt; }
+.data::before { content: "YOUR LAB DATA: "; font-weight: 700; color: #2d6a2d; }
+svg { display: block; margin: 2px auto 3px; }
+svg text { font-family: "Segoe UI", Arial, sans-serif; }
+.fig { text-align: center; font-size: 7.8pt; color: #444; margin: -2px 0 4px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.small { font-size: 8.2pt; }
+.c1 { --c: #a93226; --l: #fbe5e2; } .b1 { background: #a93226; }
+.c2 { --c: #1e8449; --l: #e1f3e7; } .b2 { background: #1e8449; }
+.c3 { --c: #1f618d; --l: #e1eef8; } .b3 { background: #1f618d; }
+.c4 { --c: #9a7d0a; --l: #fbf3d5; } .b4 { background: #9a7d0a; }
+.c5 { --c: #ba4a00; --l: #fbe9dc; } .b5 { background: #ba4a00; }
+.c6 { --c: #6c3483; --l: #f0e4f5; } .b6 { background: #6c3483; }
+.c7 { --c: #0e6655; --l: #ddf1ec; } .b7 { background: #0e6655; }
+.c8 { --c: #ad1457; --l: #fbe1ec; } .b8 { background: #ad1457; }
+.c9 { --c: #34495e; --l: #e5eaef; } .b9 { background: #34495e; }
+.c0 { --c: #222; --l: #ececec; } .b0 { background: #222; }
+.qf td:first-child { font-weight: 600; }
+.qf td:last-child { text-align: center; font-weight: 700; width: 46px; }
+.chart { margin: 0 auto 2px; }
+.glos { columns: 3; column-gap: 12px; font-size: 8pt; line-height: 1.17; }
+.glos p { margin: 0 0 2px; break-inside: avoid; }
+.glos b { color: #111; }
+.page::after { position: absolute; right: 0.1in; width: 0.25in; height: 0.82in; border-radius: 4px 0 0 4px; color: #fff; font: 700 7.6pt "Segoe UI", Arial, sans-serif; writing-mode: vertical-rl; text-align: center; line-height: 0.25in; background: var(--c); }
+.c1::after { content: "1 ENDOCRINE"; top: 0.55in; } .c2::after { content: "2 LYMPH"; top: 1.45in; } .c3::after { content: "3 FLUIDS"; top: 2.35in; }
+.c4::after { content: "4 URINALYSIS"; top: 3.25in; } .c5::after { content: "5 MECH DIG"; top: 4.15in; } .c6::after { content: "6 DIG PHYS"; top: 5.05in; }
+.c7::after { content: "7 KIDNEY"; top: 5.95in; } .c8::after { content: "8 REPRO"; top: 6.85in; } .c9::after { content: "9 DEVELOP"; top: 7.75in; }
+.tg::after { content: "GRAPHS"; top: 8.65in; background: #222; } .tz::after { content: "TERMS"; top: 9.55in; height: 0.7in; background: #777; }
+</style>
+</head>
+<body>
+
+<!-- ================= PAGE 1: HOW TO USE ================= -->
+<section class="page c0">
+  <div class="band b0"><h1>BIOL 40C Lab Final: Station Packet</h1><span class="sub">8 stations &middot; 15 min each &middot; work in pairs &middot; notes allowed</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>15-minute routine at every station</h2>
+    <ol>
+      <li><b>0:00&ndash;1:00</b> Read <u>every</u> task on the card. Find the station below, or use the colored tabs on the page edge.</li>
+      <li><b>1:00&ndash;4:00</b> Do the identify/label tasks first (models, slides, numbered pictures).</li>
+      <li><b>4:00&ndash;11:00</b> Explain / compare / interpret. Copy the mechanism chain from the page.</li>
+      <li><b>Graph?</b> Give it 4 min. Use the checklist at right and the examples on pp. 19&ndash;20.</li>
+      <li><b>Last 2 min</b> Check every label, comparison and "explain" is answered. Split tasks with your partner.</li>
+    </ol>
+
+    <h2>If the station shows&hellip; go to page</h2>
+    <table class="qf">
+      <tr><th>Station shows</th><th>Page</th></tr>
+      <tr><td>Thyroid, adrenal, pituitary, pancreas slide; torso model glands</td><td>2</td></tr>
+      <tr><td>Hormone table, feedback, stress HR/BP, drug bottle</td><td>3</td></tr>
+      <tr><td>Lymph node slide/diagram, capillary bed, spleen, tonsils</td><td>4</td></tr>
+      <tr><td>Trace lymph, ducts, blood vs lymph, vaccines, Rh</td><td>5</td></tr>
+      <tr><td>Egg osmosis, tonicity, buffer, phenol red, CO<sub>2</sub>/breathing</td><td>6</td></tr>
+      <tr><td>Lactose: blood glucose or breath H<sub>2</sub> data</td><td>7</td></tr>
+      <tr><td>Urine test strips, patients A&ndash;E (2 versions: match the card&#39;s pH/SG), normal values, urine color/volume</td><td>8</td></tr>
+      <tr><td>Crystals, casts, sediment, specific gravity, DM/DI/kidney failure, urine formation (glucose, urea)</td><td>9</td></tr>
+      <tr><td>Tooth, mouth, salivary glands, swallowing, esophagus, GERD</td><td>10</td></tr>
+      <tr><td>Stomach, ulcer, large intestine, colonoscopy, fun facts (liver/pancreas facts p.13), live without an organ?</td><td>11</td></tr>
+      <tr><td>Enzyme tubes, Benedict colors, temperature, pH</td><td>12</td></tr>
+      <tr><td>Villi, liver lobule, bile/codeine trace, pancreas, jaundice</td><td>13</td></tr>
+      <tr><td>Kidney model/slide, kidney blood flow, blockages</td><td>14</td></tr>
+      <tr><td>Nephron, kidney diseases, bladder, urethra M vs F</td><td>15</td></tr>
+      <tr><td>Male/female models, testis/ovary/uterus slides, sperm + egg path, ectopic pregnancy</td><td>16</td></tr>
+      <tr><td>Mitosis/meiosis, gametogenesis, cycle, contraception cases, vasectomy, undescended testes</td><td>17</td></tr>
+      <tr><td>Fertilization, cortical reaction, cleavage, blastocyst, homologues, germ layers, pregnancy terms</td><td>18</td></tr>
+      <tr><td><b>Any "make a graph" task</b>: line graphs (egg, glucose, H&#8322;, sperm count)</td><td>19</td></tr>
+      <tr><td>Bar graphs (HR/BP stress, buffer test)</td><td>20</td></tr>
+      <tr><td>Don't know a word</td><td>21</td></tr>
+    </table>
+  </div>
+  <div class="col">
+    <h2>How to get full credit (from your teacher's slide)</h2>
+    <ul>
+      <li><b>Every label asked for.</b> Count them on the card, count yours.</li>
+      <li><b>Compare = both sides, point by point.</b> "Lymph: low pressure, no pump. Blood: high pressure, heart pumps."</li>
+      <li><b>Structure &rarr; function.</b> Name it, then say <i>what about its structure</i> lets it do its job. "Villi + microvilli increase surface area &rarr; more absorption."</li>
+      <li><b>Mechanism, not just a name.</b> Write the arrow chain (cause &rarr; step &rarr; step &rarr; result).</li>
+      <li><b>Use numbers from the data.</b> "Peter rose 97 &rarr; 154 mg/dL (+57)".</li>
+      <li><b>Use A&amp;P terms</b> (afferent, hypotonic, negative feedback, sympathetic&hellip;).</li>
+    </ul>
+
+    <h2>Graph checklist (every box = points)</h2>
+    <table>
+      <tr><td>&#9744; <b>Title</b> that says what vs what: "Change in Egg Mass Over Time in Salt Solutions"</td></tr>
+      <tr><td>&#9744; <b>x-axis = independent variable</b> (time, condition, stressor, year)</td></tr>
+      <tr><td>&#9744; <b>y-axis = what you measured</b> (mass change, mg/dL, ppm, bpm, mm Hg)</td></tr>
+      <tr><td>&#9744; <b>Both axes labeled WITH UNITS</b>: "Time (min)", "Blood glucose (mg/dL)"</td></tr>
+      <tr><td>&#9744; <b>Even scale</b> (equal steps, e.g. every 10), fills most of the space; start y near the lowest value if 0 wastes space (say so)</td></tr>
+      <tr><td>&#9744; <b>Every series plotted</b> + a <b>legend/key</b> (colors or line styles)</td></tr>
+      <tr><td>&#9744; Use a ruler; plot points, then connect</td></tr>
+    </table>
+    <h3>Which graph type?</h3>
+    <table>
+      <tr><th>Data</th><th>Graph</th></tr>
+      <tr><td>Change over time (min, years)</td><td><b>Line graph</b></td></tr>
+      <tr><td>Separate categories (stressors, before/during/after, samples)</td><td><b>Bar graph</b> (grouped bars + key)</td></tr>
+      <tr><td>Different units (bpm and mm Hg)</td><td><b>Two graphs</b>, or two y-axes. Don't share one axis</td></tr>
+    </table>
+
+    <h2>Answer templates</h2>
+    <p><b>Explain:</b> [Structure] has [feature] &rarr; which causes [step] &rarr; so [function/result].</p>
+    <p><b>Compare:</b> Both ___. But A ___ while B ___. (2&ndash;3 points.)</p>
+    <p><b>Interpret data:</b> [Group] went from __ to __ (+/&minus;__ units) &rarr; this means ___ because ___.</p>
+    <p><b>Predict:</b> If ___ is blocked/removed &rarr; upstream ___ &uarr;, downstream ___ &darr; &rarr; symptom ___.</p>
+    <p><b>Trace:</b> list every structure in order with arrows; don't skip a duct or vessel.</p>
+
+    <h2>Legend for this packet</h2>
+    <p><span class="fix" style="display:inline-block;margin:0">your worksheet had this wrong; use this</span></p>
+    <p><span class="data" style="display:inline-block;margin:0">numbers your class recorded</span></p>
+    <p><span class="tip" style="display:inline-block;margin:0">a ready-made sentence</span></p>
+  </div>
+  </div>
+  <div class="foot"><span>BIOL 40C lab final &middot; personal study notes</span><b>1</b></div>
+</section>
+
+<!-- ================= PAGE 2: ENDOCRINE ANATOMY ================= -->
+<section class="page c1">
+  <div class="band b1"><h1>1 &middot; Endocrine: identify it</h1><span class="sub">slides &middot; torso model &middot; which cell makes which hormone</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Thyroid slide</h2>
+    <svg width="362" height="140" viewBox="0 0 362 140">
+      <rect x="0" y="0" width="200" height="140" fill="#fdf2f6" stroke="#ccc"/>
+      <g stroke="#6a3d9a" stroke-width="5" stroke-dasharray="4 2" fill="#f2a7c3">
+        <circle cx="50" cy="45" r="32"/><circle cx="128" cy="38" r="26"/><circle cx="160" cy="100" r="30"/><circle cx="72" cy="108" r="24"/>
+      </g>
+      <g fill="#c9b6e4" stroke="#6a3d9a"><circle cx="105" cy="80" r="5"/><circle cx="117" cy="88" r="5"/><circle cx="96" cy="70" r="4"/></g>
+      <g font-size="10" fill="#111">
+        <line x1="50" y1="45" x2="215" y2="16" stroke="#333"/><text x="218" y="19">colloid = thyroglobulin</text>
+        <line x1="150" y1="20" x2="215" y2="44" stroke="#333"/><text x="218" y="47">follicular cells &rarr; T3, T4</text>
+        <line x1="110" y1="84" x2="215" y2="78" stroke="#333"/><text x="218" y="74">parafollicular (C) cells</text><text x="218" y="86">&rarr; calcitonin (lowers Ca&#178;&#8314;)</text>
+        <line x1="160" y1="100" x2="215" y2="112" stroke="#333"/><text x="218" y="115">follicle = structural unit</text>
+      </g>
+    </svg>
+    <p><b>Recognize:</b> round pools of pink colloid, each ringed by one layer of cuboidal cells. Follicle stores weeks of hormone. <b>Parathyroid</b> = dense sheets of cells, <i>no</i> follicles; <b>chief cells &rarr; PTH</b>.</p>
+    <p><b>Goiter:</b> no iodine &rarr; no T3/T4 &rarr; no negative feedback &rarr; TSH stays high &rarr; follicles keep growing. Iodine is <b>part of</b> the hormone (T4 = 4 I, T3 = 3 I), attached to thyroglobulin in the colloid.</p>
+
+    <h2>Adrenal slide ("salt, sugar, sex": deeper = sweeter)</h2>
+    <svg width="362" height="150" viewBox="0 0 362 150">
+      <rect x="10" y="4" width="120" height="6" fill="#999"/>
+      <rect x="10" y="10" width="120" height="24" fill="#f6c6c6"/>
+      <g fill="#e48f8f"><ellipse cx="25" cy="22" rx="9" ry="6"/><ellipse cx="50" cy="22" rx="9" ry="6"/><ellipse cx="75" cy="22" rx="9" ry="6"/><ellipse cx="100" cy="22" rx="9" ry="6"/><ellipse cx="122" cy="22" rx="6" ry="6"/></g>
+      <rect x="10" y="34" width="120" height="50" fill="#fbe3d0"/>
+      <g stroke="#d08a5a" stroke-width="3"><line x1="20" y1="36" x2="20" y2="82"/><line x1="35" y1="36" x2="35" y2="82"/><line x1="50" y1="36" x2="50" y2="82"/><line x1="65" y1="36" x2="65" y2="82"/><line x1="80" y1="36" x2="80" y2="82"/><line x1="95" y1="36" x2="95" y2="82"/><line x1="110" y1="36" x2="110" y2="82"/><line x1="125" y1="36" x2="125" y2="82"/></g>
+      <rect x="10" y="84" width="120" height="24" fill="#d98c8c"/>
+      <path d="M12 90 l12 12 l12 -12 l12 12 l12 -12 l12 12 l12 -12 l12 12 l12 -12 l12 12 M12 102 l12 -12" stroke="#8e3b3b" fill="none"/>
+      <rect x="10" y="108" width="120" height="38" fill="#cdbfe6"/>
+      <g font-size="10" fill="#111">
+        <text x="138" y="10">capsule</text>
+        <text x="138" y="22"><tspan font-weight="700">zona glomerulosa</tspan>: round clusters</text>
+        <text x="138" y="33">&rarr; aldosterone (keep Na&#8314;/water, lose K&#8314;)</text>
+        <text x="138" y="55"><tspan font-weight="700">zona fasciculata</tspan>: long straight</text>
+        <text x="138" y="66">cords, pale/foamy &rarr; cortisol (ACTH)</text>
+        <text x="138" y="94"><tspan font-weight="700">zona reticularis</tspan>: tangled net</text>
+        <text x="138" y="105">&rarr; androgens (DHEA)</text>
+        <text x="138" y="124"><tspan font-weight="700">medulla</tspan>: chromaffin cells</text>
+        <text x="138" y="135">&rarr; epinephrine + norepinephrine</text>
+        <text x="138" y="146">(triggered by sympathetic nerves)</text>
+      </g>
+      <text x="0" y="40" font-size="9" fill="#555" transform="rotate(-90 6 80)">CORTEX</text>
+    </svg>
+
+    <h2>Pituitary slide: anterior vs posterior</h2>
+    <svg width="362" height="132" viewBox="0 0 362 132">
+      <ellipse cx="80" cy="18" rx="70" ry="15" fill="#eee" stroke="#888"/><text x="48" y="22" font-size="10">hypothalamus</text>
+      <path d="M70 32 L74 62 L86 62 L90 32 Z" fill="#ddd" stroke="#888"/>
+      <ellipse cx="55" cy="92" rx="45" ry="34" fill="#c0392b" opacity=".75"/>
+      <ellipse cx="112" cy="92" rx="26" ry="28" fill="#f3d9d4" stroke="#c9a"/>
+      <g stroke="#555" stroke-dasharray="3 2"><line x1="88" y1="28" x2="108" y2="84"/><line x1="94" y1="28" x2="116" y2="84"/></g>
+      <path d="M66 30 C 60 50, 60 60, 50 80" stroke="#1f618d" stroke-width="2" fill="none"/>
+      <g font-size="10" fill="#111">
+        <text x="150" y="40">infundibulum (stalk)</text>
+        <text x="150" y="62"><tspan font-weight="700" fill="#a93226">ANTERIOR</tspan> (adenohypophysis): dark,</text>
+        <text x="150" y="73">multicolored gland cells; gets releasing</text>
+        <text x="150" y="84">hormones via portal vessels (blue)</text>
+        <text x="150" y="98"><tspan font-weight="700">POSTERIOR</tspan> (neurohypophysis): pale,</text>
+        <text x="150" y="109">fibrous axons + pituicytes = nerve tissue;</text>
+        <text x="150" y="120">releases ADH + oxytocin (dashed axons)</text>
+      </g>
+    </svg>
+    <p class="small">Anterior cells: acidophils (pink: GH, prolactin); basophils (blue/purple: FSH, LH, ACTH, TSH = "B-FLAT"); chromophobes (pale).</p>
+  </div>
+  <div class="col">
+    <h2>Pancreas slide: endocrine + exocrine in one organ</h2>
+    <svg width="362" height="100" viewBox="0 0 362 100">
+      <rect x="0" y="0" width="160" height="100" fill="#7d4ea8" opacity=".55"/>
+      <g fill="#5a2d82" opacity=".7"><circle cx="15" cy="15" r="9"/><circle cx="40" cy="12" r="9"/><circle cx="140" cy="20" r="9"/><circle cx="20" cy="85" r="9"/><circle cx="145" cy="82" r="9"/><circle cx="120" cy="90" r="8"/></g>
+      <ellipse cx="80" cy="50" rx="34" ry="26" fill="#f1e6f7" stroke="#6c3483"/>
+      <ellipse cx="135" cy="55" rx="7" ry="5" fill="#fff" stroke="#333"/>
+      <g font-size="10" fill="#111">
+        <line x1="80" y1="50" x2="170" y2="22" stroke="#333"/><text x="173" y="18"><tspan font-weight="700">islet of Langerhans</tspan> (pale</text><text x="173" y="29">island) = ENDOCRINE, into blood:</text>
+        <text x="173" y="41">alpha &rarr; glucagon (raise glucose)</text><text x="173" y="52">beta &rarr; insulin (lower glucose)</text>
+        <line x1="20" y1="85" x2="170" y2="72" stroke="#333"/><text x="173" y="72"><tspan font-weight="700">acinar cells</tspan> (dark) = EXOCRINE:</text><text x="173" y="83">enzymes &rarr; pancreatic duct &rarr; duodenum</text>
+        <line x1="135" y1="55" x2="170" y2="95" stroke="#333"/><text x="173" y="96">duct</text>
+      </g>
+    </svg>
+    <p><b>Endocrine gland</b> = ductless, hormones into blood, act on any cell with the receptor. <b>Exocrine</b> = secretes through a duct onto a surface/lumen. Pancreas is both.</p>
+
+    <h2>Gonad slides</h2>
+    <table>
+      <tr><th>Cell</th><th>Hormone</th><th>Find it</th></tr>
+      <tr><td>Leydig (interstitial)</td><td>testosterone</td><td>between seminiferous tubules (p. 16)</td></tr>
+      <tr><td>Sertoli</td><td>inhibin (&darr;FSH)</td><td>inside tubule wall</td></tr>
+      <tr><td>Granulosa</td><td>estrogen (+ inhibin)</td><td>rings the oocyte in follicles</td></tr>
+      <tr><td>Corpus luteum</td><td>progesterone + estrogen</td><td>ruptured follicle after ovulation</td></tr>
+    </table>
+
+    <h2>Torso model: where is it?</h2>
+    <table>
+      <tr><th>Gland</th><th>Location</th><th>Main hormone(s)</th></tr>
+      <tr><td>Hypothalamus</td><td>floor of diencephalon, above pituitary</td><td>releasing/inhibiting hormones; makes ADH, oxytocin</td></tr>
+      <tr><td>Pituitary</td><td>sella turcica of sphenoid, hangs by infundibulum</td><td>GH, TSH, ACTH, FSH, LH, PRL (ant.); ADH, oxytocin (post.)</td></tr>
+      <tr><td>Pineal</td><td>roof of diencephalon, posterior to thalamus</td><td>melatonin</td></tr>
+      <tr><td>Thyroid</td><td>anterior neck, below larynx (butterfly)</td><td>T3, T4, calcitonin</td></tr>
+      <tr><td>Parathyroids</td><td>4 dots on posterior thyroid</td><td>PTH</td></tr>
+      <tr><td>Thymus</td><td>superior mediastinum, behind sternum; shrinks after puberty</td><td>thymosins (T cells mature)</td></tr>
+      <tr><td>Adrenals</td><td>on superior pole of each kidney</td><td>aldosterone, cortisol, androgens; epi/NE</td></tr>
+      <tr><td>Pancreas</td><td>behind stomach; head in duodenum C-curve</td><td>insulin, glucagon</td></tr>
+      <tr><td>Ovaries / testes</td><td>pelvis / scrotum</td><td>estrogen, progesterone / testosterone</td></tr>
+    </table>
+
+    <h2>Worksheet Q&amp;A (correct versions)</h2>
+    <ul class="small">
+      <li><b>Hypothalamus &harr; pituitary:</b> hypothalamus sends releasing/inhibiting hormones through the <b>hypophyseal portal vessels</b> to the anterior pituitary (TRH &rarr; TSH; dopamine inhibits PRL). It sends ADH and oxytocin down <b>axons</b> in the infundibulum to the posterior pituitary, which stores and releases them.</li>
+      <li><b>Posterior pituitary hormones:</b> <b>ADH (vasopressin) and oxytocin</b>, made by <b>neurosecretory cells</b> with cell bodies in the hypothalamus (<b>supraoptic + paraventricular nuclei</b>).</li>
+      <li><b>Thyroid unit:</b> follicle. T3 + T4 from follicular cells; calcitonin from parafollicular cells. PTH from parathyroid chief cells.</li>
+      <li><b>Ovaries:</b> estrogen + progesterone (build/maintain uterine lining). <b>Testes:</b> testosterone. Both: inhibin (suppresses FSH).</li>
+    </ul>
+    <div class="fix">Q "two posterior pituitary hormones" was left unnamed: <b>oxytocin and ADH</b>.</div>
+  </div>
+  </div>
+  <div class="foot"><span>1 &middot; Endocrine</span><b>2</b></div>
+</section>
+
+<!-- ================= PAGE 3: ENDOCRINE PHYSIOLOGY ================= -->
+<section class="page c1">
+  <div class="band b1"><h1>1 &middot; Endocrine: hormones, feedback, stress, drugs</h1><span class="sub">explain mechanisms &middot; interpret HR/BP</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Hypothalamus &rarr; anterior pituitary &rarr; target</h2>
+    <table>
+      <tr><th>Hypothalamus</th><th>Pituitary</th><th>Target &rarr; effect</th></tr>
+      <tr><td>TRH</td><td>TSH</td><td>thyroid &rarr; T3/T4 (metabolic rate)</td></tr>
+      <tr><td>CRH</td><td>ACTH</td><td>adrenal cortex (fasciculata) &rarr; cortisol</td></tr>
+      <tr><td>GnRH</td><td>FSH, LH</td><td>gonads &rarr; gametes, sex hormones</td></tr>
+      <tr><td>GHRH (somatostatin inhibits)</td><td>GH</td><td>liver, bone, muscle &rarr; growth</td></tr>
+      <tr><td>dopamine inhibits</td><td>prolactin</td><td>mammary glands &rarr; milk</td></tr>
+    </table>
+
+    <h2>Negative feedback (the exam favorite)</h2>
+    <div class="chain">Hypothalamus <b>TRH</b> &rarr; anterior pituitary <b>TSH</b> &rarr; thyroid <b>T3/T4</b> &rarr; T3/T4 <b>inhibit</b> hypothalamus + pituitary &rarr; TSH falls.</div>
+    <ul class="small">
+      <li><b>High TSH + low T4</b> = thyroid itself failing (primary, e.g. Hashimoto).</li>
+      <li><b>Low TSH + low T4</b> = pituitary problem (secondary).</li>
+      <li>Same loop: CRH &rarr; ACTH &rarr; cortisol; cortisol inhibits CRH + ACTH.</li>
+    </ul>
+    <p><b>Positive feedback:</b> oxytocin in labor and milk let-down: output strengthens its own stimulus until an end point (birth).</p>
+
+    <h2>Blood calcium: antagonists</h2>
+    <div class="chain">Ca&#178;&#8314; <b>low</b> &rarr; parathyroid chief cells &rarr; <b>PTH</b> &rarr; osteoclasts release bone Ca, kidney reabsorbs Ca, activates vitamin D (gut absorbs Ca) &rarr; Ca&#178;&#8314; &uarr;</div>
+    <div class="chain">Ca&#178;&#8314; <b>high</b> &rarr; thyroid C cells &rarr; <b>calcitonin</b> &rarr; inhibits osteoclasts &rarr; Ca&#178;&#8314; &darr;</div>
+
+    <h2>Blood glucose</h2>
+    <div class="chain">After meal: glucose &uarr; &rarr; beta cells &rarr; <b>insulin</b> &rarr; cells take up glucose, liver stores glycogen &rarr; glucose &darr;</div>
+    <div class="chain">Fasting: glucose &darr; &rarr; alpha cells &rarr; <b>glucagon</b> &rarr; liver breaks glycogen + makes new glucose &rarr; glucose &uarr;</div>
+    <p class="small"><b>Type 1 diabetes:</b> immune system destroys beta cells &rarr; no insulin &rarr; glucose in urine, fat burned &rarr; ketones.</p>
+
+    <h2>ADH and oxytocin</h2>
+    <p><b>ADH:</b> inserts aquaporins in collecting ducts &rarr; water reabsorbed &rarr; small volume of concentrated urine. No ADH = <b>diabetes insipidus</b> (lots of dilute urine, thirst). Caffeine/alcohol inhibit ADH. <b>Oxytocin:</b> labor contractions, milk let-down.</p>
+
+    <h2>Nervous vs endocrine control</h2>
+    <table>
+      <tr><th></th><th>Nervous</th><th>Endocrine</th></tr>
+      <tr><td>Signal</td><td>electrical + neurotransmitter at synapse</td><td>hormone in blood</td></tr>
+      <tr><td>Speed</td><td>milliseconds</td><td>seconds to days</td></tr>
+      <tr><td>Duration / reach</td><td>brief, local</td><td>long-lasting, widespread (any cell with receptor)</td></tr>
+    </table>
+    <h2>Stress experiment design</h2>
+    <p class="small"><b>Design:</b> before = baseline/control; during = response; after = recovery. Same subjects before and after removes person-to-person differences; <b>average the group</b> (don't graph each person). <b>Hypothesis:</b> "Holding a hand in ice water for 3 min will increase HR and BP compared with rest, because pain and cold activate the sympathetic division."</p>
+    <p class="small"><b>Why hormones make good drug targets:</b> specific receptors, carried by blood to every tissue, last hours, can be copied (insulin, levothyroxine) or blocked.</p>
+  </div>
+  <div class="col">
+    <h2>Stress response: why HR and BP rise</h2>
+    <div class="chain"><b>Fast (nervous):</b> stressor &rarr; hypothalamus &rarr; <b>sympathetic nerves</b> release <b>norepinephrine</b> on SA node + myocardium (faster, stronger beats &rarr; HR &uarr;, stroke volume &uarr;) and on arterioles (<b>vasoconstriction</b> &rarr; BP &uarr;) in seconds.</div>
+    <div class="chain"><b>Hormonal:</b> sympathetic fibers &rarr; <b>adrenal medulla</b> &rarr; <b>epinephrine + NE into blood</b> &rarr; reinforces &uarr;HR, &uarr;BP, &uarr;glucose, bronchodilation.</div>
+    <div class="chain"><b>Slow (minutes&ndash;hours):</b> hypothalamus <b>CRH</b> &rarr; portal vessels &rarr; anterior pituitary <b>ACTH</b> &rarr; zona fasciculata <b>cortisol</b> &rarr; glucose &uarr; (gluconeogenesis), mobilizes fat/protein, suppresses inflammation. Cortisol inhibits CRH/ACTH (negative feedback).</div>
+    <p><b>Why recovery takes minutes:</b> epinephrine/NE already released into the blood keep acting until they are broken down and cleared; cortisol lasts even longer; body also repays oxygen debt. Nerve signals stop fast; hormones don't.</p>
+    <div class="fix">Your answer said "body is still in shock / people watching". Use the hormone-clearance reason above.</div>
+
+    <h3>The four stress protocols</h3>
+    <table>
+      <tr><th>Stressor</th><th>What happens</th></tr>
+      <tr><td>Cold pressor (hand in ice water 3 min)</td><td>pain + cold &rarr; sympathetic vasoconstriction &rarr; BP &uarr; (esp.), HR &uarr;</td></tr>
+      <tr><td>Orthostatic (sit/lie &rarr; stand)</td><td>blood pools in legs &rarr; BP dips briefly &rarr; <b>baroreceptors</b> (carotid sinus, aortic arch) &rarr; HR &uarr; + vasoconstriction restore BP</td></tr>
+      <tr><td>Exercise (step test / push-ups)</td><td>biggest HR &uarr;, stroke volume &uarr;, systolic &uarr; (cardiac output to muscles); diastolic stays ~same (muscle arterioles dilate)</td></tr>
+      <tr><td>Mental (timed math)</td><td>smaller sympathetic rise</td></tr>
+    </table>
+
+    <div class="data">Push-ups: HR 82 &rarr; 104 &rarr; 109 &rarr; 118 bpm (baseline, sets 1&ndash;3; +36 bpm, +44%). Systolic 123 &rarr; 120 &rarr; 141 &rarr; 127 mm Hg (peak after set 2). Diastolic 81 &rarr; 75 &rarr; 84 &rarr; 84 (stable). Graph on p. 20.</div>
+    <div class="tip">HR rose with every set because sympathetic NE and adrenal epinephrine act on the SA node; systolic rose because stroke volume increased; diastolic stayed between 75&ndash;84 because arterioles in working muscle dilate.</div>
+
+    <h2>Drug bottles</h2>
+    <table>
+      <tr><th>Drug</th><th>What it is / does</th></tr>
+      <tr><td><b>Levothyroxine</b> (Levoxyl, Synthroid)</td><td>synthetic <b>T4</b> = hormone replacement for <b>hypothyroidism</b> (e.g. <b>Hashimoto</b>: autoimmune destruction of thyroid &rarr; fatigue, weight gain, cold intolerance). Normally made by <b>thyroid follicular cells</b>. Restores metabolism; TSH falls by negative feedback.</td></tr>
+      <tr><td><b>Buserelin</b> (GnRH agonist; prostate cancer)</td><td>targets <b>gonadotroph cells of the anterior pituitary</b>. Brief first surge of LH/FSH, then <b>continuous</b> (not pulsed) stimulation &rarr; receptors downregulate &rarr; LH/FSH <b>fall</b> &rarr; Leydig cells unstimulated &rarr; testosterone drops to castration level &rarr; tumor stops growing.</td></tr>
+      <tr><td><b>Beta blocker</b></td><td>blocks epi/NE at heart &rarr; lower resting HR, blunted stress rise (hypertension, anxiety)</td></tr>
+    </table>
+    <div class="fix">Buserelin does <b>not</b> keep LH/FSH high. It lowers them after the first surge.</div>
+  </div>
+  </div>
+  <div class="foot"><span>1 &middot; Endocrine</span><b>3</b></div>
+</section>
+
+<!-- ================= PAGE 4: LYMPH IDENTIFY ================= -->
+<section class="page c2">
+  <div class="band b2"><h1>2 &middot; Lymphatic &amp; immune: identify it</h1><span class="sub">lymph node &middot; capillary bed &middot; organs on models</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Lymph node (slide or diagram)</h2>
+    <svg width="362" height="170" viewBox="0 0 362 170">
+      <path d="M110 15 C 170 15, 205 45, 205 70 C 190 78, 190 92, 205 100 C 205 125, 170 155, 110 155 C 50 155, 15 125, 15 85 C 15 45, 50 15, 110 15 Z" fill="#cfe9d6" stroke="#1e6b3a" stroke-width="3"/>
+      <ellipse cx="130" cy="85" rx="52" ry="36" fill="#f5fbf6" stroke="#9cc" stroke-dasharray="3 2"/>
+      <g fill="#2e7d4f"><circle cx="55" cy="40" r="13"/><circle cx="38" cy="85" r="13"/><circle cx="55" cy="130" r="13"/><circle cx="105" cy="29" r="12"/><circle cx="105" cy="141" r="12"/><circle cx="152" cy="33" r="11"/><circle cx="152" cy="137" r="11"/></g>
+      <g fill="#a9dcb9"><circle cx="55" cy="40" r="6"/><circle cx="38" cy="85" r="6"/><circle cx="55" cy="130" r="6"/><circle cx="105" cy="29" r="5"/><circle cx="105" cy="141" r="5"/><circle cx="152" cy="33" r="5"/><circle cx="152" cy="137" r="5"/></g>
+      <g stroke="#1e6b3a" stroke-width="2" fill="#1e6b3a">
+        <line x1="2" y1="18" x2="28" y2="36"/><polygon points="28,36 20,34 24,28"/>
+        <line x1="0" y1="85" x2="14" y2="85"/><polygon points="16,85 9,81 9,89"/>
+        <line x1="4" y1="160" x2="30" y2="137"/><polygon points="30,137 22,139 27,145"/>
+        <line x1="205" y1="85" x2="216" y2="85"/><polygon points="220,85 213,81 213,89"/>
+      </g>
+      <line x1="190" y1="80" x2="206" y2="78" stroke="#c0392b" stroke-width="2"/><line x1="190" y1="90" x2="206" y2="92" stroke="#2471a3" stroke-width="2"/>
+      <g font-size="9" fill="#111">
+        <text x="224" y="14">capsule (outer CT)</text>
+        <text x="224" y="32"><tspan font-weight="700">follicle + germinal center</tspan></text>
+        <text x="224" y="43">= B cells dividing (cortex)</text>
+        <text x="224" y="59">paracortex = T cells</text>
+        <text x="224" y="75"><tspan font-weight="700">medulla</tspan>: cords + sinuses</text>
+        <text x="224" y="86">plasma cells, macrophages</text>
+        <text x="224" y="104"><tspan font-weight="700">hilum &rarr; efferent</tspan> vessel</text>
+        <text x="224" y="115">(FEW; lymph OUT)</text>
+        <text x="224" y="138"><tspan font-weight="700">afferent</tspan> vessels (MANY,</text>
+        <text x="224" y="149">convex side; lymph IN)</text>
+      </g>
+    </svg>
+    <p><b>Flow:</b> afferent &rarr; subcapsular sinus &rarr; cortical sinuses &rarr; medullary sinuses &rarr; efferent (hilum). <b>More vessels in than out &rarr; lymph slows &rarr; time to filter</b> (macrophages eat pathogens) and for lymphocytes to meet antigen.</p>
+    <p><b>Cells in a node:</b> B lymphocytes, T lymphocytes, macrophages (+ plasma cells, dendritic cells).</p>
+    <div class="fix">Your diagram had no flow arrows. Draw arrows IN at the afferent (convex) side and OUT at the efferent (hilum).</div>
+
+    <h2>Capillary bed: blood + lymph</h2>
+    <svg width="362" height="118" viewBox="0 0 362 118">
+      <rect x="0" y="22" width="62" height="16" rx="7" fill="#e74c3c"/><rect x="290" y="22" width="72" height="16" rx="7" fill="#2e86c1"/>
+      <g fill="none" stroke-width="5"><path d="M60 30 C 120 0, 230 0, 292 30" stroke="#b55"/><path d="M60 30 C 120 30, 230 30, 292 30" stroke="#a66"/><path d="M60 30 C 120 60, 230 60, 292 30" stroke="#86a"/></g>
+      <path d="M95 92 C 95 80, 110 80, 110 86 L 330 86 L 330 100 L 110 100 C 95 100, 95 92, 95 92 Z" fill="#7dcea0" stroke="#1e8449"/>
+      <g fill="#58a" opacity=".5"><circle cx="140" cy="66" r="2"/><circle cx="180" cy="70" r="2"/><circle cx="220" cy="64" r="2"/><circle cx="250" cy="72" r="2"/><circle cx="160" cy="76" r="2"/></g>
+      <g stroke="#333" fill="#333"><line x1="130" y1="44" x2="132" y2="58"/><polygon points="132,62 128,55 136,55"/><line x1="240" y1="58" x2="240" y2="46"/><polygon points="240,42 236,49 244,49"/><line x1="200" y1="72" x2="200" y2="81"/><polygon points="200,85 196,78 204,78"/></g>
+      <g font-size="9.5" fill="#111">
+        <text x="0" y="14">arteriole (O&#8322;-rich)</text><text x="292" y="14">venule</text>
+        <text x="148" y="20">blood capillaries</text>
+        <text x="138" y="56" font-size="8.5">fluid filters out</text><text x="246" y="56" font-size="8.5">most returns</text>
+        <text x="96" y="74" font-size="8.5">interstitial fluid</text><text x="206" y="81" font-size="8.5">excess (~3 L/day)</text>
+        <text x="112" y="114"><tspan font-weight="700">lymphatic capillary</tspan> (blind-ended) &rarr; lymph vessel</text>
+      </g>
+    </svg>
+    <p class="small"><b>Lymph capillaries:</b> blind-ended, larger and leakier than blood capillaries; overlapping endothelial cells act as <b>one-way flaps</b>; anchoring filaments hold them open.</p>
+
+    <h2>Three functions of the lymphatic system</h2>
+    <ol class="small">
+      <li>Return excess interstitial fluid + proteins to blood (capillaries &rarr; vessels &rarr; trunks &rarr; ducts).</li>
+      <li>Absorb dietary fats + fat-soluble vitamins (<b>lacteals</b> in villi).</li>
+      <li>Defense: lymphocytes and macrophages in nodes, spleen, tonsils, lymphoid nodules.</li>
+    </ol>
+    <h2>Matching / MC answers from your worksheet (correct)</h2>
+    <p class="small">Edema = swelling from fluid &middot; spleen = filters blood, destroys old RBCs &middot; tonsils = trap bacteria entering throat &middot; Peyer patches = lymphoid tissue in small intestine &middot; afferent = vessel carrying lymph INTO a node &middot; NOT a lymph-return mechanism = <b>pumping of the heart</b> &middot; left arm lymph returns via <b>left subclavian vein</b> (thoracic duct) &middot; T cells develop in the <b>thymus</b>.</p>
+  </div>
+  <div class="col">
+    <h2>Organs on the models</h2>
+    <table>
+      <tr><th>Organ</th><th>Where / what it looks like</th><th>Job</th></tr>
+      <tr><td>Lymph vessels</td><td>everywhere, follow veins; thin, beaded (valves)</td><td>carry lymph toward neck</td></tr>
+      <tr><td>Lymph nodes</td><td>clusters: cervical (neck), axillary (armpit), inguinal (groin); bean-shaped</td><td>filter lymph</td></tr>
+      <tr><td>Spleen</td><td>left upper abdomen, against diaphragm, behind stomach; dark red oval</td><td>filters <b>blood</b></td></tr>
+      <tr><td>Thymus</td><td>superior mediastinum, behind sternum, above heart; 2 lobes; shrinks after puberty</td><td>T cells mature</td></tr>
+      <tr><td>Tonsils</td><td>pharyngeal/adenoid (roof of nasopharynx), palatine (sides of oropharynx), lingual (base of tongue)</td><td>trap pathogens entering throat</td></tr>
+      <tr><td>Peyer patches</td><td>wall of the <b>ileum</b></td><td>gut defense</td></tr>
+      <tr><td>Red bone marrow</td><td>inside bones</td><td>makes lymphocytes; B cells mature</td></tr>
+    </table>
+    <p><b>Primary</b> lymphatic organs (lymphocytes mature): red bone marrow (B), thymus (T). <b>Secondary</b> (meet antigen, respond): nodes, spleen, tonsils, Peyer patches, appendix.</p>
+
+    <h2>Spleen slide</h2>
+    <p><b>White pulp</b> = lymphocytes around central arteries (immune). <b>Red pulp</b> = sinuses + macrophages remove old RBCs/platelets; stores blood. Has <b>no afferent lymphatics</b> (it filters blood, not lymph).</p>
+    <table>
+      <tr><th></th><th>Lymph node</th><th>Spleen</th></tr>
+      <tr><td>Filters</td><td>lymph</td><td>blood</td></tr>
+      <tr><td>Vessels</td><td>afferent + efferent lymphatics</td><td>splenic artery/vein; no afferent lymphatics</td></tr>
+      <tr><td>Inside</td><td>cortex (follicles) + medulla</td><td>white pulp + red pulp</td></tr>
+      <tr><td>Both</td><td colspan="2">capsule, trabeculae, lymphocytes, macrophages</td></tr>
+    </table>
+    <p class="small"><b>Spleen removed:</b> liver and marrow macrophages take over RBC removal; higher risk of severe infection from encapsulated bacteria (pneumococcus, Hib, meningococcus), so vaccinate.</p>
+
+    <h2>Cells</h2>
+    <p><b>B cells</b> &rarr; plasma cells &rarr; <b>antibodies</b> (humoral immunity). <b>T cells</b> destroy infected or cancer cells and regulate (cellular immunity). <b>Macrophages/neutrophils</b> = phagocytes.</p>
+
+    <h2>Definitions</h2>
+    <table class="small">
+      <tr><td><b>Lymph</b></td><td>fluid inside lymphatic vessels, formed from plasma &rarr; interstitial fluid</td></tr>
+      <tr><td><b>Antigen</b></td><td>substance that provokes an immune response and reacts with its products</td></tr>
+      <tr><td><b>Antibody</b></td><td>protein (immunoglobulin) from plasma cells that binds one specific antigen</td></tr>
+      <tr><td><b>Agglutinogen</b></td><td>antigen on RBC surface (A, B, Rh)</td></tr>
+      <tr><td><b>Agglutination</b></td><td>clumping of RBCs/bacteria when antibodies bind them</td></tr>
+      <tr><td><b>Phagocyte</b></td><td>engulfs bacteria and debris (macrophage, neutrophil)</td></tr>
+      <tr><td><b>Metastasis</b></td><td>spread of cancer to another site, often via lymph to nodes</td></tr>
+      <tr><td><b>Edema</b></td><td>swelling from fluid in tissues (lymphedema if drainage blocked)</td></tr>
+    </table>
+  </div>
+  </div>
+  <div class="foot"><span>2 &middot; Lymphatic &amp; immune</span><b>4</b></div>
+</section>
+
+<!-- ================= PAGE 5: LYMPH FLOW + IMMUNE ================= -->
+<section class="page c2">
+  <div class="band b2"><h1>2 &middot; Lymphatic &amp; immune: trace, compare, vaccines</h1><span class="sub">flow paths &middot; blood vs lymph &middot; immune responses</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Which duct drains what</h2>
+    <svg width="362" height="150" viewBox="0 0 362 150">
+      <circle cx="70" cy="18" r="14" fill="#d6eaf8" stroke="#333"/>
+      <path d="M70 4 A14 14 0 0 0 70 32 Z" fill="#7dcea0" stroke="#333"/>
+      <rect x="45" y="34" width="50" height="58" fill="#d6eaf8" stroke="#333"/>
+      <rect x="45" y="34" width="25" height="30" fill="#7dcea0" stroke="none"/>
+      <rect x="25" y="36" width="18" height="52" fill="#7dcea0" stroke="#333"/>
+      <rect x="97" y="36" width="18" height="52" fill="#d6eaf8" stroke="#333"/>
+      <rect x="47" y="94" width="20" height="52" fill="#d6eaf8" stroke="#333"/>
+      <rect x="73" y="94" width="20" height="52" fill="#d6eaf8" stroke="#333"/>
+      <text x="22" y="30" font-size="8">pt's R</text><text x="98" y="30" font-size="8">pt's L</text>
+      <g font-size="9.5" fill="#111">
+        <rect x="130" y="16" width="10" height="10" fill="#7dcea0"/><text x="144" y="25"><tspan font-weight="700">Right lymphatic duct</tspan>: right arm +</text>
+        <text x="144" y="36">right side of head, neck, thorax ONLY</text>
+        <text x="144" y="47">&rarr; R venous angle (R subclavian v. +</text><text x="144" y="58">R internal jugular v.)</text>
+        <rect x="130" y="72" width="10" height="10" fill="#d6eaf8" stroke="#333"/><text x="144" y="81"><tspan font-weight="700">Thoracic duct</tspan>: everything else</text>
+        <text x="144" y="92">(both legs, abdomen, left arm, left</text><text x="144" y="103">head/neck/thorax) &rarr; L venous angle</text>
+        <text x="144" y="114">(L subclavian v. + L internal jugular v.)</text>
+        <text x="144" y="132" font-size="8.5" fill="#555">Anterior view: patient's right is on</text><text x="144" y="142" font-size="8.5" fill="#555">YOUR left.</text>
+      </g>
+    </svg>
+
+    <h2>Trace lymph to the blood</h2>
+    <p><b>Right foot:</b></p>
+    <div class="chain">lymph capillaries &rarr; collecting vessels of leg &rarr; popliteal + <b>inguinal nodes</b> &rarr; R <b>lumbar trunk</b> &rarr; <b>cisterna chyli</b> &rarr; <b>thoracic duct</b> &rarr; L venous angle (<b>L subclavian v.</b>) &rarr; heart</div>
+    <p><b>Right arm:</b></p>
+    <div class="chain">lymph capillaries &rarr; collecting vessels &rarr; <b>axillary nodes</b> &rarr; R <b>subclavian trunk</b> &rarr; <b>right lymphatic duct</b> &rarr; R venous angle (<b>R subclavian v.</b>)</div>
+    <p><b>Left hand:</b></p>
+    <div class="chain">lymph capillaries &rarr; axillary nodes &rarr; L subclavian trunk &rarr; end of <b>thoracic duct</b> &rarr; L venous angle (L subclavian v.)</div>
+    <p><b>Fat from the intestine:</b></p>
+    <div class="chain">chylomicrons &rarr; <b>lacteal</b> in villus (milky <b>chyle</b>) &rarr; mesenteric nodes &rarr; <b>intestinal trunk</b> &rarr; <b>cisterna chyli</b> &rarr; thoracic duct &rarr; L subclavian v. (fat <b>bypasses the liver</b>)</div>
+
+    <h2>Five trunks (what each drains)</h2>
+    <p class="small"><b>Lumbar</b>: legs, pelvis, kidneys, abdominal wall &middot; <b>Intestinal</b>: stomach, intestines, pancreas, spleen, liver &middot; <b>Bronchomediastinal</b>: thorax &middot; <b>Subclavian</b>: arms &middot; <b>Jugular</b>: head, neck. Lumbar + intestinal join at the <b>cisterna chyli</b>.</p>
+
+    <h2>Plasma vs interstitial fluid vs lymph</h2>
+    <p>Same fluid in three places. <b>Plasma</b> = liquid of blood, inside vessels. Filters out of capillaries &rarr; <b>interstitial fluid</b> bathing cells (nutrient/waste exchange). Most returns to capillaries; excess (~3 L/day) enters lymph capillaries &rarr; now called <b>lymph</b> &rarr; returned to blood at the subclavian veins.</p>
+    <p class="small"><b>Blocked drainage</b> &rarr; lymphedema. <b>Standing still</b> (no muscle pump) &rarr; ankle edema.</p>
+  </div>
+  <div class="col">
+    <h2>Blood vs lymph circulation</h2>
+    <table>
+      <tr><th></th><th>Blood</th><th>Lymph</th></tr>
+      <tr><td>Route</td><td><b>closed loop</b></td><td><b>one-way</b>, starts as blind-ended capillaries</td></tr>
+      <tr><td>Pump</td><td>heart (central pump); elastic arteries; venous return helped by muscle pump, respiratory pump, valves</td><td><b>no heart</b>: skeletal muscle pump, breathing pressure changes, pulsing of nearby arteries, smooth muscle in vessel walls, valves</td></tr>
+      <tr><td>Pressure</td><td>high</td><td>low</td></tr>
+      <tr><td>Contents</td><td>RBCs, WBCs, platelets, plasma proteins</td><td>water, solutes, some protein, lymphocytes, fat (chyle), pathogens, cancer cells; <b>no RBCs</b></td></tr>
+    </table>
+    <h3>Lymph vessels vs veins</h3>
+    <p><b>Both:</b> 3 thin tunics, low pressure, valves prevent backflow, carry fluid toward the heart. <b>But</b> lymph vessels are thinner, have <b>more valves</b>, pass through <b>nodes</b>, and carry lymph (not blood).</p>
+
+    <h2>Primary vs secondary immune response</h2>
+    <table>
+      <tr><th></th><th>Primary (1st exposure)</th><th>Secondary (memory)</th></tr>
+      <tr><td>Lag</td><td>days</td><td>hours&ndash;2 days</td></tr>
+      <tr><td>Antibody</td><td>low</td><td>faster, much higher, lasts longer</td></tr>
+      <tr><td>Person</td><td>often gets sick</td><td>usually not</td></tr>
+    </table>
+    <p><b>Vaccine</b> = harmless form of the antigen (killed/weakened pathogen, subunit, <b>toxoid</b> = inactivated toxin, mRNA) &rarr; makes <b>memory cells</b> &rarr; next real exposure gets the fast secondary response.</p>
+    <ul class="small">
+      <li><b>Herd immunity:</b> enough people immune &rarr; pathogen can't spread &rarr; protects those who can't be vaccinated.</li>
+      <li><b>Boosters:</b> memory/antibody levels fade. <b>New flu shot yearly:</b> surface antigens mutate.</li>
+    </ul>
+    <table class="small">
+      <tr><th>Disease</th><th>Key facts</th></tr>
+      <tr><td>Measles</td><td>virus; MMR (live attenuated); worst in unvaccinated, kids &lt;5, pregnant, immunocompromised</td></tr>
+      <tr><td>Tetanus</td><td>bacterium <i>C. tetani</i>; toxin &rarr; muscle spasms (lockjaw); <b>toxoid</b> vaccine</td></tr>
+      <tr><td>HPV</td><td>virus; vaccine prevents cervical + other cancers</td></tr>
+      <tr><td>Hepatitis B</td><td>virus (liver); prevents chronic hepatitis, liver cancer</td></tr>
+      <tr><td>Shingles</td><td>varicella-zoster reactivates from sensory nerves; older adults</td></tr>
+      <tr><td>Hib</td><td>bacterium; childhood meningitis</td></tr>
+    </table>
+
+    <h2>Cases</h2>
+    <p><b>Rh transfusion:</b> Rh&minus; person has <b>no anti-Rh antibodies at first</b>. 1st Rh+ exposure sensitizes (antibodies + memory cells); 2nd exposure &rarr; fast <b>agglutination</b> of donor cells. Same logic: <b>hemolytic disease of the newborn</b> (Rh&minus; mother, 2nd Rh+ baby).</p>
+    <p><b>Axillary nodes removed (breast cancer):</b> breast lymph drains to axillary nodes, so they're checked for <b>metastasis</b>. Side effect: <b>lymphedema</b> of that arm (no drainage route).</p>
+    <p><b>Sore throat + swollen neck nodes:</b> antigens reach cervical nodes &rarr; lymphocytes divide in germinal centers + immune cells gather &rarr; node enlarges, capsule stretches &rarr; tender.</p>
+  </div>
+  </div>
+  <div class="foot"><span>2 &middot; Lymphatic &amp; immune</span><b>5</b></div>
+</section>
+
+<!-- ================= PAGE 6: FLUIDS + ACID/BASE ================= -->
+<section class="page c3">
+  <div class="band b3"><h1>3 &middot; Fluid homeostasis &amp; acid/base</h1><span class="sub">egg osmosis &middot; tonicity &middot; buffers &middot; CO&#8322; and breathing</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Egg osmosis lab</h2>
+    <p><b>Setup:</b> shell dissolved in vinegar (acetic acid reacts with CaCO&#8323;), leaving a <b>differentially (selectively) permeable membrane</b>: water crosses, salt doesn't. <b>Egg = cell (ICF); beaker = ECF.</b> Blot each egg before weighing (removes surface liquid, so only water that crossed the membrane counts). Record <b>change in mass</b>, because the eggs started at different masses.</p>
+    <table>
+      <tr><th>Time (min)</th><th>0</th><th>15</th><th>30</th><th>45</th><th>60</th><th>Result</th></tr>
+      <tr><td>0% (DI water)</td><td>0</td><td>+1.6</td><td>+2.5</td><td>+3.0</td><td>+3.8</td><td>gained most &rarr; hypotonic</td></tr>
+      <tr><td>4% salt</td><td>0</td><td>+0.7</td><td>+1.0</td><td>+1.3</td><td>+1.5</td><td>gained &rarr; hypotonic</td></tr>
+      <tr><td>20% salt</td><td>0</td><td>&minus;1.3</td><td>&minus;2.0</td><td>&minus;2.0</td><td>&minus;1.9</td><td>lost &rarr; <b>hypertonic</b></td></tr>
+      <tr><td>Unknown</td><td>0</td><td>+1.5</td><td>+1.8</td><td>+2.2</td><td>+2.3</td><td>gained &rarr; hypotonic</td></tr>
+    </table>
+    <p class="small">Change in mass (g). Raw masses (g): 0% 79.6&rarr;83.4; 4% 83.6&rarr;85.1; 20% 80.3&rarr;78.4; unknown 90.9&rarr;93.2. <b>Graph: p. 19.</b></p>
+    <div class="tip">The unknown gained 2.3 g, between the 0% egg (+3.8 g) and the 4% egg (+1.5 g), so it is hypotonic to the egg and its salt concentration is between 0% and 4%.</div>
+    <ul class="small">
+      <li><b>Isotonic?</b> None in our data: every egg changed mass. An isotonic solution would show ~0 change.</li>
+      <li><b>40% salt:</b> egg loses even more water (more hypertonic) and shrinks.</li>
+      <li><b>Drink a lot of water</b> &rarr; plasma diluted (hypotonic) &rarr; water enters RBCs &rarr; swell, may burst (hemolysis).</li>
+    </ul>
+
+    <h2>Tonicity terms (mention solute AND water)</h2>
+    <svg width="362" height="82" viewBox="0 0 362 82">
+      <circle cx="55" cy="38" r="26" fill="#f5b7b1" stroke="#a93226"/><g stroke="#1f618d" fill="#1f618d"><line x1="10" y1="38" x2="26" y2="38"/><polygon points="29,38 23,35 23,41"/><line x1="100" y1="38" x2="84" y2="38"/><polygon points="81,38 87,35 87,41"/></g>
+      <ellipse cx="180" cy="38" rx="24" ry="17" fill="#f5b7b1" stroke="#a93226"/><ellipse cx="180" cy="38" rx="10" ry="6" fill="#f9d6d2"/>
+      <path d="M300 18 l6 6 l7 -4 l2 8 l8 2 l-5 7 l5 7 l-8 2 l-2 8 l-7 -4 l-6 6 l-4 -7 l-8 1 l1 -8 l-6 -5 l6 -5 l-1 -8 l8 1 Z" fill="#f5b7b1" stroke="#a93226"/>
+      <g stroke="#1f618d" fill="#1f618d"><line x1="328" y1="38" x2="350" y2="38"/><polygon points="353,38 347,35 347,41"/></g>
+      <g font-size="8.6" fill="#111" text-anchor="middle">
+        <text x="58" y="76"><tspan font-weight="700">Hypotonic</tspan>: swells/bursts</text>
+        <text x="180" y="66"><tspan font-weight="700">Isotonic</tspan> (0.9% NaCl)</text><text x="180" y="77">no net change</text>
+        <text x="300" y="76"><tspan font-weight="700">Hypertonic</tspan>: shrinks</text>
+      </g>
+    </svg>
+    <table class="small">
+      <tr><td><b>Hypotonic</b></td><td>solution has <b>less solute / more water</b> than the cell &rarr; water moves <b>into</b> cell &rarr; swells (RBC: hemolysis)</td></tr>
+      <tr><td><b>Isotonic</b></td><td><b>same</b> solute concentration &rarr; no net water movement</td></tr>
+      <tr><td><b>Hypertonic</b></td><td><b>more solute / less water</b> &rarr; water moves <b>out</b> &rarr; shrinks (RBC: crenation)</td></tr>
+    </table>
+    <p class="small"><b>Solute</b> = dissolved substance (salt); <b>solvent</b> = water. <b>Diffusion</b>: high &rarr; low concentration. <b>Osmosis</b>: water across a selectively permeable membrane toward <b>more solute</b>. <b>Tonicity</b>: a solution's ability to change cell volume. <b>Compartments:</b> ICF &asymp; 2/3 of body water; ECF = interstitial fluid + plasma.</p>
+
+    <h2>Clinical fluid cases</h2>
+    <p class="small"><b>Marathoner drinking only water:</b> sweat loses salt + water dilutes plasma Na&#8314; (<b>hyponatremia</b>) &rarr; ECF hypotonic &rarr; water enters cells &rarr; brain cells swell inside the skull &rarr; headache, confusion, seizures. Electrolyte drinks prevent it.</p>
+    <p class="small"><b>Compartment syndrome:</b> swelling or bleeding inside a muscle compartment walled by <b>inelastic fascia</b> (fracture, crush, tight cast or bandage). <b>Signs:</b> severe pain out of proportion, swelling, tightness, numbness, weakness. <b>Osmosis link:</b> damaged cells leak solutes &rarr; water follows into the tissue by osmosis &rarr; more swelling &rarr; pressure squeezes capillaries/nerves &rarr; less flow &rarr; more damage. <b>Treat:</b> remove the cast/bandage; emergency <b>fasciotomy</b>.</p>
+  </div>
+  <div class="col">
+    <h2>Buffer test: plasma vs water</h2>
+    <table>
+      <tr><th>Sample</th><th>Start pH</th><th>+2 drops 0.01 M HCl</th><th>Meaning</th></tr>
+      <tr><td><b>Expected</b> plasma</td><td>~7.4&ndash;7.5</td><td>~7.4 (barely changes)</td><td>buffered</td></tr>
+      <tr><td><b>Expected</b> water</td><td>~6.0</td><td>drops a lot (~4.5)</td><td>no buffer</td></tr>
+    </table>
+    <div class="data">Plasma 7.5 &rarr; 7.7; water 6.0 &rarr; 6.5. Adding acid can't raise pH, so these are pH-strip reading errors. If asked, give the expected pattern and say the strip was misread.</div>
+    <div class="tip">Plasma is a good buffer: its pH barely changed because <b>bicarbonate ions (HCO&#8323;&minus;)</b> bind the added H&#8314; to form carbonic acid. Water has no buffer, so its pH drops.</div>
+
+    <h2>Carbonic acid&ndash;bicarbonate system</h2>
+    <div class="chain" style="text-align:center;font-size:10pt"><b>CO&#8322; + H&#8322;O &#8652; H&#8322;CO&#8323; &#8652; H&#8314; + HCO&#8323;&minus;</b></div>
+    <ul>
+      <li><b>More CO&#8322;</b> &rarr; pushes right &rarr; more H&#8314; &rarr; <b>pH &darr;</b> (acidosis).</li>
+      <li><b>Exhaling CO&#8322;</b> &rarr; pulls left &rarr; fewer H&#8314; &rarr; <b>pH &uarr;</b>.</li>
+      <li>Too acidic: HCO&#8323;&minus; binds extra H&#8314;. Too alkaline: H&#8322;CO&#8323; releases H&#8314;.</li>
+    </ul>
+
+    <h2>Phenol red + breath (respiratory system)</h2>
+    <p><b>Colors:</b> <span style="color:#c2185b;font-weight:700">magenta = alkaline</span> &middot; <span style="color:#c0392b;font-weight:700">red = neutral</span> &middot; <span style="color:#b7950b;font-weight:700">yellow = acidic</span>.</p>
+    <div class="chain">100 mL water + 0.5 mL NaOH + phenol red &rarr; <b>magenta (ALKALINE)</b> &rarr; blow through straw &rarr; CO&#8322; + H&#8322;O &rarr; H&#8322;CO&#8323; &rarr; H&#8314; + HCO&#8323;&minus; &rarr; red &rarr; <b>yellow (ACIDIC)</b></div>
+    <div class="fix">Your sheet said the NaOH solution was "acidic" before blowing. It was <b>magenta = alkaline</b>. It became acidic only after you exhaled CO&#8322; into it.</div>
+    <p class="small"><b>Control:</b> identical tube not blown into (stays magenta). <b>After exercise:</b> color changes faster (more CO&#8322; exhaled).</p>
+
+    <h2>pH regulation</h2>
+    <table>
+      <tr><td colspan="2"><b>Normal blood pH 7.35&ndash;7.45</b> (~7.4). Below = <b>acidosis</b>; above = <b>alkalosis</b>. pH measures H&#8314;: more H&#8314; &rarr; lower pH.</td></tr>
+      <tr><td><b>Buffers</b></td><td>seconds (bicarbonate, proteins, phosphate)</td></tr>
+      <tr><td><b>Lungs</b></td><td>minutes: change breathing to blow off or keep CO&#8322;</td></tr>
+      <tr><td><b>Kidneys</b></td><td>hours&ndash;days: excrete H&#8314;, reabsorb/make HCO&#8323;&minus; (or excrete HCO&#8323;&minus; if alkaline)</td></tr>
+    </table>
+    <ul class="small">
+      <li><b>Breath-holding:</b> CO&#8322; &uarr; &rarr; pH &darr; (<b>respiratory acidosis</b>) &rarr; chemoreceptors drive faster, deeper breathing.</li>
+      <li><b>Anxious hyperventilation:</b> CO&#8322; &darr; &rarr; pH &uarr; (<b>respiratory alkalosis</b>: dizziness, tingling). Fix: slow breathing / rebreathe air.</li>
+      <li>Fast breathing raises pH; slow breathing lowers it.</li>
+    </ul>
+  </div>
+  </div>
+  <div class="foot"><span>3 &middot; Fluids, acid/base &amp; lactase</span><b>6</b></div>
+</section>
+
+<!-- ================= PAGE 7: LACTASE ================= -->
+<section class="page c3">
+  <div class="band b3"><h1>3 &middot; Lactase persistence: blood glucose &amp; breath H&#8322;</h1><span class="sub">interpret data &middot; mechanism of lactose intolerance</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>How lactose is digested</h2>
+    <div class="chain"><b>Lactase</b> (brush-border enzyme on microvilli, mostly jejunum): lactose + H&#8322;O &rarr; <b>glucose + galactose</b> &rarr; absorbed into villus capillaries &rarr; hepatic portal vein &rarr; liver &rarr; blood glucose &uarr;</div>
+    <div class="chain"><b>No lactase:</b> lactose reaches the <b>colon</b> &rarr; bacteria <b>ferment</b> it &rarr; gas (H&#8322;, CO&#8322;, methane) = bloating; acids + gas distend colon = cramps; lactose + acids hold water by osmosis = diarrhea. 30 min&ndash;2 h after dairy; worse with bigger doses.</div>
+
+    <h2>Test 1: blood glucose after 1 L milk (fasted)</h2>
+    <table>
+      <tr><th>Person</th><th>0</th><th>15</th><th>30</th><th>45</th><th>60</th><th>Change</th><th>Status</th></tr>
+      <tr><td>Spencer Wells</td><td>117</td><td>128</td><td>146</td><td>160</td><td>152</td><td>+43</td><td>persistent</td></tr>
+      <tr><td>Peter</td><td>97</td><td>111</td><td>135</td><td>154</td><td>143</td><td>+57</td><td>persistent</td></tr>
+      <tr><td>Sarah</td><td>108</td><td>116</td><td>129</td><td>141</td><td>139</td><td>+33</td><td>persistent</td></tr>
+      <tr><td>Michael</td><td>94</td><td>109</td><td>128</td><td>143</td><td>140</td><td>+49</td><td>persistent</td></tr>
+      <tr><td>Rachel</td><td>96</td><td>99</td><td>105</td><td>101</td><td>98</td><td>+9</td><td>NON</td></tr>
+      <tr><td>Katherine</td><td>95</td><td>97</td><td>99</td><td>101</td><td>102</td><td>+7</td><td>NON</td></tr>
+      <tr><td>Arthur</td><td>97</td><td>96</td><td>94</td><td>83</td><td>88</td><td>&minus;14</td><td>NON</td></tr>
+    </table>
+    <p class="small">mg/dL; time in min. Change = peak &minus; baseline (Arthur: lowest &minus; baseline). <b>Graph: p. 19.</b></p>
+    <div class="tip">Lactase splits lactose into glucose + galactose, which are absorbed, so a rise in blood glucose after milk shows lactase is working. Persistent people (Spencer, Peter, Sarah, Michael) rose 33&ndash;57 mg/dL; nonpersistent people (Rachel, Katherine, Arthur) rose 9 or less, or fell.</div>
+    <ul class="small">
+      <li><b>Why fast first?</b> Food would raise glucose by itself; fasting gives a stable baseline, so any rise is from the milk.</li>
+      <li><b>Why did Arthur fall?</b> He absorbed no glucose from the milk but was still fasting, so his cells kept using glucose (milk protein may also trigger a little insulin).</li>
+    </ul>
+
+    <h2>Test 2: hydrogen breath test</h2>
+    <table>
+      <tr><th>Person</th><th>0</th><th>30</th><th>60</th><th>90</th><th>120</th><th>Status</th></tr>
+      <tr><td>Lisa</td><td>5</td><td>6</td><td>9</td><td>8</td><td>5</td><td>persistent</td></tr>
+      <tr><td>Dan</td><td>4</td><td>9</td><td>8</td><td>29</td><td>35</td><td>NON</td></tr>
+      <tr><td>Cindy</td><td>6</td><td>8</td><td>10</td><td>31</td><td>32</td><td>NON</td></tr>
+      <tr><td>Brian</td><td>4</td><td>7</td><td>6</td><td>9</td><td>6</td><td>persistent</td></tr>
+    </table>
+    <p class="small">H&#8322; in ppm; time in min. <b>Graph: p. 19.</b></p>
+    <div class="tip">Dan (4 &rarr; 35 ppm) and Cindy (6 &rarr; 32 ppm) are lactase nonpersistent: undigested lactose reached the colon, where bacteria fermented it into H&#8322;. Lisa (5 &rarr; 5) and Brian (4 &rarr; 6) stayed low, so they digested the lactose: persistent.</div>
+  </div>
+  <div class="col">
+    <h2>Breath-test mechanism</h2>
+    <div class="chain">lactose in colon &rarr; bacteria ferment &rarr; <b>H&#8322; gas</b> &rarr; diffuses into blood &rarr; carried to lungs &rarr; <b>exhaled</b> &rarr; measured in ppm</div>
+    <ul class="small">
+      <li><b>~1 h delay</b> before the rise (60&ndash;90 min) = time for milk to reach the colon.</li>
+      <li><b>Does H&#8322; change blood pH? No.</b> H&#8322; is a neutral gas molecule; it releases no H&#8314; ions.</li>
+      <li><b>Another test:</b> the blood glucose test (or a genetic test, or a stool acidity test).</li>
+    </ul>
+
+    <h2>Compare the two tests</h2>
+    <table>
+      <tr><th></th><th>Blood glucose</th><th>Breath H&#8322;</th></tr>
+      <tr><td>Measures</td><td>sugar absorbed in small intestine</td><td>bacterial fermentation in colon</td></tr>
+      <tr><td><b>Rise means</b></td><td><b>persistent</b> (has lactase)</td><td><b>NON</b>persistent (no lactase)</td></tr>
+      <tr><td>Flat means</td><td>nonpersistent</td><td>persistent</td></tr>
+      <tr><td>Units</td><td>mg/dL</td><td>ppm</td></tr>
+    </table>
+    <p class="small"><b>Both tests flat = inconsistent:</b> test error (didn't fast, didn't drink all the milk, stopped too early), no H&#8322;-producing gut bacteria (e.g. after antibiotics), or lactose-free milk.</p>
+
+    <h2>Evolution: lactase persistence</h2>
+    <p>Lactase is normal in babies; in most mammals the gene <b>switches off after weaning</b> (~65% of adults are nonpersistent). In <b>dairy-herding populations</b> (N. Europe, E. African pastoralists), mutations kept the gene on; people who could digest milk survived and reproduced better, so it spread by <b>natural selection</b> = <b>gene&ndash;culture co-evolution</b>. Different mutations arose independently in different populations.</p>
+
+    <h2>Gastroenteritis &rarr; temporary intolerance</h2>
+    <p>Infection damages the <b>villi and brush border</b> of the <b>small intestine</b> (duodenum/jejunum), where lactase sits &rarr; less lactase &rarr; temporary lactose intolerance until the epithelium regrows (days&ndash;weeks).</p>
+    <div class="fix">Your sheet said gastroenteritis affects "the stomach / large intestine". Lactase is only on the small-intestine brush border, so that's the region to mark.</div>
+
+    <h2>Glossary for this lab</h2>
+    <table class="small">
+      <tr><td><b>Lactase persistence</b></td><td>keeping lactase into adulthood (lactose tolerant)</td></tr>
+      <tr><td><b>Nonpersistence</b></td><td>lactase switched off after weaning (lactose intolerant)</td></tr>
+      <tr><td><b>Brush border</b></td><td>microvilli of small-intestine cells; carries lactase, maltase, sucrase</td></tr>
+      <tr><td><b>Fermentation</b></td><td>bacteria break down sugar without O&#8322; &rarr; gas + acids</td></tr>
+    </table>
+  </div>
+  </div>
+  <div class="foot"><span>3 &middot; Fluids, acid/base &amp; lactase</span><b>7</b></div>
+</section>
+
+<!-- ================= PAGE 8: URINALYSIS STRIPS ================= -->
+<section class="page c4">
+  <div class="band b4"><h1>4 &middot; Urinalysis: test strips &amp; diagnosis</h1><span class="sub">normal values &middot; patients A&ndash;E &middot; what each abnormal result means</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Normal values</h2>
+    <table>
+      <tr><th>Test</th><th>Normal</th><th>Notes</th></tr>
+      <tr><td>Color</td><td>pale yellow&ndash;amber</td><td>pigment <b>urochrome</b> (urobilin, from hemoglobin breakdown); darker = more concentrated</td></tr>
+      <tr><td>Clarity</td><td>clear (fresh)</td><td>cloudy = bacteria, pus, crystals, mucus, cells</td></tr>
+      <tr><td>Odor</td><td>slightly aromatic</td><td>ammonia if left standing; fruity/sweet in diabetes; asparagus</td></tr>
+      <tr><td>pH</td><td><b>4.5&ndash;8.0</b>, avg ~6</td><td>high protein &rarr; acidic; vegetarian &rarr; alkaline</td></tr>
+      <tr><td>Specific gravity</td><td><b>1.001&ndash;1.030</b></td><td>water = 1.000; more solute = higher</td></tr>
+      <tr><td>Glucose, protein, blood, ketones, bilirubin, leukocytes, nitrite</td><td><b>negative</b></td><td>should never be present</td></tr>
+      <tr><td>Urobilinogen</td><td>small amount (normal); gut bacteria make it from bilirubin, some reabsorbed &rarr; urine</td><td>&uarr; liver disease / RBC breakdown; absent if bile duct blocked</td></tr>
+    </table>
+    <p class="small"><b>Normal contents:</b> ~95% water, urea, creatinine, uric acid, Na&#8314;, K&#8314;, Cl&minus;, phosphate, sulfate, ammonium, bicarbonate.</p>
+
+    <h2>Abnormal result &rarr; term &rarr; cause</h2>
+    <table>
+      <tr><th>Finding</th><th>Term</th><th>Likely cause</th></tr>
+      <tr><td>Glucose</td><td>glucosuria</td><td><b>diabetes mellitus</b> (carriers saturated)</td></tr>
+      <tr><td>Protein/albumin</td><td>proteinuria / albuminuria</td><td><b>glomerular damage</b>, hypertension; also heavy exercise, pregnancy</td></tr>
+      <tr><td>Blood / RBCs</td><td>hematuria</td><td>stones, infection, trauma, tumor, glomerulonephritis, menstrual contamination</td></tr>
+      <tr><td>Leukocytes (WBC/pus)</td><td>pyuria</td><td><b>UTI</b> / inflammation</td></tr>
+      <tr><td>Nitrite</td><td>&ndash;</td><td>bacteria (gram-neg, e.g. <i>E. coli</i>) turn nitrate &rarr; nitrite. <b>Nitrite + leukocytes = bacterial UTI</b></td></tr>
+      <tr><td>Ketones</td><td>ketonuria</td><td>burning fat: starvation, low-carb diet, uncontrolled diabetes</td></tr>
+      <tr><td>Bilirubin</td><td>bilirubinuria</td><td>liver disease (hepatitis, cirrhosis), blocked bile duct</td></tr>
+      <tr><td>High SG</td><td>concentrated</td><td>dehydration, fever, glucose or protein in urine</td></tr>
+      <tr><td>Low SG</td><td>dilute</td><td>lots of fluid, diuretics, diabetes insipidus</td></tr>
+    </table>
+    <p class="small"><b>Blood + on strip but no RBCs in sediment:</b> strip detects hemoglobin/myoglobin &rarr; <b>hemoglobinuria</b> (lysed RBCs) or <b>myoglobinuria</b> (muscle damage).</p>
+
+    <h2>Why they're normally absent (tie to the nephron)</h2>
+    <ul class="small">
+      <li><b>RBCs &amp; albumin</b> are too large to pass the <b>glomerular filtration membrane</b>. In urine &rarr; glomerulus damaged (or bleeding lower in the tract, for blood).</li>
+      <li><b>Glucose</b> is filtered freely but the <b>proximal convoluted tubule reabsorbs all of it</b> with Na&#8314;-linked carriers. It spills into urine only when blood glucose saturates the carriers (diabetes). Glucose in urine with normal blood sugar = tubule defect.</li>
+      <li><b>RBC casts</b> = bleeding from glomerulus/tubules (kidney origin).</li>
+    </ul>
+  </div>
+  <div class="col">
+    <h2>Patients A&ndash;E: 2 versions, use the one whose pH/SG match your card</h2><h3>Version 1: your class</h3>
+    <table>
+      <tr><th>Pt</th><th>pH</th><th>Glu</th><th>Prot</th><th>Blood</th><th>SG</th><th>Diagnosis</th></tr>
+      <tr><td>A</td><td>5</td><td>&minus;</td><td>&minus;</td><td>&minus;</td><td>1.025</td><td><b>normal / control</b></td></tr>
+      <tr><td>B</td><td>9</td><td>&minus;</td><td>&minus;</td><td><b>+</b></td><td>1.030</td><td><b>hematuria</b></td></tr>
+      <tr><td>C</td><td>6</td><td>&minus;</td><td>&minus;</td><td><b>+</b></td><td>1.015</td><td><b>hematuria</b></td></tr>
+      <tr><td>D</td><td>6</td><td><b>+</b></td><td>&minus;</td><td>+</td><td>1.015</td><td><b>diabetes mellitus</b> (glucosuria)</td></tr>
+      <tr><td>E</td><td>9</td><td>&minus;</td><td><b>trace</b></td><td>+</td><td>1.010</td><td><b>proteinuria &rarr; kidney (glomerular) damage</b></td></tr>
+    </table>
+    <p class="small">All: ketones &minus;, leukocytes &minus;, yellow, low turbidity. Your sheet showed "blood +" on B&ndash;E; each patient has <b>one</b> main abnormality, so name that one.</p>
+    <div class="tip">Patient D has glucosuria: blood glucose is so high that the PCT carriers are saturated and glucose spills into urine, which suggests diabetes mellitus.</div>
+
+    <h3>Version 2: practice site (different B&ndash;E results!)</h3>
+    <table class="small">
+      <tr><th>Pt</th><th>Look</th><th>pH</th><th>Positive</th><th>SG</th><th>Dx</th></tr>
+      <tr><td>A</td><td>yellow, clear</td><td>6</td><td>none</td><td>1.015</td><td>normal</td></tr>
+      <tr><td>B</td><td>red-tinged</td><td>6</td><td>blood</td><td>1.020</td><td>hematuria</td></tr>
+      <tr><td>C</td><td>cloudy</td><td>8</td><td>leukocytes, nitrite, trace protein</td><td>1.020</td><td>UTI</td></tr>
+      <tr><td>D</td><td>pale, clear</td><td>5</td><td>glucose, ketones</td><td>1.035</td><td>diabetes mellitus (glucose raises SG)</td></tr>
+      <tr><td>E</td><td>foamy</td><td>6</td><td>protein</td><td>1.015</td><td>proteinuria (glomerular damage)</td></tr>
+    </table>
+
+    <h2>Your own urine sample</h2>
+    <div class="data">Darker yellow, clear (one entry said turbid), "vitamin" smell; leukocytes neg, nitrite neg, protein neg, blood neg, SG 1.025, ketones/bilirubin/glucose neg, urobilinogen 0.2 (normal).</div>
+    <div class="fix">pH was written as 3.0. That's impossible (range 4.5&ndash;8.0); it was a misread strip (probably 5.0&ndash;6.0).</div>
+    <ul class="small">
+      <li><b>What makes urine yellow?</b> The pigment <b>urochrome</b>. Concentration only changes how dark it is.</li>
+      <li><b>Odor:</b> diet (asparagus), bacteria turning urea &rarr; ammonia, ketones (fruity), B vitamins.</li>
+      <li><b>Color varies during the day:</b> hydration and ADH. First-morning urine is darkest (no intake overnight, ADH high). <b>Volume</b> varies with intake, sweating and ADH (high at night &rarr; less urine); caffeine/alcohol block ADH &rarr; more.</li>
+      <li><b>Why pH varies:</b> diet (protein &rarr; sulfuric/phosphoric acid &rarr; acidic; vegetarian &rarr; citrate/bicarbonate &rarr; alkaline) + kidneys excreting H&#8314; or HCO&#8323;&minus; to balance blood pH.</li>
+      <li><b>SG varies:</b> fluid intake, sweating/vomiting/diarrhea, time of day, ADH, caffeine/alcohol (inhibit ADH &rarr; lower SG), glucose or protein (higher).</li>
+    </ul>
+
+    <h2>Reading a strip</h2>
+    <p class="small">Dip briefly, drag edge on cup to remove excess, hold next to the color chart on the canister, <b>read each pad at its stated time</b>. Test one patient at a time; record all results before the next.</p>
+  </div>
+  </div>
+  <div class="foot"><span>4 &middot; Urinalysis</span><b>8</b></div>
+</section>
+
+<!-- ================= PAGE 9: SEDIMENT, SG, VOLUME ================= -->
+<section class="page c4">
+  <div class="band b4"><h1>4 &middot; Urinalysis: sediment, SG, urine volume</h1><span class="sub">crystals &middot; casts &middot; urinometer &middot; DM vs DI vs kidney failure</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Crystals: shape &rarr; name &rarr; urine pH</h2>
+    <svg width="362" height="118" viewBox="0 0 362 118">
+      <g transform="translate(8,8)"><rect x="6" y="6" width="38" height="38" fill="#fdfefe" stroke="#333" stroke-width="1.5"/><line x1="6" y1="6" x2="44" y2="44" stroke="#333"/><line x1="44" y1="6" x2="6" y2="44" stroke="#333"/></g>
+      <g transform="translate(68,8)" stroke="#333" stroke-width="2"><line x1="25" y1="25" x2="8" y2="4"/><line x1="25" y1="25" x2="42" y2="6"/><line x1="25" y1="25" x2="47" y2="28"/><line x1="25" y1="25" x2="40" y2="46"/><line x1="25" y1="25" x2="10" y2="44"/><line x1="25" y1="25" x2="3" y2="24"/></g>
+      <g transform="translate(128,8)"><path d="M4 8 L44 4 L46 30 L36 32 L36 42 L6 44 Z" fill="#fdfefe" stroke="#333" stroke-width="1.5"/></g>
+      <g transform="translate(188,8)"><polygon points="25,3 45,14 45,36 25,47 5,36 5,14" fill="#fdfefe" stroke="#333" stroke-width="1.5"/></g>
+      <g transform="translate(248,8)"><polygon points="4,18 14,6 38,6 48,18 48,40 4,40" fill="#fdfefe" stroke="#333" stroke-width="1.5"/><line x1="14" y1="6" x2="14" y2="40" stroke="#333"/><line x1="38" y1="6" x2="38" y2="40" stroke="#333"/><line x1="4" y1="18" x2="48" y2="18" stroke="#333"/></g>
+      <g transform="translate(306,8)"><path d="M6 25 Q25 2 44 25 Q25 48 6 25 Z" fill="#f4d03f" stroke="#9a7d0a" stroke-width="1.5"/></g>
+      <g font-size="8.6" fill="#111" text-anchor="middle">
+        <text x="33" y="70" font-weight="700">Ca oxalate</text><text x="33" y="81">envelope, X</text><text x="33" y="92">acid/neutral</text><text x="33" y="103">most common</text><text x="33" y="113">stone</text>
+        <text x="93" y="70" font-weight="700">Ca phosphate</text><text x="93" y="81">thin needles, starburst</text><text x="93" y="92">alkaline</text>
+        <text x="153" y="70" font-weight="700">cholesterol</text><text x="153" y="81">flat notched</text><text x="153" y="92">plates</text><text x="153" y="103">(abnormal)</text>
+        <text x="213" y="70" font-weight="700">cystine</text><text x="213" y="81">hexagon</text><text x="213" y="92">acid</text><text x="213" y="103">(abnormal)</text>
+        <text x="274" y="70" font-weight="700">struvite</text><text x="274" y="81">"coffin lid"</text><text x="274" y="92">alkaline</text><text x="274" y="103">UTI</text>
+        <text x="331" y="70" font-weight="700">uric acid</text><text x="331" y="81">barrel/rhomb,</text><text x="331" y="92">yellow; acid;</text><text x="331" y="103">gout, meat</text>
+      </g>
+    </svg>
+    <p class="small"><b>Struvite vs Ca phosphate:</b> struvite = single chunky 3-D prisms (ends slanted = coffin lid, may look square in a photo); Ca phosphate = thin needles radiating from a center. <b>Struvite story:</b> pH 8, cloudy, ammonia smell, coffin lids &rarr; UTI with <b>urea-splitting bacteria</b> (urea &rarr; ammonia &rarr; pH &uarr; &rarr; struvite forms). Expect leukocytes + nitrite +. <b>Uric acid:</b> gout, high-meat (purine) diet. Crystals = precipitated salts; shape depends on pH; a few are normal, many = stone risk.</p>
+    <p class="small"><b>By urine pH.</b> Acid urine: calcium oxalate, uric acid, cystine, sodium urate, amorphous urates, leucine, tyrosine. Alkaline urine: triple phosphate (struvite), calcium phosphate, ammonium urate, calcium carbonate, amorphous phosphates.</p>
+
+    <h2>Casts vs crystals</h2>
+    <svg width="362" height="56" viewBox="0 0 362 56">
+      <g stroke="#555" stroke-width="1.3">
+        <rect x="4" y="8" width="62" height="20" rx="10" fill="#f8f9f9"/>
+        <rect x="76" y="8" width="62" height="20" rx="10" fill="#fdecea"/><g fill="#e74c3c" stroke="none"><circle cx="90" cy="18" r="4"/><circle cx="104" cy="15" r="4"/><circle cx="118" cy="20" r="4"/><circle cx="128" cy="15" r="3"/></g>
+        <rect x="148" y="8" width="62" height="20" rx="10" fill="#f4ecf7"/><g fill="#7d3c98" stroke="none"><circle cx="162" cy="18" r="4"/><circle cx="178" cy="16" r="4"/><circle cx="194" cy="19" r="4"/></g>
+        <rect x="220" y="8" width="62" height="20" rx="10" fill="#f2f3f4"/><g fill="#555" stroke="none"><circle cx="232" cy="14" r="1.5"/><circle cx="240" cy="21" r="1.5"/><circle cx="250" cy="15" r="1.5"/><circle cx="258" cy="22" r="1.5"/><circle cx="266" cy="13" r="1.5"/><circle cx="272" cy="20" r="1.5"/></g>
+        <path d="M292 8 L352 8 L356 18 L352 28 L292 28 L296 22 L292 18 Z" fill="#e8e8e8"/>
+      </g>
+      <g font-size="8.6" text-anchor="middle"><text x="35" y="40">hyaline</text><text x="35" y="50">(may be normal)</text><text x="107" y="40">RBC cast</text><text x="107" y="50">glomerular bleed</text><text x="179" y="40">WBC cast</text><text x="179" y="50">kidney infection</text><text x="251" y="40">granular</text><text x="251" y="50">tubule damage</text><text x="324" y="40">waxy</text><text x="324" y="50">chronic disease</text></g>
+    </svg>
+    <p><b>Casts</b> = cylinders shaped like the tubule: protein (&plusmn; cells) molded in the lumen of the <b>distal tubule &amp; collecting duct</b>, so they <b>prove the problem is in the kidney</b>. <b>Crystals</b> = precipitated salts; they can form anywhere, even in a standing sample.</p>
+    <p class="small">Other sediment: squamous epithelial cells (normal, from urethra/vagina), renal tubular cells, RBCs, WBCs, yeast, sperm, mucus threads, bacteria.</p>
+
+    <h2>Sediment procedure</h2>
+    <div class="chain">fill labeled tube &rarr; place <b>opposite a tube of equal volume</b> (balance; an unbalanced rotor vibrates, can break) &rarr; spin ~5 min &rarr; pour off supernatant &rarr; resuspend pellet &rarr; drop on slide + <b>Sedi-stain</b> + coverslip &rarr; scan low power, then high, for cells, casts, crystals</div>
+    <p class="small"><b>Safety:</b> body fluid, may carry pathogens: gloves; only your own sample; no food/drink; urine to toilet or designated container; strips, slides, cups, gloves into biohazard; disinfect bench; wash hands.</p>
+  </div>
+  <div class="col">
+    <h2>Specific gravity + urinometer</h2>
+    <p><b>SG</b> = density of urine compared with pure water (1.000); more dissolved solute = higher. <b>~1.005</b> = dilute (lots of fluid, diuretics, DI). <b>~1.028+</b> = concentrated (dehydration, fever, sweating, glucose/protein).</p>
+    <p><b>Urinometer:</b> float the hydrometer freely, <b>not touching the sides</b>; read where the <b>bottom of the meniscus</b> crosses the stem. The more dilute sample lets it sink deeper (lower reading).</p>
+
+    <h2>Diseases that change urine volume</h2>
+    <table>
+      <tr><th>Condition</th><th>Urine</th><th>Mechanism</th></tr>
+      <tr><td><b>Diabetes mellitus</b></td><td>large volume, <b>glucose +</b>, <b>SG high</b></td><td>glucose exceeds PCT reabsorption; glucose in tubule holds water by osmosis (<b>osmotic diuresis</b>)</td></tr>
+      <tr><td><b>Diabetes insipidus</b> (central or nephrogenic)</td><td>very large, very dilute, <b>SG low</b>, <b>no glucose</b></td><td>no ADH, or collecting ducts don't respond (nephrogenic) &rarr; no aquaporins &rarr; water not reabsorbed</td></tr>
+      <tr><td><b>Early kidney failure</b></td><td>normal or &uarr;, dilute, often at night</td><td>damaged tubules can't concentrate urine</td></tr>
+      <tr><td><b>End-stage failure</b></td><td>very little (<b>oliguria</b>) or none (<b>anuria</b>)</td><td>GFR collapses; urea, creatinine, K&#8314; build up</td></tr>
+    </table>
+    <h3>Case patients</h3>
+    <table>
+      <tr><th>Pt</th><th>Volume/day</th><th>SG</th><th>Glucose</th><th>Other</th><th>Dx</th></tr>
+      <tr><td>P</td><td>5 L</td><td>1.002</td><td>neg</td><td>very thirsty</td><td><b>diabetes insipidus</b></td></tr>
+      <tr><td>Q</td><td>4 L</td><td>1.035</td><td>pos</td><td>ketones</td><td><b>diabetes mellitus</b></td></tr>
+      <tr><td>R</td><td>0.3 L</td><td>1.010</td><td>neg</td><td>swollen ankles, high urea</td><td><b>end-stage kidney failure</b></td></tr>
+      <tr><td>S</td><td>1.5 L</td><td>1.015</td><td>neg</td><td>none</td><td><b>normal</b></td></tr>
+    </table>
+    <div class="tip">DM and DI both make a lot of urine, but in DM it is full of glucose (SG high), and in DI it is almost pure water (SG low) because ADH isn't working.</div>
+
+    <h2>Urine formation (3 processes)</h2>
+    <table>
+      <tr><td><b>Filtration</b></td><td>glomerulus &rarr; capsular space; by <b>size</b> only (water, ions, glucose, urea pass; cells and big proteins stay)</td></tr>
+      <tr><td><b>Reabsorption</b></td><td>tubule &rarr; peritubular capillaries (water, glucose, amino acids, ions); mostly in the <b>PCT</b></td></tr>
+      <tr><td><b>Secretion</b></td><td>blood &rarr; tubule (H&#8314;, K&#8314;, drugs, creatinine); PCT &amp; DCT</td></tr>
+    </table>
+    <p class="small"><b>Urine = filtered &minus; reabsorbed + secreted.</b> Glucose: filtered, then 100% reabsorbed in PCT. Urea: ~half reabsorbed passively, rest excreted.</p>
+
+    <h2>Color, odor, diet, and standing urine</h2>
+    <ul class="small">
+      <li><b>Dehydrated</b> &rarr; ADH &uarr; &rarr; more water reabsorbed &rarr; same urochrome in less water &rarr; <b>darker, higher SG</b>.</li>
+      <li><b>Diet/drugs:</b> beets &amp; some drugs = red; B vitamins = bright yellow; asparagus = odor; diabetes = sweet/fruity (acetone).</li>
+      <li><b>Urine left standing:</b> bacteria turn urea &rarr; ammonia (smell, pH &uarr;), eat glucose (falsely low), may make nitrite; cells lyse; ketones evaporate; bilirubin destroyed by light. <b>Test fresh or refrigerate.</b></li>
+    </ul>
+  </div>
+  </div>
+  <div class="foot"><span>4 &middot; Urinalysis</span><b>9</b></div>
+</section>
+
+<!-- ================= PAGE 10: MOUTH, TEETH, ESOPHAGUS ================= -->
+<section class="page c5">
+  <div class="band b5"><h1>5 &middot; Mechanical digestion: mouth, teeth, esophagus</h1><span class="sub">tooth model/slide &middot; salivary glands &middot; swallowing &middot; GERD</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Tooth (model, sketch or slide)</h2>
+    <svg width="362" height="196" viewBox="0 0 362 196">
+      <rect x="8" y="88" width="154" height="104" fill="#e5e8e8" stroke="#aaa"/>
+      <g fill="#cfd4d6"><circle cx="20" cy="110" r="3"/><circle cx="30" cy="150" r="3"/><circle cx="148" cy="120" r="3"/><circle cx="140" cy="170" r="3"/><circle cx="22" cy="178" r="3"/></g>
+      <path d="M40 70 C 30 40, 35 12, 60 10 C 75 9, 80 18, 85 18 C 90 18, 95 9, 110 10 C 135 12, 140 40, 130 70 C 128 110, 120 150, 110 172 C 104 176, 98 170, 96 150 L 92 110 L 85 104 L 78 110 L 74 150 C 72 170, 66 176, 60 172 C 50 150, 42 110, 40 70 Z" fill="#f3e2bf"/>
+      <path d="M40 70 C 30 40, 35 12, 60 10 C 75 9, 80 18, 85 18 C 90 18, 95 9, 110 10 C 135 12, 140 40, 130 70 Z" fill="#ffffff" stroke="#888"/>
+      <path d="M50 70 C 44 45, 48 22, 62 22 C 72 22, 78 28, 85 28 C 92 28, 98 22, 108 22 C 122 22, 126 45, 120 70 Z" fill="#f3e2bf"/>
+      <path d="M130 70 C 128 110, 120 150, 110 172 C 104 176, 98 170, 96 150 L 92 110 L 85 104 L 78 110 L 74 150 C 72 170, 66 176, 60 172 C 50 150, 42 110, 40 70" fill="none" stroke="#a0522d" stroke-width="2.5"/>
+      <path d="M68 82 C 66 54, 76 42, 85 42 C 94 42, 104 54, 102 82 Z" fill="#f1948a"/>
+      <line x1="75" y1="80" x2="67" y2="168" stroke="#f1948a" stroke-width="5"/><line x1="95" y1="80" x2="103" y2="168" stroke="#f1948a" stroke-width="5"/>
+      <line x1="67" y1="168" x2="64" y2="192" stroke="#c0392b" stroke-width="2"/><line x1="103" y1="168" x2="106" y2="192" stroke="#d4ac0d" stroke-width="2"/>
+      <polygon points="8,60 41,66 44,92 8,92" fill="#f1948a"/><polygon points="162,60 129,66 126,92 162,92" fill="#f1948a"/>
+      <g stroke="#555" stroke-width=".8"><line x1="160" y1="40" x2="133" y2="40"/><line x1="160" y1="48" x2="117" y2="48"/><line x1="160" y1="64" x2="100" y2="62"/><line x1="166" y1="78" x2="150" y2="76"/><line x1="166" y1="108" x2="128" y2="108"/><line x1="166" y1="128" x2="125" y2="128"/><line x1="166" y1="148" x2="150" y2="148"/><line x1="166" y1="168" x2="104" y2="160"/><line x1="166" y1="186" x2="108" y2="188"/></g>
+      <g font-size="9.3" fill="#111">
+        <text x="186" y="14" font-weight="700">CROWN</text><text x="230" y="14">(above gum)</text>
+        <text x="163" y="43"><tspan font-weight="700">enamel</tspan>: hardest; no nerves</text>
+        <text x="163" y="53"><tspan font-weight="700">dentin</tspan>: tubules carry sensation</text>
+        <text x="163" y="67"><tspan font-weight="700">pulp</tspan> cavity: nerves, vessels</text>
+        <text x="169" y="81"><tspan font-weight="700">gingiva</tspan> (gum); NECK here</text>
+        <text x="169" y="111"><tspan font-weight="700">cementum</tspan> covers root</text>
+        <text x="169" y="131">periodontal ligament &rarr; anchors</text>
+        <text x="169" y="141">cementum to <tspan font-weight="700">alveolar bone</tspan></text>
+        <text x="169" y="161"><tspan font-weight="700">root canal</tspan> &middot; ROOT (in socket)</text>
+        <text x="169" y="182">apical foramen: <tspan fill="#c0392b">artery</tspan>, <tspan fill="#9a7d0a">nerve</tspan> enter</text>
+      </g>
+    </svg>
+    <p class="small"><b>Cavity (caries) pain:</b> enamel decay = painless; reaches dentin &rarr; sensitivity (tubules); near/into pulp &rarr; severe pain, infection. For each cavity picture name: <b>tooth type</b>, <b>layers hit</b> (enamel / dentin / pulp), <b>deciduous or permanent</b>.</p>
+    <div class="fix">On the slide, also label the <b>tooth type</b> (incisor/canine/premolar/molar). Your sketch left it off.</div>
+
+    <h2>Teeth</h2>
+    <table>
+      <tr><th>Type</th><th>Shape</th><th>Job</th></tr>
+      <tr><td>Incisors</td><td>chisel, 1 root</td><td>cut</td></tr>
+      <tr><td>Canines</td><td>pointed, long root</td><td>tear</td></tr>
+      <tr><td>Premolars</td><td>2 cusps</td><td>crush</td></tr>
+      <tr><td>Molars</td><td>broad, 3&ndash;5 cusps, 2&ndash;3 roots</td><td>grind</td></tr>
+    </table>
+    <p class="small"><b>20 deciduous</b> (no premolars), <b>32 permanent</b>. Carnivore skulls: long sharp canines, blade-like cheek teeth. Herbivores: broad flat grinding molars. Humans: small canines, even teeth (omnivore).</p>
+
+    <h2>Mouth: sagittal-view labels</h2>
+    <ul class="small">
+      <li><b>Oral cavity</b>; <b>tongue</b> on the floor.</li>
+      <li><b>Hard palate</b>: bony, anterior roof. <b>Soft palate</b>: muscular, posterior, ends in the <b>uvula</b>.</li>
+      <li><b>Tonsils:</b> <b>palatine</b> (sides of oropharynx), <b>lingual</b> (base of tongue), pharyngeal/adenoid (roof of nasopharynx).</li>
+      <li><b>Salivary glands:</b> <b>parotid</b> (in front of/below ear; duct opens by upper 2nd molar), <b>submandibular</b> (under angle of mandible), <b>sublingual</b> (under tongue).</li>
+    </ul>
+    <div class="fix">Your sketch was missing the <b>submandibular gland</b>.</div>
+  </div>
+  <div class="col">
+    <h2>Saliva &amp; oral cancer</h2>
+    <p class="small"><b>Saliva:</b> moistens food into a <b>bolus</b>; <b>salivary amylase</b> starts starch digestion; dissolves food for taste; cleans and protects (lysozyme, IgA); bicarbonate protects enamel.</p>
+    <p class="small"><b>Oral cancers (station):</b> <b>squamous cell carcinoma</b> (most common; lining of tongue, floor of mouth, lips; risks: tobacco, alcohol, HPV); <b>minor salivary gland carcinoma</b> (glands in palate/lining); <b>lymphoma</b> (lymphoid tissue: tonsils, base of tongue). Mark each on your mouth sketch.</p>
+
+    <h2>Swallowing (deglutition)</h2>
+    <div class="chain">tongue pushes bolus back (<b>voluntary</b>) &rarr; reflex: <b>soft palate + uvula rise</b> to close nasopharynx &rarr; larynx rises, <b>epiglottis</b> covers glottis, breathing pauses &rarr; <b>upper esophageal sphincter</b> relaxes &rarr; <b>peristalsis</b> down esophagus &rarr; <b>lower esophageal sphincter</b> opens &rarr; stomach</div>
+    <p class="small">Food passes the oropharynx + laryngopharynx; the nasopharynx carries air only.</p>
+
+    <h2>Esophagus slide: wall layers + tissue types</h2>
+    <svg width="362" height="130" viewBox="0 0 362 130">
+      <circle cx="65" cy="65" r="60" fill="#d5d8dc"/>
+      <circle cx="65" cy="65" r="52" fill="#e59866"/>
+      <circle cx="65" cy="65" r="37" fill="#fdebd0"/>
+      <circle cx="65" cy="65" r="27" fill="#d98880"/>
+      <path d="M65 47 L70 58 L83 58 L73 66 L78 80 L65 72 L52 80 L57 66 L47 58 L60 58 Z" fill="#fff" stroke="#922"/>
+      <g stroke="#333" stroke-width=".8"><line x1="65" y1="62" x2="150" y2="12"/><line x1="88" y1="56" x2="150" y2="32"/><line x1="96" y1="72" x2="150" y2="64"/><line x1="113" y1="85" x2="150" y2="94"/><line x1="122" y1="100" x2="150" y2="118"/></g>
+      <g font-size="9.1" fill="#111">
+        <text x="153" y="14"><tspan font-weight="700">lumen</tspan> (folded when empty)</text>
+        <text x="153" y="29"><tspan font-weight="700">mucosa</tspan>: <tspan font-weight="700">nonkeratinized</tspan></text>
+        <text x="153" y="39"><tspan font-weight="700">stratified squamous</tspan> epithelium</text>
+        <text x="153" y="49">(resists abrasion) + lamina propria</text>
+        <text x="153" y="64"><tspan font-weight="700">submucosa</tspan>: areolar CT, mucous</text>
+        <text x="153" y="74">glands, vessels, nerves</text>
+        <text x="153" y="92"><tspan font-weight="700">muscularis externa</tspan>: skeletal (top</text>
+        <text x="153" y="102">1/3) &rarr; mixed &rarr; smooth (bottom 1/3)</text>
+        <text x="153" y="118"><tspan font-weight="700">adventitia</tspan>: fibrous CT (no serosa)</text>
+      </g>
+    </svg>
+    <div class="fix">The esophagus question also wants the <b>tissue types</b> in each layer (above), not just the layer names.</div>
+
+    <h2>GERD (gastroesophageal reflux disease)</h2>
+    <div class="chain"><b>lower esophageal (cardiac / gastroesophageal) sphincter</b> doesn't close properly &rarr; stomach acid refluxes up &rarr; esophagus has <b>no thick mucus barrier</b> (stratified squamous, not columnar) &rarr; acid irritates mucosa &rarr; heartburn, inflammation, damage</div>
+    <p class="small"><b>Pain receptors:</b> sensory nerve endings in the <b>mucosa/submucosa</b> of the lower esophagus; draw their axons running out through the wall. Label the <b>LES</b> as the structure that lets acid in.</p>
+    <p class="small"><b>Fish bone &rarr; punctured aorta:</b> the esophagus runs right beside the descending aorta in the posterior mediastinum, so a sharp object can pierce straight through both.</p>
+    <p class="small"><b>Esophagus sketch labels:</b> pharynx, epiglottis, esophagus, diaphragm (passes through it), gastroesophageal (lower esophageal) sphincter, stomach.</p>
+  </div>
+  </div>
+  <div class="foot"><span>5 &middot; Mechanical digestion</span><b>10</b></div>
+</section>
+
+<!-- ================= PAGE 11: STOMACH, LARGE INTESTINE ================= -->
+<section class="page c5">
+  <div class="band b5"><h1>5 &middot; Mechanical digestion: stomach &amp; large intestine</h1><span class="sub">regions &middot; ulcer &middot; colonoscopy path &middot; compare</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Stomach regions</h2>
+    <svg width="362" height="170" viewBox="0 0 362 170">
+      <path d="M72 0 L72 30 C 64 18, 40 16, 34 40 C 26 80, 40 140, 100 150 C 150 158, 195 130, 215 102 L 226 104 L 226 108 L 262 108 L 262 84 L 226 84 L 226 88 L 213 86 C 190 92, 140 98, 110 78 C 95 65, 88 50, 86 30 L 86 0 Z" fill="#f5cba7" stroke="#ba4a00" stroke-width="2"/>
+      <rect x="218" y="84" width="9" height="24" fill="#ba4a00"/>
+      <g stroke="#d35400" fill="none" stroke-width="1.2"><path d="M50 70 q8 -6 16 0 t16 0 t16 0"/><path d="M48 90 q8 -6 16 0 t16 0 t16 0 t16 0"/><path d="M60 110 q8 -6 16 0 t16 0 t16 0 t16 0 t16 0"/><path d="M95 128 q8 -6 16 0 t16 0 t16 0"/></g>
+      <line x1="40" y1="63" x2="130" y2="63" stroke="#888" stroke-dasharray="3 2"/>
+      <g font-size="9.3" fill="#111">
+        <text x="92" y="12">esophagus</text>
+        <text x="36" y="44" font-weight="700">fundus</text>
+        <line x1="88" y1="38" x2="118" y2="32" stroke="#333"/><text x="120" y="34"><tspan font-weight="700">cardia</tspan> (around esophageal opening)</text>
+        <text x="70" y="100" font-weight="700">body</text>
+        <text x="140" y="120" font-weight="700">pyloric antrum</text>
+        <line x1="223" y1="110" x2="238" y2="126" stroke="#333"/><text x="240" y="132"><tspan font-weight="700">pyloric sphincter</tspan></text>
+        <text x="266" y="100">duodenum</text>
+        <text x="122" y="60" fill="#555">lesser curvature</text>
+        <text x="20" y="165" fill="#555">greater curvature</text>
+        <line x1="128" y1="130" x2="196" y2="152" stroke="#333"/><text x="198" y="158"><tspan font-weight="700">rugae</tspan> (folds)</text>
+      </g>
+    </svg>
+    <div class="fix">On your sketch the cardia was placed mid-curvature. It is the small zone <b>right around where the esophagus enters</b>.</div>
+    <p class="small"><b>Order:</b> cardia &rarr; fundus (dome) &rarr; body &rarr; pyloric region (antrum, canal, sphincter) &rarr; duodenum. <b>Rugae</b> flatten as the stomach fills.</p>
+
+    <h2>Stomach wall &amp; cells</h2>
+    <p class="small"><b>Layers (lumen out):</b> mucosa (simple columnar epithelium with <b>gastric pits/glands</b>) &rarr; submucosa &rarr; muscularis externa with an <b>extra innermost oblique layer</b> (oblique + circular + longitudinal = churning) &rarr; serosa.</p>
+    <table class="small">
+      <tr><th>Cell</th><th>Secretes</th></tr>
+      <tr><td>Mucous cells</td><td>thick alkaline mucus</td></tr>
+      <tr><td>Parietal cells</td><td><b>HCl</b> + <b>intrinsic factor</b> (B12 absorption)</td></tr>
+      <tr><td>Chief cells</td><td><b>pepsinogen</b> (HCl activates &rarr; pepsin)</td></tr>
+      <tr><td>G cells</td><td><b>gastrin</b> (&uarr; acid, motility)</td></tr>
+    </table>
+    <p class="small"><b>Why it doesn't digest itself:</b> thick alkaline mucus, tight junctions, cells replaced every few days, pepsin secreted inactive.</p>
+
+    <h2>Perforating ulcer: order destroyed</h2>
+    <div class="chain"><b>mucosa &rarr; submucosa &rarr; muscularis externa &rarr; serosa</b> &rarr; hole into the peritoneal cavity (peritonitis)</div>
+    <p class="small"><b>Causes:</b> <i>H. pylori</i> infection, NSAIDs (aspirin, ibuprofen) weaken the mucus barrier.</p>
+    <p class="small"><b>Gastric phases:</b> cephalic (sight/smell/thought, vagus nerve) &rarr; gastric (stretch + gastrin &rarr; acid, pepsinogen, churning) &rarr; intestinal (chyme in duodenum &rarr; secretin, CCK slow stomach emptying).</p>
+    <h2>Fun facts (Station 6)</h2>
+    <p class="small">Strongest muscle for its size: <b>masseter</b> (jaw) &middot; hardest substance: <b>enamel</b> (teeth) &middot; removable with least effect on digestion: <b>large intestine</b> &middot; fish bone &rarr; aorta: <b>esophagus</b> &middot; extra third muscle layer: <b>stomach</b> (oblique) &middot; live without? <b>stomach</b> yes (pancreas digests protein; B12 shots replace intrinsic factor), <b>colon</b> yes (mostly water), <b>small intestine</b> no. More facts: p.13.</p>
+    <div class="fix">Your sheet said the <b>tongue</b> is the strongest muscle. The standard answer is the <b>masseter</b>.</div>
+  </div>
+  <div class="col">
+    <h2>Large intestine</h2>
+    <svg width="362" height="178" viewBox="0 0 362 178">
+      <path d="M48 140 L48 30 Q48 18 60 18 L200 22 Q214 22 214 36 L214 112 Q214 128 196 132 Q170 138 160 150 L150 160" fill="none" stroke="#e59866" stroke-width="16" stroke-linejoin="round"/>
+      <circle cx="48" cy="142" r="13" fill="#e59866"/>
+      <path d="M44 154 q-4 10 -12 16" stroke="#e59866" stroke-width="5" fill="none"/>
+      <path d="M100 134 Q 78 134 62 138" stroke="#f5cba7" stroke-width="10" fill="none"/>
+      <rect x="143" y="158" width="14" height="14" fill="#ba4a00"/>
+      <g font-size="9.2" fill="#111">
+        <text x="0" y="176">appendix</text>
+        <text x="66" y="160">cecum</text>
+        <text x="104" y="131">ileum &rarr; ileocecal valve</text>
+        <text x="0" y="86" transform="rotate(-90 30 86)">ascending</text>
+        <text x="40" y="10">R colic (hepatic) flexure</text>
+        <text x="98" y="40" font-weight="700">transverse colon</text>
+        <text x="196" y="10">L colic (splenic) flexure</text>
+        <text x="224" y="72" font-weight="700">descending</text>
+        <text x="224" y="128" font-weight="700">sigmoid colon</text>
+        <text x="162" y="160">rectum</text>
+        <text x="162" y="172">anal canal</text>
+      </g>
+    </svg>
+    <p class="small">Anterior view: the <b>cecum and ascending colon are on the patient's right</b> (your left).</p>
+    <div class="fix">Your sketch was missing the <b>ascending colon</b>, and your colonoscope path skipped the <b>sigmoid colon</b>.</div>
+    <h3>Colonoscope path (first &rarr; last)</h3>
+    <div class="chain">anus &rarr; anal canal &rarr; rectum &rarr; <b>sigmoid colon</b> &rarr; descending colon &rarr; left colic (splenic) flexure &rarr; transverse colon &rarr; right colic (hepatic) flexure &rarr; ascending colon &rarr; cecum (appendix opening, ileocecal valve)</div>
+    <p class="small"><b>Large vs small intestine:</b> haustra (pouches), <b>taeniae coli</b> (3 bands of longitudinal muscle), <b>no villi</b>, many <b>goblet cells</b> (slide: pale, goblet-shaped mucus cells in straight crypts). <b>Functions:</b> absorb water + electrolytes; bacteria ferment fiber and make vitamin K and some B; form, store, eliminate feces. <b>Colorectal cancer</b> starts as a polyp (adenoma), mostly in the distal colon/rectum, within scope reach &rarr; find &amp; remove early. Signs: blood in stool, changed habits, narrow stools, iron-deficiency anemia, or none.</p>
+
+    <h2>Lips to anus, with sphincters</h2>
+    <div class="chain small">mouth &rarr; oropharynx &rarr; laryngopharynx &rarr; <b>upper esophageal sph.</b> &rarr; esophagus &rarr; <b>lower esophageal (cardiac) sph.</b> &rarr; stomach &rarr; <b>pyloric sph.</b> &rarr; duodenum &rarr; jejunum &rarr; ileum &rarr; <b>ileocecal valve</b> &rarr; cecum &rarr; ascending &rarr; transverse &rarr; descending &rarr; sigmoid colon &rarr; rectum &rarr; anal canal &rarr; <b>internal (involuntary) + external (voluntary) anal sph.</b></div>
+
+    <h2>Epithelium by organ (structure &rarr; function)</h2>
+    <table class="small">
+      <tr><td>Esophagus</td><td>nonkeratinized stratified squamous &rarr; resists abrasion</td></tr>
+      <tr><td>Stomach</td><td>simple columnar + gastric pits &rarr; mucus, acid, pepsinogen</td></tr>
+      <tr><td>Small intestine</td><td>simple columnar + microvilli + goblet cells on villi &rarr; absorption</td></tr>
+      <tr><td>Large intestine</td><td>simple columnar, many goblet cells, no villi &rarr; water absorption, lubrication</td></tr>
+    </table>
+
+    <h2>Compare</h2>
+    <p class="small"><b>Mechanical vs chemical digestion:</b> mechanical = physical breakup (chewing, churning, segmentation) &rarr; more surface area, molecules unchanged. Chemical = enzymes break bonds (amylase on starch; pepsin + HCl on protein).</p>
+    <p class="small"><b>Peristalsis vs segmentation:</b> peristalsis = circular muscle contracts behind, relaxes ahead &rarr; <b>moves food one way</b> (esophagus &rarr; intestines). Segmentation = neighboring segments alternate &rarr; <b>mixes</b> chyme with enzymes and wall (mainly small intestine).</p>
+
+  </div>
+  </div>
+  <div class="foot"><span>5 &middot; Mechanical digestion</span><b>11</b></div>
+</section>
+
+<!-- ================= PAGE 12: ENZYME LAB ================= -->
+<section class="page c6">
+  <div class="band b6"><h1>6 &middot; Digestive physiology: the enzyme tubes</h1><span class="sub">which enzyme, which substrate, which pH &middot; Benedict &middot; temperature</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Six tubes at 37 &deg;C: what SHOULD happen</h2>
+    <table>
+      <tr><th>Tube</th><th>Region</th><th>Contents</th><th>Enzyme</th><th>pH</th><th>Expected</th></tr>
+      <tr><td>1s</td><td>mouth</td><td>starch</td><td>salivary amylase</td><td>7</td><td><b>digested</b>: Benedict + (green/yellow/orange)</td></tr>
+      <tr><td>1e</td><td>mouth</td><td>egg white</td><td>salivary amylase</td><td>7</td><td><b>no</b>: wrong substrate (amylase doesn't digest protein)</td></tr>
+      <tr><td>2s</td><td>stomach</td><td>starch</td><td>pepsin</td><td>2</td><td><b>no</b>: wrong substrate; Benedict stays blue</td></tr>
+      <tr><td>2e</td><td>stomach</td><td>egg white</td><td>pepsin</td><td>2</td><td><b>digested</b>: edges eaten away, cloudy</td></tr>
+      <tr><td>3s</td><td>duodenum</td><td>starch</td><td>pancreatic amylase</td><td><b>7&ndash;8</b></td><td><b>digested</b>: Benedict +</td></tr>
+      <tr><td>3e</td><td>duodenum</td><td>egg white</td><td>trypsin</td><td><b>7&ndash;8</b></td><td><b>digested</b></td></tr>
+    </table>
+    <div class="tip">Each enzyme is specific to one substrate (its active site fits only that molecule) and works best near its optimal pH. Amylase digests starch only; pepsin and trypsin digest protein only.</div>
+
+    <div class="data">1s yellow (+, correct) &middot; 1e "eaten away" (should be no change: contamination/error) &middot; 2s blue/yellow (should be blue) &middot; 2e nothing happened (should be digested: failed) &middot; 3s dark yellow (+, correct) &middot; 3e eaten away (correct).</div>
+    <div class="fix">Your table used <b>pH 5 for the duodenum</b>. It's <b>7&ndash;8</b>: pancreatic bicarbonate neutralizes stomach acid.</div>
+
+    <h2>Reading the results</h2>
+    <p><b>Benedict's</b> (tests for reducing sugars, e.g. maltose; heat ~90 &deg;C bath 1+ min):</p>
+    <div class="chain" style="text-align:center"><span style="color:#1f618d;font-weight:700">blue</span> = no sugar (no digestion) &rarr; <span style="color:#1e8449;font-weight:700">green</span> &rarr; <span style="color:#b7950b;font-weight:700">yellow</span> &rarr; <span style="color:#ca6f1e;font-weight:700">orange</span> &rarr; <span style="color:#922b21;font-weight:700">brick red</span> = most sugar</div>
+    <p class="small">Starch itself is <b>not</b> a reducing sugar, so a positive Benedict test means amylase broke starch into maltose.</p>
+    <p><b>Egg white digested:</b> piece smaller, ragged/eroded translucent edges, fluid cloudy (or flecks gone).</p>
+
+    <h2>Temperature</h2>
+    <table>
+      <tr><td><b>37 &deg;C</b></td><td>body temperature = optimum</td></tr>
+      <tr><td><b>0 &deg;C</b></td><td>molecules move slowly &rarr; reaction nearly stops, but the enzyme is <b>not damaged</b> (works again when warmed)</td></tr>
+      <tr><td><b>100 &deg;C</b></td><td><b>denatured</b>: shape and active site destroyed permanently</td></tr>
+    </table>
+  </div>
+  <div class="col">
+    <h2>Controls (what each one proves)</h2>
+    <table class="small">
+      <tr><td>Substrate + water (no enzyme)</td><td>substrate doesn't break down on its own</td></tr>
+      <tr><td>Enzyme + water (no substrate)</td><td>the enzyme solution itself isn't Benedict +</td></tr>
+      <tr><td>Boiled enzyme + substrate</td><td>an active (undenatured) enzyme is required</td></tr>
+      <tr><td>Right enzyme, wrong pH</td><td>shows the effect of pH</td></tr>
+      <tr><td>Starch tested with Benedict before incubation</td><td>starch isn't a reducing sugar</td></tr>
+    </table>
+
+    <h2>"The experiment didn't work": why?</h2>
+    <p class="small">Cross-contaminated enzymes or droppers (why solutions were kept in separate parts of the room); mislabeled or swapped tubes; pH never adjusted (pepsin needs ~2); old/denatured enzyme; too little time at 37 &deg;C; egg piece too thick; bath below 90 &deg;C for Benedict's.</p>
+    <p class="small"><b>Test tube vs real gut:</b> tubes had real enzymes, the right pH and 37 &deg;C. But the real tract also mixes mechanically (chewing, churning, segmentation, peristalsis), uses many enzymes in sequence, changes pH by region, and absorbs the products.</p>
+
+    <h2>Who digests what, where</h2>
+    <table>
+      <tr><th>Food</th><th>Enzymes (where)</th><th>Absorbed as</th></tr>
+      <tr><td><b>Carbs</b></td><td>salivary amylase (mouth) &rarr; pancreatic amylase (duodenum) &rarr; brush-border maltase, sucrase, lactase</td><td>glucose, fructose, galactose &rarr; blood</td></tr>
+      <tr><td><b>Protein</b></td><td>pepsin (stomach) &rarr; trypsin, chymotrypsin (duodenum) &rarr; brush-border peptidases</td><td>amino acids &rarr; blood</td></tr>
+      <tr><td><b>Fat</b></td><td>bile salts <b>emulsify</b> (not an enzyme) &rarr; pancreatic lipase</td><td>fatty acids + monoglycerides &rarr; chylomicrons &rarr; <b>lacteals</b></td></tr>
+    </table>
+
+    <h2>pH switches along the tract</h2>
+    <div class="chain">mouth pH ~7: salivary amylase works &rarr; stomach pH 1&ndash;2: amylase <b>denatured</b>, pepsin works &rarr; duodenum pH 7&ndash;8 (pancreatic <b>bicarbonate</b>): pepsin <b>inactivated</b>, pancreatic amylase + trypsin take over</div>
+
+    <h2>Zymogens (inactive precursors)</h2>
+    <p class="small">Active proteases would digest the cells that make them, so they're secreted inactive. <b>Pepsinogen</b> (chief cells) &rarr; pepsin by <b>HCl</b>. <b>Trypsinogen</b> &rarr; trypsin by brush-border <b>enteropeptidase</b>; trypsin activates the rest. Premature activation inside the pancreas = <b>pancreatitis</b>.</p>
+
+    <h2>Digestive hormones</h2>
+    <table class="small">
+      <tr><th>Hormone</th><th>Trigger</th><th>Effect</th></tr>
+      <tr><td>Gastrin</td><td>food in stomach</td><td>&uarr; acid, motility</td></tr>
+      <tr><td>Secretin</td><td>acid chyme in duodenum</td><td>bicarbonate from pancreatic duct cells</td></tr>
+      <tr><td>CCK</td><td>fat, protein in duodenum</td><td>pancreatic enzymes; <b>gallbladder contracts</b>; hepatopancreatic sphincter relaxes; slows stomach emptying</td></tr>
+    </table>
+  </div>
+  </div>
+  <div class="foot"><span>6 &middot; Digestive physiology</span><b>12</b></div>
+</section>
+
+<!-- ================= PAGE 13: VILLI, LIVER, PANCREAS ================= -->
+<section class="page c6">
+  <div class="band b6"><h1>6 &middot; Small intestine, liver, gallbladder, pancreas</h1><span class="sub">villus &middot; lobule &middot; bile &amp; drug traces &middot; jaundice</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Small intestine slide: villus</h2>
+    <svg width="362" height="150" viewBox="0 0 362 150">
+      <path d="M30 145 L30 40 C 30 8, 100 8, 100 40 L100 145" fill="#f5eef8" stroke="#6c3483" stroke-width="9"/>
+      <g stroke="#6c3483" stroke-width="1"><line x1="24" y1="50" x2="20" y2="50"/><line x1="24" y1="60" x2="20" y2="60"/><line x1="24" y1="70" x2="20" y2="70"/><line x1="24" y1="80" x2="20" y2="80"/><line x1="106" y1="50" x2="110" y2="50"/><line x1="106" y1="60" x2="110" y2="60"/><line x1="106" y1="70" x2="110" y2="70"/></g>
+      <g fill="#fff" stroke="#6c3483"><ellipse cx="30" cy="95" rx="3.5" ry="6"/><ellipse cx="100" cy="85" rx="3.5" ry="6"/><ellipse cx="65" cy="13" rx="6" ry="3.5"/></g>
+      <path d="M44 145 L44 45 C 44 25, 86 25, 86 45 L86 145" fill="none" stroke="#e74c3c" stroke-width="2.5"/>
+      <g stroke="#e74c3c" stroke-width="1.5"><line x1="44" y1="60" x2="86" y2="70"/><line x1="44" y1="85" x2="86" y2="95"/><line x1="44" y1="110" x2="86" y2="120"/></g>
+      <path d="M60 145 L60 50 C 60 42, 70 42, 70 50 L70 145" fill="#a9dfbf" stroke="#1e8449" stroke-width="1.5"/>
+      <g stroke="#333" stroke-width=".8"><line x1="104" y1="40" x2="150" y2="14"/><line x1="111" y1="60" x2="150" y2="36"/><line x1="104" y1="85" x2="150" y2="58"/><line x1="86" y1="100" x2="150" y2="82"/><line x1="65" y1="120" x2="150" y2="106"/><line x1="100" y1="140" x2="150" y2="132"/></g>
+      <g font-size="9.2" fill="#111">
+        <text x="153" y="17"><tspan font-weight="700">simple columnar epithelium</tspan></text>
+        <text x="153" y="39"><tspan font-weight="700">microvilli</tspan> = brush border (lactase,</text><text x="153" y="49">maltase, sucrase); more surface area</text>
+        <text x="153" y="61"><tspan font-weight="700">goblet cells</tspan> (white): mucus</text>
+        <text x="153" y="85"><tspan font-weight="700">blood capillaries</tspan>: sugars, amino</text><text x="153" y="95">acids &rarr; hepatic portal vein &rarr; liver</text>
+        <text x="153" y="109"><tspan font-weight="700">lacteal</tspan> (green): fats as</text><text x="153" y="119">chylomicrons &rarr; lymph</text>
+        <text x="153" y="135">base: crypts, submucosa</text>
+      </g>
+    </svg>
+    <p class="small"><b>Surface area:</b> circular folds &rarr; villi &rarr; microvilli. <b>Duodenum:</b> receives chyme, bile, pancreatic juice; most chemical digestion. <b>Jejunum:</b> most absorption; tall finger-like villi (your slide). <b>Ileum:</b> absorbs bile salts + B12; <b>Peyer patches</b>; ends at ileocecal valve.</p>
+
+    <h2>Liver lobule slide</h2>
+    <svg width="362" height="150" viewBox="0 0 362 150">
+      <polygon points="145,75 112.5,131 47.5,131 15,75 47.5,19 112.5,19" fill="#fadbd8" stroke="#922b21" stroke-width="1.5"/>
+      <g stroke="#c0392b" stroke-width="1" opacity=".55"><line x1="80" y1="75" x2="145" y2="75"/><line x1="80" y1="75" x2="112.5" y2="131"/><line x1="80" y1="75" x2="47.5" y2="131"/><line x1="80" y1="75" x2="15" y2="75"/><line x1="80" y1="75" x2="47.5" y2="19"/><line x1="80" y1="75" x2="112.5" y2="19"/><line x1="80" y1="75" x2="130" y2="103"/><line x1="80" y1="75" x2="80" y2="131"/><line x1="80" y1="75" x2="30" y2="103"/><line x1="80" y1="75" x2="30" y2="47"/><line x1="80" y1="75" x2="80" y2="19"/><line x1="80" y1="75" x2="130" y2="47"/></g>
+      <circle cx="80" cy="75" r="9" fill="#fff" stroke="#2471a3" stroke-width="2"/>
+      <defs><g id="triad"><circle cx="0" cy="0" r="4" fill="#2471a3"/><circle cx="7" cy="2" r="2.5" fill="#c0392b"/><circle cx="2" cy="7" r="2.5" fill="#1e8449"/></g></defs>
+      <use href="#triad" x="145" y="75"/><use href="#triad" x="112.5" y="131"/><use href="#triad" x="47.5" y="131"/><use href="#triad" x="15" y="75"/><use href="#triad" x="47.5" y="19"/><use href="#triad" x="112.5" y="19"/>
+      <g stroke-width="1.8" fill="none"><path d="M108 27 L 90 60" stroke="#c0392b" marker-end="url(#ar)"/><path d="M70 90 L 52 122" stroke="#1e8449"/></g>
+      <defs><marker id="ar" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#c0392b"/></marker></defs>
+      <polygon points="52,122 51,113 58,117" fill="#1e8449"/>
+      <g font-size="9.2" fill="#111">
+        <text x="160" y="16"><tspan font-weight="700">hexagonal lobule</tspan></text>
+        <text x="160" y="31"><tspan font-weight="700" fill="#2471a3">central vein</tspan> in the middle</text>
+        <text x="160" y="46"><tspan font-weight="700">portal triad</tspan> at each corner:</text>
+        <text x="166" y="57"><tspan fill="#2471a3">&#9679;</tspan> hepatic portal vein branch</text>
+        <text x="166" y="68"><tspan fill="#c0392b">&#9679;</tspan> hepatic artery branch</text>
+        <text x="166" y="79"><tspan fill="#1e8449">&#9679;</tspan> bile ductule</text>
+        <text x="160" y="94"><tspan fill="#c0392b" font-weight="700">blood flows IN</tspan> (corner &rarr; center)</text>
+        <text x="160" y="105">through sinusoids past hepatocytes</text>
+        <text x="160" y="120"><tspan fill="#1e8449" font-weight="700">bile flows OUT</tspan> (center &rarr; corner)</text>
+        <text x="160" y="131">in canaliculi &rarr; bile ductules</text>
+        <text x="160" y="145">plates of <tspan font-weight="700">hepatocytes</tspan> radiate out</text>
+      </g>
+    </svg>
+    <p class="small"><b>Sinusoids:</b> wide, leaky, slow flow (exchange of big molecules); <b>Kupffer cells</b> = macrophages (bacteria, old RBCs). <b>Two blood supplies:</b> hepatic artery (O&#8322;-rich) + hepatic portal vein (nutrient-rich from stomach, intestines, pancreas, spleen). Portal system = two capillary beds in series &rarr; everything absorbed passes the liver first (<b>first-pass metabolism</b>).</p>
+
+    <h2>Codeine trace (C and M on your diagram)</h2>
+    <div class="chain">small intestine epithelium &rarr; capillaries &rarr; superior mesenteric v. &rarr; <b>hepatic portal vein ("C")</b> &rarr; liver sinusoids &rarr; <b>hepatocytes ("M": codeine &rarr; morphine)</b> &rarr; central vein &rarr; hepatic veins &rarr; IVC &rarr; right atrium &rarr; body</div>
+    <div class="fix">You wrote C and M next to the falciform ligament. <b>C goes on the hepatic portal vein, M in the hepatocytes.</b></div>
+  </div>
+  <div class="col">
+    <h2>Bile ducts, gallbladder, pancreas</h2>
+    <svg width="362" height="168" viewBox="0 0 362 168">
+      <path d="M10 10 C 60 0, 170 0, 200 20 C 180 50, 120 60, 60 60 C 30 60, 8 40, 10 10 Z" fill="#cd6155" opacity=".75"/>
+      <line x1="105" y1="5" x2="112" y2="52" stroke="#fff" stroke-width="2"/>
+      <path d="M175 92 L 96 92 C 84 92, 80 100, 80 110 L 80 140 C 80 152, 90 158, 102 158 L 210 158" fill="none" stroke="#e59866" stroke-width="13"/>
+      <path d="M96 112 C 96 100, 130 100, 150 108 C 200 112, 260 100, 305 96 L 305 112 C 260 120, 200 128, 150 134 C 140 148, 96 150, 96 135 Z" fill="#f9e79f" stroke="#b7950b"/>
+      <path d="M300 104 C 240 112, 170 120, 130 126 L 90 130" stroke="#b7950b" stroke-width="2.5" fill="none"/>
+      <g stroke="#1e8449" stroke-width="4" fill="none"><path d="M80 40 L 108 60"/><path d="M140 40 L 112 60"/><path d="M110 60 L 110 124 L 90 130"/><path d="M110 72 L 66 72"/></g>
+      <path d="M66 72 C 56 58, 30 60, 32 76 C 34 90, 58 90, 66 72 Z" fill="#82e0aa" stroke="#1e8449"/>
+      <circle cx="88" cy="130" r="4.5" fill="#6c3483"/>
+      <g stroke="#333" stroke-width=".8"><line x1="112" y1="66" x2="182" y2="56"/><line x1="111" y1="110" x2="182" y2="76"/><line x1="90" y1="72" x2="182" y2="38"/></g>
+      <g font-size="9" fill="#111">
+        <text x="14" y="22">R lobe</text><text x="166" y="32">L lobe</text>
+        <text x="116" y="12">falciform lig.</text>
+        <text x="18" y="48">R &amp; L hepatic ducts</text>
+        <text x="184" y="41">cystic duct</text>
+        <text x="184" y="59">common hepatic duct</text>
+        <text x="184" y="79">common bile duct (behind duodenum)</text>
+        <text x="2" y="102">gallbladder</text>
+        <text x="2" y="124">duodenum</text>
+        <text x="2" y="142">ampulla &#9679;</text>
+        <text x="212" y="100" font-weight="700">pancreas</text><text x="310" y="108">tail</text><text x="108" y="143" font-weight="700">head</text>
+        <text x="200" y="138">pancreatic duct</text>
+      </g>
+    </svg>
+    <p class="small"><b>Liver labels:</b> right + left lobes separated by the <b>falciform ligament</b>, which attaches the liver to the <b>diaphragm and anterior abdominal wall</b>. Gallbladder sits under the right lobe.</p>
+    <div class="fix">Your liver sketch didn't label the <b>right and left lobes</b>.</div>
+
+    <h2>Bile trace ("B" = where bile is made)</h2>
+    <div class="chain"><b>hepatocytes ("B")</b> &rarr; bile canaliculi &rarr; bile ductules &rarr; R &amp; L hepatic ducts &rarr; common hepatic duct &rarr; (cystic duct &harr; <b>gallbladder</b> stores/concentrates) &rarr; common bile duct &rarr; hepatopancreatic ampulla &rarr; duodenum</div>
+    <p class="small"><b>Bile duct blocked:</b> bile backs up into canaliculi &rarr; leaks from hepatocytes into the sinusoids &rarr; blood &rarr; bilirubin &uarr; &rarr; <b>jaundice</b>. Bile salts emulsify fat &rarr; more surface for lipase. Gallbladder releases bile when <b>CCK</b> arrives.</p>
+
+    <h2>Pancreas slide + gross</h2>
+    <p class="small"><b>Head</b> in the C-curve of the duodenum &rarr; body &rarr; <b>tail</b> toward spleen. <b>Acinar cells</b> (dark, exocrine): amylase, trypsinogen/chymotrypsinogen, lipase, nucleases. <b>Duct cells</b>: bicarbonate. <b>Islets</b> (pale, endocrine): insulin, glucagon. Main pancreatic duct joins the common bile duct at the <b>hepatopancreatic ampulla</b>.</p>
+
+    <h2>Jaundice cases</h2>
+    <div class="chain"><b>Pancreatitis &rarr; jaundice:</b> inflamed, swollen pancreatic <b>head</b> &rarr; compresses the common bile duct (it runs through the head) &rarr; bile can't reach duodenum, backs up &rarr; <b>bilirubin into blood</b> &rarr; yellow skin + eyes</div>
+    <p class="small"><b>Gallstone in common bile duct:</b> no bile to duodenum &rarr; fat poorly digested, <b>pale clay stools</b>, poor fat-soluble vitamin (A, D, E, K) absorption; bilirubin in blood &rarr; jaundice + <b>dark urine</b> (bilirubinuria). Stone at the ampulla &rarr; also blocks pancreatic duct &rarr; pancreatitis.</p>
+
+    <h2>Liver functions &amp; cirrhosis</h2>
+    <p class="small">Makes bile; stores glucose as glycogen; makes <b>albumin</b>, <b>clotting factors</b>, cholesterol, lipoproteins; detoxifies drugs, alcohol, <b>ammonia &rarr; urea</b>; stores iron, vitamins A, D, B12; Kupffer cells; excretes bilirubin. <b>Cirrhosis:</b> swollen legs (low albumin &rarr; low plasma osmotic pressure), easy bruising (few clotting factors), confusion (ammonia not converted), jaundice (bilirubin).</p>
+
+    <h2>Fun facts</h2>
+    <p class="small">Heaviest internal organ: <b>liver</b> &middot; arteries once thought to hold air: <b>hepatic arteries</b> (ancient anatomists thought all arteries carried air, because they're empty after death) &middot; once thought to be just a cushion/shock absorber: <b>pancreas</b> &middot; can live without the stomach (need B12 shots, no intrinsic factor) or colon, but <b>not the small intestine</b>.</p>
+  </div>
+  </div>
+  <div class="foot"><span>6 &middot; Digestive physiology</span><b>13</b></div>
+</section>
+
+<!-- ================= PAGE 14: KIDNEY ANATOMY + BLOOD FLOW ================= -->
+<section class="page c7">
+  <div class="band b7"><h1>7 &middot; Urinary: kidney anatomy &amp; blood flow</h1><span class="sub">frontal section &middot; trace blood &middot; predict blockages</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Kidney, frontal (coronal) section</h2>
+    <svg width="362" height="212" viewBox="0 0 362 212">
+      <path d="M100 8 C 165 8, 190 50, 188 80 C 172 88, 170 122, 188 130 C 190 165, 165 202, 100 202 C 35 202, 10 160, 10 105 C 10 50, 35 8, 100 8 Z" fill="#f0b27a" stroke="#6e2c00" stroke-width="3"/>
+      <path d="M100 20 C 150 20, 172 52, 172 82 C 162 92, 160 118, 172 128 C 172 160, 150 190, 100 190 C 46 190, 24 156, 24 105 C 24 56, 46 20, 100 20 Z" fill="#f5cba7"/>
+      <g fill="#a04000" opacity=".85">
+        <polygon points="63.6,121.8 63.6,88.2 122,105"/>
+        <polygon points="83.6,162.7 66.8,133.7 125.8,119"/>
+        <polygon points="83.6,47.3 66.8,76.3 125.8,91"/>
+        <polygon points="121.3,188.2 92.3,171.4 136,129.2"/>
+        <polygon points="121.3,21.8 92.3,38.6 136,80.8"/>
+      </g>
+      <g fill="#a04000" opacity=".35" stroke="#fff" stroke-width=".6">
+        <line x1="70" y1="95" x2="118" y2="104"/><line x1="70" y1="114" x2="118" y2="106"/>
+      </g>
+      <path d="M118 96 L 150 86 L 168 98 L 168 112 L 150 124 L 118 114 Z" fill="#f9e79f" stroke="#b7950b"/>
+      <g fill="#f9e79f" stroke="#b7950b"><circle cx="122" cy="105" r="6"/><circle cx="126" cy="119" r="6"/><circle cx="126" cy="91" r="6"/><circle cx="136" cy="129" r="6"/><circle cx="136" cy="81" r="6"/></g>
+      <path d="M166 112 C 185 130, 196 160, 204 208" fill="none" stroke="#d4ac0d" stroke-width="8"/>
+      <line x1="168" y1="94" x2="250" y2="92" stroke="#c0392b" stroke-width="6"/>
+      <line x1="168" y1="104" x2="250" y2="106" stroke="#2471a3" stroke-width="7"/>
+      <g stroke="#222" stroke-width=".8">
+        <line x1="150" y1="14" x2="214" y2="10"/><line x1="158" y1="34" x2="214" y2="26"/><line x1="108" y1="35" x2="214" y2="42"/><line x1="134" y1="77" x2="214" y2="58"/><line x1="80" y1="105" x2="214" y2="72"/>
+        <line x1="128" y1="122" x2="214" y2="124"/><line x1="148" y1="110" x2="214" y2="140"/><line x1="160" y1="118" x2="214" y2="156"/><line x1="182" y1="140" x2="214" y2="172"/>
+      </g>
+      <g font-size="9.2" fill="#111">
+        <text x="216" y="13"><tspan font-weight="700">fibrous (renal) capsule</tspan></text>
+        <text x="216" y="29"><tspan font-weight="700">cortex</tspan>: outer, pale, granular</text>
+        <text x="216" y="45"><tspan font-weight="700">renal pyramid</tspan> (medulla), striped</text>
+        <text x="216" y="61"><tspan font-weight="700">papilla</tspan> (tip of pyramid)</text>
+        <text x="216" y="75"><tspan font-weight="700">renal column</tspan> (cortex between)</text>
+        <text x="256" y="91" fill="#c0392b" font-weight="700">renal artery</text>
+        <text x="256" y="111" fill="#2471a3" font-weight="700">renal vein</text>
+        <text x="216" y="127"><tspan font-weight="700">minor calyx</tspan> (cup on papilla)</text>
+        <text x="216" y="143"><tspan font-weight="700">major calyx</tspan> &rarr; <tspan font-weight="700">renal pelvis</tspan></text>
+        <text x="216" y="159"><tspan font-weight="700">hilum</tspan> / renal sinus (fat)</text>
+        <text x="216" y="175"><tspan font-weight="700" fill="#9a7d0a">ureter</tspan></text>
+        <text x="216" y="195" fill="#555">superior pole (adrenal on top);</text><text x="216" y="206" fill="#555">inferior pole at bottom</text>
+      </g>
+    </svg>
+    <ul class="small">
+      <li><b>Cortex:</b> outer, paler, granular: renal corpuscles + convoluted tubules. <b>Medulla:</b> darker striped cone-shaped <b>pyramids</b> (loops of Henle, collecting ducts) ending in a <b>papilla</b>.</li>
+      <li><b>Renal columns:</b> cortex tissue dipping between pyramids; carry interlobar vessels. <b>Hilum:</b> medial notch for artery, vein, ureter. <b>Renal sinus:</b> space holding pelvis, calyces, vessels, nerves, fat.</li>
+      <li>Retroperitoneal, T12&ndash;L3; right kidney lower (liver). ~20&ndash;25% of cardiac output. Layers (in &rarr; out): fibrous capsule, perirenal fat capsule, renal fascia.</li>
+    </ul>
+    <div class="chain"><b>Urine path:</b> collecting duct &rarr; papillary duct &rarr; papilla &rarr; <b>minor calyx &rarr; major calyx &rarr; renal pelvis &rarr; ureter</b> &rarr; bladder &rarr; urethra</div>
+
+    <h2>Renin-angiotensin-aldosterone system (RAAS)</h2>
+    <div class="chain">&darr; BP/flow in kidney &rarr; <b>juxtaglomerular cells</b> (afferent arteriole) release <b>renin</b> &rarr; angiotensinogen &rarr; angiotensin I &rarr; (ACE, lungs) &rarr; <b>angiotensin II</b> &rarr; vasoconstriction + <b>aldosterone</b> (zona glomerulosa: Na&#8314; + water kept) + thirst + ADH &rarr; volume &amp; BP &uarr;</div>
+    <h2>Chronic kidney disease &amp; dialysis</h2>
+    <p class="small"><b>Anemia:</b> less <b>erythropoietin</b>. <b>Weak bones:</b> less vitamin D activation (calcitriol) &rarr; Ca&#178;&#8314; &darr; &rarr; PTH &uarr; &rarr; Ca pulled from bone. <b>Dialysis:</b> blood flows along a selectively permeable membrane; urea, creatinine, K&#8314;, H&#8314; diffuse into dialysis fluid; water removed by pressure. It can't replace EPO, vitamin D activation or renin, and only works during sessions.</p>
+  </div>
+  <div class="col">
+    <h2>Trace blood through the kidney</h2>
+    <div class="chain"><b>aorta &rarr; renal a. &rarr; segmental a. &rarr; interlobar a.</b> (in renal column) &rarr; <b>arcuate a.</b> (arches over pyramid base) &rarr; <b>cortical radiate (interlobular) a.</b> &rarr; <b>afferent arteriole &rarr; glomerulus &rarr; efferent arteriole</b> &rarr; peritubular capillaries / vasa recta &rarr; cortical radiate v. &rarr; arcuate v. &rarr; interlobar v. &rarr; <b>renal v. &rarr; IVC</b></div>
+    <table>
+      <tr><th>Artery</th><th>Matching vein</th></tr>
+      <tr><td>descending aorta</td><td>inferior vena cava</td></tr>
+      <tr><td>renal artery</td><td>renal vein</td></tr>
+      <tr><td>segmental artery</td><td>(no true segmental veins: interlobar veins join to form the renal vein)</td></tr>
+      <tr><td>interlobar artery</td><td>interlobar vein</td></tr>
+      <tr><td>arcuate artery</td><td>arcuate vein</td></tr>
+      <tr><td>interlobular = cortical radiate a.</td><td>interlobular / cortical radiate vein</td></tr>
+    </table>
+    <p class="small">The <b>glomerulus is a capillary bed between two arterioles</b>. The <b>afferent is wider, the efferent narrower</b>, which keeps glomerular pressure high for filtration. The efferent then feeds a <b>second capillary bed</b> (peritubular capillaries, vasa recta) that takes back reabsorbed water and solutes.</p>
+
+    <h2>Blockage rule</h2>
+    <div class="chain" style="text-align:center"><b>Pressure RISES upstream (before) the block and FALLS downstream (after) it.</b></div>
+    <table>
+      <tr><th>Described effect</th><th>Where is the block?</th></tr>
+      <tr><td>&uarr; BP going into kidney AND in glomerulus</td><td><b>efferent arteriole</b> (blood backs up into the glomerulus &rarr; filtration &uarr;). A renal-vein block also raises pressure upstream.</td></tr>
+      <tr><td>&darr; BP going into kidney AND in glomerulus</td><td><b>renal artery</b> (or aorta above the renal arteries): everything beyond loses pressure, filtration &darr;, renin &uarr; &rarr; systemic BP &uarr;</td></tr>
+      <tr><td>&uarr; BP going into kidney, &darr; BP in glomerulus</td><td><b>afferent arteriole</b> (or a vessel between, e.g. segmental): arteries before it &uarr;, glomerulus after it &darr;, filtration &darr;</td></tr>
+      <tr><td>&uarr; BP in interlobar a., &darr; in cortical radiate a.</td><td><b>arcuate artery</b>: interlobar (upstream) &uarr;; cortical radiates, afferents, glomeruli beyond &darr;; that wedge of cortex becomes ischemic</td></tr>
+    </table>
+    <div class="tip">A block in the efferent arteriole traps blood in the glomerulus, so glomerular pressure and filtration rise; vessels after it (peritubular capillaries) get less flow.</div>
+
+    <h2>Kidney dissection tips</h2>
+    <p class="small">Identify from outside: fibrous capsule, hilum, renal artery (thick wall, round), renal vein (thin, wider, collapses), ureter (whitish, muscular). Cut along the <b>frontal/coronal</b> plane to see cortex, pyramids, columns, calyces, pelvis.</p>
+  </div>
+  </div>
+  <div class="foot"><span>7 &middot; Urinary system</span><b>14</b></div>
+</section>
+
+<!-- ================= PAGE 15: NEPHRON, DISEASES, BLADDER ================= -->
+<section class="page c7">
+  <div class="band b7"><h1>7 &middot; Urinary: nephron, diseases, bladder &amp; urethra</h1><span class="sub">renal corpuscle slide &middot; 8 diseases &middot; M vs F urethra</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Nephron: filtrate path</h2>
+    <svg width="362" height="150" viewBox="0 0 362 150">
+      <rect x="0" y="0" width="210" height="62" fill="#fdf2e9"/><rect x="0" y="62" width="210" height="88" fill="#f6ddcc"/>
+      <line x1="0" y1="62" x2="210" y2="62" stroke="#999" stroke-dasharray="4 3"/>
+      <text x="3" y="58" font-size="8.5" fill="#777">CORTEX</text><text x="3" y="146" font-size="8.5" fill="#777">MEDULLA</text>
+      <circle cx="38" cy="30" r="17" fill="#fff" stroke="#0e6655" stroke-width="3"/>
+      <circle cx="38" cy="30" r="10" fill="#e74c3c"/>
+      <path d="M10 6 L 32 22" stroke="#c0392b" stroke-width="3"/><path d="M44 22 L 62 4" stroke="#c0392b" stroke-width="2"/>
+      <path d="M55 32 C 65 20, 72 44, 82 30 C 92 16, 98 44, 108 30 L 112 34" fill="none" stroke="#0e6655" stroke-width="5"/>
+      <path d="M112 34 L 112 128 C 112 140, 128 140, 128 128 L 128 52" fill="none" stroke="#0e6655" stroke-width="5"/>
+      <path d="M128 52 C 136 38, 146 56, 152 40 C 158 26, 166 46, 176 34 L 186 30" fill="none" stroke="#0e6655" stroke-width="5"/>
+      <path d="M190 6 L 190 148" stroke="#117a65" stroke-width="8"/>
+      <g font-size="9" fill="#111">
+        <text x="2" y="12" font-size="8">afferent</text><text x="62" y="10" font-size="8">efferent</text>
+        <text x="214" y="12"><tspan font-weight="700">1 glomerular (Bowman) capsule</tspan> (C)</text>
+        <text x="214" y="25"><tspan font-weight="700">2 PCT</tspan> (C): most reabsorption</text>
+        <text x="214" y="38"><tspan font-weight="700">3 descending limb</tspan> (M)</text>
+        <text x="214" y="51"><tspan font-weight="700">4 ascending limb</tspan> (M)</text>
+        <text x="214" y="64"><tspan font-weight="700">5 DCT</tspan> (C)</text>
+        <text x="214" y="77"><tspan font-weight="700">6 collecting duct</tspan> (C &rarr; through</text>
+        <text x="214" y="88">pyramid; ADH acts here)</text>
+        <text x="214" y="102">&rarr; papillary duct &rarr; minor calyx</text>
+        <text x="214" y="120" fill="#555">C = cortex, M = medulla</text>
+        <text x="214" y="132" fill="#555">red = glomerulus (capillaries)</text>
+      </g>
+    </svg>
+
+    <h2>Renal corpuscle slide</h2>
+    <p><b>Glomerulus</b> (round tuft of capillaries) inside the <b>glomerular (Bowman) capsule</b>, with a clear <b>capsular space</b> around it; found <b>only in the cortex</b>. The circles around it are cross-sections of tubules (PCT: pink, fuzzy brush border; DCT: paler, cleaner lumen). <b>Filtration:</b> blood pressure pushes water + small solutes into the capsular space; cells and big proteins stay in blood.</p>
+
+    <h2>Hydronephrosis (stone in the ureter)</h2>
+    <div class="chain">stone blocks ureter &rarr; urine backs up &rarr; pelvis + calyces swell (<b>hydronephrosis</b>) &rarr; back-pressure opposes filtration (GFR &darr;) &rarr; papillae compressed, nephrons die &rarr; stagnant urine &rarr; infection</div>
+
+    <h2>Bladder &amp; urination</h2>
+    <p class="small"><b>Lining:</b> <b>transitional epithelium</b> (stretches). <b>Wall:</b> <b>detrusor</b> (smooth muscle). <b>Trigone:</b> smooth triangle between the 2 ureter openings + the urethral opening. <b>Internal urethral sphincter:</b> smooth, <b>involuntary</b>. <b>External:</b> skeletal, <b>voluntary</b>.</p>
+    <div class="chain small">bladder fills &rarr; stretch receptors &rarr; sacral spinal cord &rarr; parasympathetic &rarr; detrusor contracts, internal sphincter relaxes &rarr; urination when the external sphincter is voluntarily relaxed</div>
+    <p class="small"><b>Spinal injury above the sacral level:</b> reflex emptying still works; conscious (brain) control is lost.</p>
+
+    <h2>Urethra: male vs female</h2>
+    <table class="small">
+      <tr><th></th><th>Female</th><th>Male</th></tr>
+      <tr><td>Length</td><td>~4 cm</td><td>~20 cm</td></tr>
+      <tr><td>Carries</td><td>urine only</td><td>urine + semen</td></tr>
+      <tr><td>Parts</td><td>one short tube; opens between clitoris and vagina</td><td>prostatic &rarr; membranous &rarr; spongy (penile)</td></tr>
+      <tr><td>On a model</td><td>no prostate; uterus behind bladder</td><td><b>prostate</b> wraps urethra below bladder</td></tr>
+    </table>
+    <ul class="small">
+      <li><b>More UTIs in females:</b> short urethra, opening near the anus &rarr; bacteria (<i>E. coli</i>) reach the bladder easily.</li>
+      <li><b>Older men: weak stream, frequency, incomplete emptying:</b> <b>BPH</b>, enlarged prostate squeezes the prostatic urethra.</li>
+      <li><b>Urine problems affect male fertility more:</b> the male urethra is shared with semen, and infection can spread to the prostate, ductus deferens and epididymis.</li>
+    </ul>
+  </div>
+  <div class="col">
+    <h2>Kidney diseases: where on the kidney</h2>
+    <table class="small">
+      <tr><th>Disease</th><th>Cause / region</th><th>Signs</th><th>Treatment</th></tr>
+      <tr><td><b>Renal artery stenosis</b></td><td>atherosclerotic plaque narrows <b>renal artery</b></td><td>&darr; flow &rarr; renin &uarr; &rarr; ang II + aldosterone (p.14) &rarr; hypertension; kidney shrinks</td><td>BP meds (ACE inhibitor), lifestyle, angioplasty/stent</td></tr>
+      <tr><td><b>Medullary cystic (MCKD)</b></td><td>inherited; cysts at <b>corticomedullary junction &amp; medulla</b> (pyramids); tubules damaged</td><td>can't concentrate: polyuria (esp. night), thirst, salt wasting; small kidneys; gout</td><td>eventual failure &rarr; dialysis/transplant</td></tr>
+      <tr><td><b>Cortical necrosis</b> <i>(your group)</i></td><td><b>outer cortex dies</b> from lost blood flow (shock, obstetric hemorrhage, sepsis); medulla spared</td><td>sudden kidney failure, little/no urine, blood in urine</td><td>treat cause, dialysis</td></tr>
+      <tr><td><b>Kidney stones</b></td><td>mostly calcium (oxalate/phosphate); also uric acid, struvite, cystine; form in <b>papillae, calyces, pelvis</b>, travel down <b>ureter</b></td><td>sudden severe flank pain to groin (renal colic), hematuria, nausea</td><td>fluids + pain meds; lithotripsy; surgery</td></tr>
+      <tr><td><b>Polycystic (PKD)</b></td><td>inherited (usually autosomal dominant); cysts throughout <b>cortex &amp; medulla</b> of both kidneys; very large kidneys</td><td>flank pain, hypertension, hematuria; failure ages 30&ndash;50; brain (berry) aneurysms, liver cysts</td><td>control BP; dialysis/transplant</td></tr>
+      <tr><td><b>Hematuria</b></td><td>a <b>sign</b>, not a disease: stones, infection, trauma, tumor, glomerular disease</td><td>pink/red/dark urine</td><td>find and treat the cause</td></tr>
+      <tr><td><b>Renal cell carcinoma</b></td><td>proximal tubule cells in the <b>cortex</b>; smoking, obesity, high BP</td><td>painless hematuria, flank pain, mass, weight loss</td><td>(partial) nephrectomy</td></tr>
+      <tr><td><b>Acute pyelonephritis</b></td><td>bacteria (<i>E. coli</i>, 75&ndash;95%) <b>ascending</b> from bladder &rarr; <b>renal pelvis</b> &rarr; medulla/cortex</td><td>fever, chills, flank pain, painful urination, pus + bacteria (WBC casts) in urine</td><td>antibiotics</td></tr>
+    </table>
+    <div class="fix">MCKD affects <b>both</b> kidneys. PKD (dominant form) usually shows up in <b>adulthood (30s&ndash;50s)</b>, not at birth.</div>
+
+    <h2>Case matching</h2>
+    <ul class="small">
+      <li>45 y, huge kidneys, high BP, parent on dialysis &rarr; <b>PKD</b>.</li>
+      <li>Sudden flank pain radiating to groin + blood in urine &rarr; <b>stone in ureter</b>.</li>
+      <li>Fever, chills, flank pain, cloudy urine &rarr; <b>acute pyelonephritis</b>.</li>
+      <li>Severe hypertension, one small kidney &rarr; <b>renal artery stenosis</b>.</li>
+      <li>Hemorrhage/shock, then sudden failure, dead outer rim &rarr; <b>cortical necrosis</b>.</li>
+    </ul>
+    <p class="small"><b>Point to on the model:</b> stones = papilla, minor/major calyx, pelvis, ureter &middot; pyelonephritis = pelvis &rarr; medulla &middot; cortical necrosis = outer cortex under capsule &middot; MCKD = pyramids + corticomedullary junction &middot; stenosis = renal artery &middot; carcinoma = cortex.</p>
+
+  </div>
+  </div>
+  <div class="foot"><span>7 &middot; Urinary system</span><b>15</b></div>
+</section>
+
+<!-- ================= PAGE 16: REPRO ANATOMY ================= -->
+<section class="page c8">
+  <div class="band b8"><h1>8 &middot; Reproductive system: identify it</h1><span class="sub">models &middot; testis, ovary, uterus slides &middot; sperm &amp; egg paths</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Male model: structures + job</h2>
+    <table class="small">
+      <tr><td><b>Testis</b></td><td>seminiferous tubules make sperm; Leydig cells make testosterone</td></tr>
+      <tr><td><b>Epididymis</b></td><td>coiled duct on back of testis; sperm mature + are stored</td></tr>
+      <tr><td><b>Ductus (vas) deferens</b></td><td>carries sperm up through inguinal canal, over bladder (cut in vasectomy)</td></tr>
+      <tr><td><b>Seminal vesicle</b></td><td>behind bladder; alkaline, fructose fluid (60&ndash;70% of semen). Alkaline neutralizes acidic urethra + vagina, protecting sperm</td></tr>
+      <tr><td><b>Ejaculatory duct</b></td><td>ductus deferens + seminal vesicle duct; runs through prostate</td></tr>
+      <tr><td><b>Prostate</b></td><td>below bladder, around urethra; milky fluid, PSA, citrate (25&ndash;30%)</td></tr>
+      <tr><td><b>Bulbourethral (Cowper) gland</b></td><td>below prostate; pre-ejaculate mucus lubricates, neutralizes urethral acid</td></tr>
+      <tr><td><b>Urethra</b></td><td>prostatic &rarr; membranous (pelvic floor) &rarr; spongy/penile</td></tr>
+      <tr><td><b>Penis</b></td><td>2 corpora cavernosa (dorsal) + corpus spongiosum (around urethra, forms glans); prepuce = foreskin</td></tr>
+      <tr><td><b>Scrotum</b></td><td>holds testes 2&ndash;3 &deg;C below body temp</td></tr>
+      <tr><td><b>Other model landmarks</b></td><td>pubic symphysis (front, by bladder) &middot; sigmoid colon &rarr; rectum &rarr; anus (back) &middot; penis shaft + glans &middot; external urethral orifice at glans tip</td></tr>
+    </table>
+    <h3>Sperm path (testis &rarr; out)</h3>
+    <div class="chain"><b>seminiferous tubules</b> &rarr; rete testis &rarr; efferent ductules &rarr; <b>epididymis</b> &rarr; <b>ductus deferens</b> &rarr; <b>ejaculatory duct</b> &rarr; prostatic &rarr; membranous &rarr; spongy <b>urethra</b> &rarr; external urethral orifice</div>
+    <div class="fix">Sperm do <b>not</b> pass through the seminal vesicles. The vesicle's duct <i>joins</i> the ductus deferens to form the ejaculatory duct.</div>
+    <p class="small"><b>Sperm structure:</b> head (haploid nucleus + <b>acrosome</b> of enzymes), midpiece (<b>mitochondria</b> &rarr; ATP), tail (flagellum).</p>
+
+    <h2>Testis slide: seminiferous tubule</h2>
+    <svg width="362" height="150" viewBox="0 0 362 150">
+      <rect x="0" y="0" width="170" height="150" fill="#fdedec"/>
+      <circle cx="82" cy="75" r="64" fill="#f5b7b1" stroke="#922b21" stroke-width="2"/>
+      <circle cx="82" cy="75" r="22" fill="#fff"/>
+      <g fill="#78281f"><circle cx="82" cy="15" r="4"/><circle cx="125" cy="32" r="4"/><circle cx="142" cy="75" r="4"/><circle cx="125" cy="118" r="4"/><circle cx="82" cy="136" r="4"/><circle cx="39" cy="118" r="4"/><circle cx="22" cy="75" r="4"/><circle cx="39" cy="32" r="4"/></g>
+      <g fill="#cd6155" stroke="#922b21"><circle cx="82" cy="34" r="7"/><circle cx="114" cy="48" r="7"/><circle cx="122" cy="80" r="7"/><circle cx="104" cy="110" r="7"/><circle cx="66" cy="114" r="7"/><circle cx="44" cy="92" r="7"/><circle cx="46" cy="56" r="7"/></g>
+      <g fill="#922b21"><circle cx="82" cy="52" r="3"/><circle cx="100" cy="62" r="3"/><circle cx="102" cy="88" r="3"/><circle cx="82" cy="98" r="3"/><circle cx="62" cy="88" r="3"/><circle cx="62" cy="62" r="3"/></g>
+      <g stroke="#555" stroke-width="1"><path d="M76 70 q6 5 0 10"/><path d="M88 70 q-6 5 0 10"/><path d="M82 65 q5 5 -2 10"/></g>
+      <g fill="#d4ac0d"><circle cx="8" cy="10" r="5"/><circle cx="16" cy="18" r="5"/><circle cx="160" cy="140" r="5"/><circle cx="152" cy="132" r="5"/><circle cx="160" cy="10" r="5"/></g>
+      <g stroke="#333" stroke-width=".8"><line x1="146" y1="75" x2="176" y2="20"/><line x1="125" y1="80" x2="176" y2="42"/><line x1="102" y1="88" x2="176" y2="66"/><line x1="82" y1="75" x2="176" y2="88"/><line x1="160" y1="140" x2="176" y2="112"/><line x1="140" y1="110" x2="176" y2="134"/></g>
+      <g font-size="9.1" fill="#111">
+        <text x="178" y="16"><tspan font-weight="700">spermatogonia</tspan> (2n) at the edge,</text><text x="178" y="26">on basement membrane; mitosis</text>
+        <text x="178" y="45"><tspan font-weight="700">primary spermatocytes</tspan> (2n, big)</text>
+        <text x="178" y="64"><tspan font-weight="700">spermatids</tspan> (n), toward lumen</text>
+        <text x="178" y="86"><tspan font-weight="700">lumen</tspan> with sperm tails</text>
+        <text x="178" y="110"><tspan font-weight="700" fill="#9a7d0a">Leydig (interstitial) cells</tspan></text><text x="178" y="120">BETWEEN tubules &rarr; testosterone</text>
+        <text x="178" y="138"><tspan font-weight="700">Sertoli cells</tspan>: tall, edge &rarr; lumen;</text><text x="178" y="148">support, nourish, inhibin</text>
+      </g>
+    </svg>
+    <p class="small">"Spermatogenic cells" = spermatocytes + spermatids together. Development runs <b>edge &rarr; lumen</b>. Testosterone (+ FSH on Sertoli cells) drives spermatogenesis.</p>
+  </div>
+  <div class="col">
+    <h2>Female model: labels</h2>
+    <svg width="362" height="190" viewBox="0 0 362 190">
+      <path d="M140 48 C 136 16, 226 16, 222 48 C 220 80, 204 104, 198 118 L 164 118 C 158 104, 142 80, 140 48 Z" fill="#f1948a" stroke="#943126" stroke-width="2"/>
+      <path d="M154 46 C 154 30, 208 30, 208 46 C 206 70, 196 92, 186 104 L 176 104 C 166 92, 156 70, 154 46 Z" fill="#fadbd8"/>
+      <path d="M162 46 C 165 38, 197 38, 200 46 C 196 64, 188 80, 181 96 C 174 80, 166 64, 162 46 Z" fill="#fff"/>
+      <rect x="166" y="118" width="30" height="22" fill="#e6b0aa" stroke="#943126"/>
+      <path d="M166 140 L 162 186 L 200 186 L 196 140 Z" fill="#f5cba7" stroke="#943126"/>
+      <path d="M142 38 C 118 28, 96 22, 70 28 C 56 31, 46 40, 40 52" fill="none" stroke="#c0392b" stroke-width="5"/>
+      <path d="M220 38 C 236 32, 250 30, 262 30" fill="none" stroke="#c0392b" stroke-width="5"/><text x="266" y="33" font-size="8" fill="#777">(cut)</text>
+      <g stroke="#c0392b" stroke-width="2"><line x1="40" y1="52" x2="32" y2="64"/><line x1="40" y1="52" x2="40" y2="66"/><line x1="40" y1="52" x2="48" y2="64"/></g>
+      <ellipse cx="62" cy="82" rx="20" ry="12" fill="#f9e79f" stroke="#b7950b"/>
+      <line x1="82" y1="80" x2="146" y2="66" stroke="#b7950b" stroke-width="2"/>
+      <g font-size="13" font-weight="700"><text x="74" y="96" fill="#1f618d">&#9733;1</text><text x="78" y="18" fill="#1e8449">&#9733;2</text><text x="200" y="66" fill="#6c3483">&#9733;3</text></g>
+      <g font-size="8.8" fill="#111">
+        <text x="160" y="12" font-weight="700">fundus</text>
+        <text x="4" y="78">fimbriae</text><text x="2" y="42">infundibulum</text>
+        <text x="86" y="40">ampulla</text><text x="112" y="28">isthmus</text>
+        <text x="36" y="108">ovary</text><text x="88" y="86" font-size="8">ovarian lig.</text>
+        <text x="226" y="60"><tspan font-weight="700">body</tspan> of uterus</text>
+        <line x1="210" y1="76" x2="236" y2="80" stroke="#333"/><text x="238" y="83">perimetrium (serosa)</text>
+        <line x1="200" y1="88" x2="236" y2="96" stroke="#333"/><text x="238" y="99">myometrium (muscle)</text>
+        <line x1="190" y1="94" x2="236" y2="112" stroke="#333"/><text x="238" y="115">endometrium (lining)</text>
+        <text x="204" y="133"><tspan font-weight="700">cervix</tspan></text>
+        <text x="204" y="168"><tspan font-weight="700">vagina</tspan></text>
+        <text x="2" y="134" fill="#1f618d">&#9733;1 ovulation (ovary surface)</text>
+        <text x="2" y="148" fill="#1e8449">&#9733;2 fertilization: AMPULLA</text>
+        <text x="2" y="162" fill="#6c3483">&#9733;3 implantation: upper</text><text x="14" y="174" fill="#6c3483">posterior uterine body wall</text>
+        <text x="2" y="188" fill="#555">round lig.: uterus (below tube) &rarr; groin</text>
+      </g>
+    </svg>
+    <p class="small"><b>External, front to back:</b> mons &rarr; <b>clitoris</b> (where labia minora meet) &rarr; urethral opening &rarr; vaginal opening; labia majora (outer), labia minora (inner) around the vestibule.</p>
+    <div class="fix">On your labeling sheet, #11 (the tube with fimbriae) is the <b>uterine tube</b>, not the uterus; the line you called "seminiferous tubule" leaving the epididymis is the <b>ductus deferens</b>; ovary #12 is a <b>secondary follicle</b> (the whole follicle, not the oocyte).</div>
+
+    <h3>Sperm path in the female</h3>
+    <div class="chain">vagina &rarr; cervix &rarr; uterus &rarr; uterine tube &rarr; meets oocyte in the <b>ampulla</b> (never enters the ovary)</div>
+    <h3>Oocyte / embryo path</h3>
+    <div class="chain">ovary (ovulation) &rarr; peritoneal cavity &rarr; <b>fimbriae</b> sweep it in &rarr; infundibulum &rarr; <b>ampulla (fertilization)</b> &rarr; isthmus (cilia + peristalsis; <b>cleavage</b> happens on the way) &rarr; uterus as morula/early blastocyst ~day 4&ndash;5 &rarr; <b>implants in endometrium ~day 6&ndash;7</b></div>
+    <p class="small"><b>Ectopic pregnancy</b> (usually tubal): narrow thin tube can't stretch or support a placenta &rarr; rupture, internal bleeding. Pregnancy test still positive (trophoblast makes hCG).</p>
+
+    <h2>Ovary slide: follicle stages</h2>
+    <svg width="362" height="124" viewBox="0 0 362 124">
+      <ellipse cx="118" cy="62" rx="114" ry="58" fill="#fdebd0" stroke="#b9770e" stroke-width="2"/>
+      <g><circle cx="26" cy="62" r="6" fill="#f5b7b1" stroke="#7d3c98" stroke-width="1.5"/></g>
+      <g><circle cx="52" cy="30" r="9" fill="#f5b7b1" stroke="#7d3c98" stroke-width="3.5"/></g>
+      <g><circle cx="88" cy="24" r="16" fill="#d7bde2"/><circle cx="92" cy="22" r="5" fill="#fff"/><circle cx="84" cy="26" r="6" fill="#f5b7b1" stroke="#c39bd3"/></g>
+      <g><circle cx="160" cy="60" r="38" fill="#d7bde2"/><circle cx="160" cy="60" r="28" fill="#fff"/><circle cx="148" cy="44" r="9" fill="#f5b7b1" stroke="#c39bd3" stroke-width="3"/></g>
+      <g><circle cx="222" cy="28" r="5" fill="#f5b7b1" stroke="#c39bd3" stroke-width="2"/></g>
+      <g><circle cx="90" cy="90" r="16" fill="#f4d03f"/></g>
+      <g><circle cx="42" cy="92" r="9" fill="#fff" stroke="#bbb"/></g>
+      <g font-size="10" font-weight="700" fill="#111"><text x="22" y="52">1</text><text x="60" y="20">2</text><text x="104" y="12">3</text><text x="194" y="100">4</text><text x="228" y="22">5</text><text x="110" y="96">6</text><text x="30" y="112">7</text></g>
+      <g font-size="8.8" fill="#111">
+        <text x="240" y="12"><tspan font-weight="700">1 primordial</tspan>: 1 flat layer</text>
+        <text x="240" y="26"><tspan font-weight="700">2 primary</tspan>: cuboidal granulosa</text>
+        <text x="240" y="40"><tspan font-weight="700">3 secondary</tspan>: antrum forming</text>
+        <text x="240" y="54"><tspan font-weight="700">4 Graafian</tspan> (vesicular): big</text>
+        <text x="250" y="65">antrum, oocyte on a mound</text>
+        <text x="240" y="79"><tspan font-weight="700">5 ovulation</tspan> (2&deg; oocyte)</text>
+        <text x="240" y="93"><tspan font-weight="700">6 corpus luteum</tspan>: progest.</text>
+        <text x="240" y="107"><tspan font-weight="700">7 corpus albicans</tspan>: scar</text>
+      </g>
+    </svg>
+    <p class="small"><b>Recognize:</b> large pink cell = <b>oocyte</b>, ringed by pink <b>zona pellucida</b>; small purple <b>granulosa cells</b> (estrogen); clear space = <b>antrum</b>. <b>Uterus slide:</b> <b>endometrium</b> = simple columnar epithelium + tubular uterine glands in stroma (functional layer shed in menses, regrows from basal layer); <b>myometrium</b> = thick interwoven smooth muscle (labor); <b>perimetrium</b> = thin serosa.</p>
+  </div>
+  </div>
+  <div class="foot"><span>8 &middot; Reproductive system</span><b>16</b></div>
+</section>
+
+<!-- ================= PAGE 17: MITOSIS/MEIOSIS, CYCLE, CONTRACEPTION ================= -->
+<section class="page c8">
+  <div class="band b8"><h1>8 &middot; Reproduction: meiosis, gametes, cycle, contraception</h1><span class="sub">compare tables &middot; case answers</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Mitosis vs meiosis</h2>
+    <table>
+      <tr><th></th><th>Mitosis</th><th>Meiosis</th></tr>
+      <tr><td>Purpose</td><td>growth, repair, replacement</td><td>make gametes (sperm, eggs)</td></tr>
+      <tr><td>Where</td><td>somatic (body) cells</td><td>germ cells in testes / ovaries</td></tr>
+      <tr><td>DNA replication</td><td>once (S phase)</td><td>once, before meiosis I only</td></tr>
+      <tr><td>Divisions / cytokinesis</td><td>1</td><td>2 (meiosis I + II)</td></tr>
+      <tr><td>Products</td><td><b>2 diploid (2n)</b>, identical</td><td><b>4 haploid (n)</b>, genetically different</td></tr>
+      <tr><td>Metaphase</td><td>chromosomes in single file</td><td>meiosis I: <b>homologous pairs</b> line up</td></tr>
+      <tr><td>Variation</td><td>none</td><td><b>crossing over</b> (prophase I) + <b>independent assortment</b></td></tr>
+    </table>
+    <p class="small"><b>Stage order:</b> (interphase) &rarr; prophase &rarr; metaphase &rarr; anaphase &rarr; telophase &rarr; cytokinesis ("PMAT"). Meiosis does PMAT twice; homologues separate in anaphase I, sister chromatids in anaphase II.</p>
+
+    <h2>Spermatogenesis (label order)</h2>
+    <div class="chain"><b>spermatogonium</b> (2n) &rarr;mitosis&rarr; <b>primary spermatocyte</b> (2n) &rarr;meiosis I&rarr; 2 <b>secondary spermatocytes</b> (n) &rarr;meiosis II&rarr; 4 <b>spermatids</b> (n) &rarr;spermiogenesis&rarr; 4 <b>sperm (spermatozoa)</b></div>
+    <div class="fix">Your sheet left a3&ndash;a5 blank. Name each numbered cell using this sequence (bigger, 2n cells first; small haploid cells and sperm last).</div>
+
+    <h2>Oogenesis + fertilization</h2>
+    <div class="chain"><b>Before birth:</b> <b>oogonium</b> (2n) &rarr;mitosis&rarr; <b>primary oocyte</b> (2n) &rarr; starts meiosis I, <b>arrests in prophase I</b><br><b>Puberty, monthly:</b> one finishes meiosis I &rarr; <b>secondary oocyte</b> (n) + <b>1st polar body</b> &rarr; arrests in <b>metaphase II</b> &rarr; ovulated<br><b>Only if a sperm enters:</b> finishes meiosis II &rarr; <b>ovum + 2nd polar body</b> &rarr; nuclei fuse &rarr; <b>zygote (2n)</b></div>
+    <table class="small">
+      <tr><th></th><th>Spermatogenesis</th><th>Oogenesis</th></tr>
+      <tr><td>Starts</td><td>puberty, for life</td><td>before birth; ends at menopause</td></tr>
+      <tr><td>Per parent cell</td><td>4 equal sperm</td><td>1 ovum + 2&ndash;3 polar bodies (unequal cytoplasm keeps nutrients in the egg)</td></tr>
+      <tr><td>Pauses</td><td>none (~64&ndash;72 days)</td><td>2 (prophase I, metaphase II)</td></tr>
+      <tr><td>Output</td><td>millions/day</td><td>~1 per month</td></tr>
+    </table>
+    <p class="small"><b>Nondisjunction:</b> homologues (anaphase I) or sister chromatids (anaphase II) fail to separate &rarr; gamete with extra/missing chromosome (e.g. trisomy 21). More common with maternal age: oocytes sit arrested for 40&ndash;50 years and their cohesion proteins wear out; sperm are made fresh.</p>
+
+    <h2>Ovarian + uterine cycle</h2>
+    <div class="chain">FSH &rarr; follicles grow &rarr; granulosa make <b>estrogen</b> &rarr; rebuilds endometrium &rarr; high estrogen &rarr; <b>LH surge</b> &rarr; <b>ovulation (~day 14)</b> &rarr; corpus luteum &rarr; <b>progesterone</b> &rarr; secretory endometrium<br>No pregnancy: CL degenerates &rarr; progesterone &darr; &rarr; menses. Pregnancy: <b>hCG</b> keeps the CL alive until the placenta takes over.</div>
+  </div>
+  <div class="col">
+    <h2>Contraceptive methods</h2>
+    <table class="small">
+      <tr><th>Method</th><th>How / where it acts</th><th>Typical failure</th><th>Pros / cons</th></tr>
+      <tr><td>Male condom</td><td>barrier traps semen; on <b>penis</b></td><td>~13%</td><td>cheap, no Rx, <b>STI protection</b> / can slip or break, latex allergy</td></tr>
+      <tr><td>Internal (female) condom</td><td>pouch lining <b>vagina</b></td><td>~21%</td><td>STI protection, latex-free / pricier, harder to insert</td></tr>
+      <tr><td>Diaphragm / cervical cap</td><td>dome covers <b>cervix</b> (+ spermicide); leave in 6 h</td><td>~17%</td><td>reusable / needs fitting; UTI risk</td></tr>
+      <tr><td>Spermicide</td><td>nonoxynol-9 kills/immobilizes sperm in <b>vagina</b></td><td>~21&ndash;28% (worst)</td><td>OTC, cheap / irritation, &uarr; HIV risk</td></tr>
+      <tr><td>Combined pill</td><td>estrogen + progestin suppress <b>FSH/LH</b> &rarr; <b>no ovulation</b>; thick cervical mucus</td><td>~7%</td><td>very effective if perfect / daily; clots, mood, nausea</td></tr>
+      <tr><td>IUD (copper or hormonal)</td><td>in <b>uterus</b>; copper toxic to sperm; hormonal thickens mucus; blocks fertilization/implantation</td><td>&lt;1%</td><td>3&ndash;12 years, forget-proof / clinician inserts; cramping, heavier periods (copper)</td></tr>
+      <tr><td>Implant</td><td>progestin rod in arm; stops ovulation</td><td>&lt;1%</td><td>3&ndash;5 years; fertility returns fast</td></tr>
+      <tr><td>Depo shot</td><td>progestin every 3 months</td><td>~4%</td><td>can <b>delay fertility</b> up to ~1 yr</td></tr>
+      <tr><td>Vasectomy</td><td>cut <b>ductus deferens</b></td><td>&lt;1%</td><td>permanent; simpler than tubal ligation</td></tr>
+    </table>
+
+    <h2>Case answers</h2>
+    <table class="small">
+      <tr><td><b>a</b> Stacy: no hormones, 5+ years</td><td><b>Copper IUD</b>: hormone-free, &gt;99%, lasts 10+ yr</td></tr>
+      <tr><td><b>b</b> Leslie: breastfeeding, no condoms</td><td><b>Copper IUD</b> (or progestin-only); avoid estrogen, which reduces milk</td></tr>
+      <tr><td><b>c</b> Greg, 43, no kids wanted, dating</td><td><b>Vasectomy + condoms</b> (STI protection)</td></tr>
+      <tr><td><b>d</b> Monique: forgets pills, baby in ~1 yr</td><td><b>IUD or implant</b>; fertility returns fast. Not Depo (delays fertility)</td></tr>
+      <tr><td><b>e</b> Leticia &amp; Robert: done having kids</td><td><b>Vasectomy</b> (simpler, safer) or tubal ligation</td></tr>
+      <tr><td><b>f</b> Alex: many partners</td><td><b>Condoms every time + IUD/implant</b> + regular STI testing</td></tr>
+    </table>
+    <p class="small"><b>What a physician considers:</b> age; health (clotting, smoking, BP, breastfeeding); future fertility plans; STI risk; how reliably they'll use it; cost/insurance; hormone preference; side effects; partner's preferences.</p>
+
+    <h2>What-ifs</h2>
+    <ul class="small">
+      <li><b>Why testes hang outside:</b> spermatogenesis needs 2&ndash;3 &deg;C below core. Cremaster + dartos muscles move/wrinkle the scrotum; <b>pampiniform plexus</b> cools arterial blood (countercurrent).</li>
+      <li><b>Cryptorchidism</b> (undescended): too warm &rarr; no sperm (infertile) but testosterone still made; &uarr; testicular cancer risk.</li>
+      <li><b>After vasectomy:</b> semen volume ~unchanged (&gt;95% comes from glands beyond the cut); sperm still made, then reabsorbed; testosterone (enters blood from Leydig cells) and erections normal.</li>
+    </ul>
+  </div>
+  </div>
+  <div class="foot"><span>8 &middot; Reproductive system</span><b>17</b></div>
+</section>
+
+<!-- ================= PAGE 18: FERTILIZATION & DEVELOPMENT ================= -->
+<section class="page c9">
+  <div class="band b9"><h1>9 &middot; Fertilization &amp; development</h1><span class="sub">cortical reaction &middot; cleavage &middot; blastocyst &middot; homologues &middot; germ layers</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Fertilization &amp; the cortical reaction</h2>
+    <svg width="362" height="132" viewBox="0 0 362 132">
+      <circle cx="80" cy="66" r="56" fill="#eaf2f8" stroke="#85c1e9" stroke-width="7"/>
+      <circle cx="80" cy="66" r="48" fill="#fdf2e9" stroke="#ca6f1e" stroke-width="1"/>
+      <circle cx="80" cy="66" r="12" fill="#d2b4de"/>
+      <g fill="#ca6f1e"><circle cx="80" cy="22" r="3"/><circle cx="111" cy="33" r="3"/><circle cx="124" cy="66" r="3"/><circle cx="111" cy="99" r="3"/><circle cx="80" cy="110" r="3"/><circle cx="49" cy="99" r="3"/><circle cx="49" cy="33" r="3"/></g>
+      <g stroke="#ca6f1e" stroke-width="1.2"><line x1="111" y1="99" x2="120" y2="108"/><line x1="80" y1="110" x2="80" y2="121"/><line x1="49" y1="99" x2="40" y2="108"/></g>
+      <path d="M2 66 C 10 60, 14 72, 22 66" stroke="#333" stroke-width="1.5" fill="none"/><ellipse cx="28" cy="66" rx="6" ry="4" fill="#5d6d7e"/>
+      <path d="M36 52 Q 60 40 80 46" stroke="#a93226" stroke-dasharray="3 2" fill="none"/>
+      <text x="44" y="44" font-size="8.5" fill="#a93226" font-weight="700">Ca&#178;&#8314; wave</text>
+      <g font-size="9" fill="#111">
+        <text x="146" y="12" font-weight="700">steps (in order):</text>
+        <text x="146" y="26">1 sperm pushes through corona radiata</text>
+        <text x="146" y="38">2 binds <tspan fill="#2471a3" font-weight="700">zona pellucida</tspan> (blue ring) &rarr;</text>
+        <text x="156" y="49">acrosome reaction: enzymes digest path</text>
+        <text x="146" y="61">3 one sperm fuses; its nucleus enters</text>
+        <text x="146" y="73">4 <tspan font-weight="700">Ca&#178;&#8314;</tspan> released from egg ER in a wave</text>
+        <text x="146" y="85">5 <tspan fill="#ca6f1e" font-weight="700">cortical granules</tspan> exocytose:</text>
+        <text x="156" y="96"><tspan font-weight="700">proteases</tspan> clip sperm receptors off zona;</text>
+        <text x="156" y="107"><tspan font-weight="700">peroxidases</tspan> cross-link/harden it</text>
+        <text x="146" y="119">6 = fertilization membrane: <tspan font-weight="700">block to</tspan></text>
+        <text x="156" y="130"><tspan font-weight="700">polyspermy</tspan>; egg finishes meiosis II</text>
+      </g>
+    </svg>
+
+    <h3>Spermicide argument (use the lab's own evidence)</h3>
+    <p class="small">Pick the chemical that worked best in your lab and argue with data: <b>treated vs untreated control</b> under the microscope; measure <b>% sperm still moving</b> and <b>% eggs forming a fertilization membrane</b>; repeated trials; a <b>range of concentrations</b> (dose&ndash;response); how fast it acted. Explain why: sperm need a slightly alkaline environment; low pH immobilizes/kills them. Address safety (acid irritates vaginal tissue).</p>
+    <div class="fix">Your answer used "lemon juice is used in Nigeria" as evidence. That's folk use, not proof, and lemon juice is not a safe or proven contraceptive. The question wants <b>your experiment's data</b>.</div>
+
+    <h2>Cleavage &rarr; implantation (number in order)</h2>
+    <div class="chain" style="text-align:center"><b>1 zygote &rarr; 2 two-cell &rarr; 3 eight-cell &rarr; 4 morula &rarr; 5 blastocyst &rarr; 6 implantation begins (~day 6&ndash;7)</b></div>
+    <table class="small">
+      <tr><td><b>Number of cells</b></td><td>doubles with each division (1 &rarr; 2 &rarr; 4 &rarr; 8 &hellip;)</td></tr>
+      <tr><td><b>Size of each cell</b></td><td><b>gets smaller</b> each division</td></tr>
+      <tr><td><b>Overall volume</b></td><td>stays about the same (no growth inside the zona pellucida)</td></tr>
+    </table>
+    <div class="fix">One copy said the cells "stay the same size". They get <b>smaller</b> (same total volume split among more cells).</div>
+
+    <h2>Blastocyst (model or sketch)</h2>
+    <svg width="362" height="116" viewBox="0 0 362 116">
+      <circle cx="62" cy="58" r="52" fill="#fef9e7" stroke="#b9770e" stroke-width="7"/>
+      <g fill="#b9770e"><circle cx="62" cy="6" r="2"/><circle cx="114" cy="58" r="2"/><circle cx="62" cy="110" r="2"/><circle cx="10" cy="58" r="2"/><circle cx="99" cy="21" r="2"/><circle cx="99" cy="95" r="2"/><circle cx="25" cy="95" r="2"/><circle cx="25" cy="21" r="2"/></g>
+      <path d="M30 26 C 40 14, 84 14, 94 26 C 88 46, 36 46, 30 26 Z" fill="#a569bd"/>
+      <g fill="#6c3483"><circle cx="48" cy="28" r="3"/><circle cx="62" cy="24" r="3"/><circle cx="76" cy="28" r="3"/><circle cx="56" cy="36" r="3"/><circle cx="70" cy="36" r="3"/></g>
+      <g stroke="#333" stroke-width=".8"><line x1="80" y1="32" x2="130" y2="18"/><line x1="112" y1="72" x2="130" y2="52"/><line x1="62" y1="74" x2="130" y2="88"/></g>
+      <g font-size="9.1" fill="#111">
+        <text x="132" y="16"><tspan font-weight="700">inner cell mass</tspan> (embryoblast) &rarr;</text><text x="132" y="27">becomes the <tspan font-weight="700">embryo</tspan></text>
+        <text x="132" y="50"><tspan font-weight="700">trophoblast</tspan> (outer ring) &rarr; invades</text><text x="132" y="61">endometrium, forms embryonic part of</text><text x="132" y="72">placenta, secretes <tspan font-weight="700">hCG</tspan></text>
+        <text x="132" y="90"><tspan font-weight="700">blastocyst cavity</tspan> (blastocoel),</text><text x="132" y="101">fluid-filled</text>
+      </g>
+    </svg>
+    <p class="small"><b>Implantation model:</b> uterine wall &rarr; endometrium &rarr; inner cell mass &rarr; trophoblast &rarr; blastocyst cavity. The ICM side faces the endometrium.</p>
+    <h2>Sperm-count study (Levine et al.)</h2>
+    <p class="small">Unselected Western men (N. America, Europe, Australia): <b>99 &rarr; 47 million/mL from 1973 to 2011 = &minus;52.4%</b> (~1.4%/yr), no leveling off. Fertile Western men declined less; other regions showed no significant decline (less data). <b>Correlation, not cause.</b> Proposed causes: endocrine-disrupting chemicals (BPA, phthalates, pesticides), obesity, smoking, diet, heat, stress. <b>Graph: p. 19.</b></p>
+  </div>
+  <div class="col">
+    <h2>Homologues (same embryonic tissue)</h2>
+    <table>
+      <tr><th>Male</th><th>Female</th><th>Embryonic origin</th></tr>
+      <tr><td>penis (glans)</td><td>clitoris</td><td>genital tubercle</td></tr>
+      <tr><td>testes</td><td>ovaries</td><td>gonadal ridge</td></tr>
+      <tr><td>bulbourethral gland</td><td>Bartholin (greater vestibular) gland</td><td>urogenital sinus</td></tr>
+      <tr><td>prostate</td><td>Skene (paraurethral) gland</td><td>urogenital sinus</td></tr>
+      <tr><td>scrotum</td><td>labia majora</td><td>labioscrotal swellings</td></tr>
+    </table>
+    <p class="small"><b>Why homologous:</b> each pair develops from the same embryonic tissue and does a similar job (erectile + arousal; gamete + hormone production; lubricating mucus; fluid near urethra; covering/protection).</p>
+    <div class="tip">Jorrel's daughter: the prostate's homologue is the <b>Skene gland</b>, so it might be underdeveloped, giving less lubricating and antimicrobial secretion near the urethra and maybe more urinary irritation or infection.</div>
+
+    <h2>Germ layers</h2>
+    <table>
+      <tr><th>Layer</th><th>Forms</th></tr>
+      <tr><td><b>Ectoderm</b> (outer)</td><td>nervous system (neurons, astrocytes, Schwann cells), epidermis (keratinocytes), hair, nails, melanocytes</td></tr>
+      <tr><td><b>Mesoderm</b> (middle)</td><td>all muscle, bone, cartilage, blood (RBC, WBC, platelets), fat, connective tissue, heart, vessels, kidney tubules, gonads</td></tr>
+      <tr><td><b>Endoderm</b> (inner)</td><td>lining of GI + respiratory tracts (enterocytes, goblet cells, alveolar cells), liver (hepatocytes), pancreas (beta, acinar), thyroid follicular cells, <b>bladder lining</b></td></tr>
+    </table>
+    <p class="small"><b>Lineage (differentiation):</b> embryonic stem cell &rarr; germ layer &rarr; stem/progenitor cell &rarr; immature cell &rarr; mature cell. <b>Your cell, bladder epithelial cell:</b> embryonic stem cell &rarr; <b>endoderm</b> &rarr; urogenital sinus &rarr; urothelial basal cell &rarr; mature urothelial (transitional) cell; function: stretchy, waterproof lining.</p>
+
+    <h2>Pregnancy terms (fill-in answers)</h2>
+    <table class="small">
+      <tr><td>3 time periods</td><td><b>trimesters</b></td><td>average length</td><td><b>40 weeks</b> (gestation)</td></tr>
+      <tr><td>events of childbirth</td><td><b>labor</b></td><td>1st stage of labor</td><td><b>dilation</b> (to 10 cm)</td></tr>
+      <tr><td>placenta + membranes</td><td><b>afterbirth</b></td><td>twins from one egg</td><td><b>identical</b></td></tr>
+      <tr><td>implants outside uterus</td><td><b>ectopic</b></td><td>loss before 20 wk</td><td><b>miscarriage</b></td></tr>
+      <tr><td>enzymes in sperm cap</td><td><b>acrosome</b></td><td>hormone triggering labor</td><td><b>oxytocin</b></td></tr>
+      <tr><td>fusion of nuclei</td><td><b>fertilization</b></td><td>diploid cell formed</td><td><b>zygote</b></td></tr>
+      <tr><td>rapid mitotic divisions</td><td><b>cleavage</b></td><td>baby after 8 weeks</td><td><b>fetus</b></td></tr>
+      <tr><td>~7 days after ovulation</td><td><b>implantation</b></td><td>pregnancy-test hormone</td><td><b>hCG</b></td></tr>
+      <tr><td>delivers O&#8322; + nutrients</td><td><b>placenta</b></td><td>fluid sac</td><td><b>amnion</b></td></tr>
+      <tr><td>cord to placenta</td><td><b>umbilical</b></td><td>conception &rarr; birth</td><td><b>gestation</b></td></tr>
+    </table>
+    <div class="fix">#13 was blank: rapid mitotic divisions = <b>cleavage</b>.</div>
+    <p class="small"><b>Labor = positive feedback:</b> baby's head stretches cervix &rarr; hypothalamus &rarr; posterior pituitary releases <b>oxytocin</b> &rarr; stronger contractions &rarr; more stretch &hellip; until birth. Stages: 1 dilation, 2 expulsion (baby), 3 placental. <b>Twins:</b> fraternal (dizygotic) = 2 oocytes + 2 sperm, can differ in sex, own placentas; identical (monozygotic) = 1 zygote splits, same genes + sex, usually share a placenta.</p>
+
+  </div>
+  </div>
+  <div class="foot"><span>9 &middot; Fertilization &amp; development</span><b>18</b></div>
+</section>
+
+<!-- ================= PAGE 19: LINE GRAPHS ================= -->
+<section class="page c0 tg">
+  <div class="band b0"><h1>Graphs 1: change over time (line graphs)</h1><span class="sub">copy the format: title &middot; x = time &middot; axis labels + units &middot; even scale &middot; legend</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Egg osmosis (Lab 3)</h2>
+    <div id="g_egg" class="chart"></div>
+    <p class="small"><b>Type:</b> line (change over time). <b>x</b> = Time (min), 0&ndash;60 by 15. <b>y</b> = Change in mass (g), <b>include negatives</b> (&minus;3 to +4 by 1) and draw the 0 line. Plot <b>change</b>, not raw mass (eggs started at different masses). <b>Read it:</b> lines above 0 = water entered (hypotonic); below 0 = water left (hypertonic); the unknown sits between 0% and 4%.</p>
+
+    <h2>Blood glucose after milk (Lab 3)</h2>
+    <div id="g_glu" class="chart"></div>
+    <p class="small"><b>Type:</b> line. <b>x</b> = Time (min). <b>y</b> = Blood glucose (mg/dL), 80&ndash;170 by 10. Starting at 80 is fine because every value is above 80; <b>write "y-axis starts at 80"</b> or draw a break mark. <b>Read it:</b> four lines climb 33&ndash;57 mg/dL (persistent); three stay flat or fall (nonpersistent).</p>
+  </div>
+  <div class="col">
+    <h2>Hydrogen breath test (Lab 3)</h2>
+    <div id="g_h2" class="chart"></div>
+    <p class="small"><b>Type:</b> line. <b>x</b> = Time (min), 0&ndash;120 by 30. <b>y</b> = Breath hydrogen (ppm), 0&ndash;40 by 5. <b>Read it:</b> Dan and Cindy jump after 60 min (lactose reached the colon) = nonpersistent; Lisa and Brian stay under 10 ppm = persistent.</p>
+    <div class="fix">Your hand-drawn H&#8322; graph had <b>no y-axis label</b> and an uneven scale. Label it "Breath hydrogen (ppm)" with equal steps.</div>
+
+    <h2>Sperm-count decline (Lab 9)</h2>
+    <div id="g_sperm" class="chart"></div>
+    <p class="small"><b>Type:</b> line. <b>x</b> = Year of sample collection (1970&ndash;2015). <b>y</b> = Sperm concentration (million/mL), 0&ndash;110. Points are the start, end and trend from Levine et al. (unselected Western men). <b>Read it:</b> 99 &rarr; 47 million/mL = &minus;52.4% over 38 years, no leveling off.</p>
+
+    <h2>Plotting by hand in 4 minutes</h2>
+    <ol class="small">
+      <li>Find the <b>smallest and largest</b> value. Range &divide; number of grid lines &rarr; round up to an easy step (1, 2, 5, 10, 20, 25).</li>
+      <li>Write the title first, then both axis labels <b>with units</b>.</li>
+      <li>Number the axes with <b>equal steps</b>.</li>
+      <li>Plot each series with a different color or symbol; connect with a ruler.</li>
+      <li>Draw the <b>legend</b>. Double-check one point per line against the table.</li>
+    </ol>
+  </div>
+  </div>
+  <div class="foot"><span>Graphs</span><b>19</b></div>
+</section>
+
+<!-- ================= PAGE 20: BAR GRAPHS ================= -->
+<section class="page c0 tg">
+  <div class="band b0"><h1>Graphs 2: categories (bar graphs)</h1><span class="sub">stress HR/BP &middot; buffer test &middot; grouped bars with a key</span></div>
+  <div class="cols">
+  <div class="col">
+    <h2>Your push-up data: heart rate (Lab 1)</h2>
+    <div id="g_hr" class="chart"></div>
+    <p class="small"><b>Type:</b> bar (separate conditions). <b>x</b> = condition. <b>y</b> = Heart rate (beats/min), 0&ndash;140 by 20. <b>Average the group</b> before graphing; one bar per condition, not one per person.</p>
+
+    <h2>Your push-up data: blood pressure (Lab 1)</h2>
+    <div id="g_bp" class="chart"></div>
+    <p class="small"><b>y</b> = Blood pressure (mm Hg), 0&ndash;160 by 20. Systolic + diastolic share units, so they can share a graph (grouped bars + key).</p>
+    <div class="fix">Your hand-drawn graph put bpm and mm Hg on <b>one</b> y-axis. Different units need <b>separate graphs</b> (as here) or two labeled y-axes.</div>
+
+    <h2>Buffer test (Lab 3), expected result</h2>
+    <div id="g_buf" class="chart"></div>
+    <p class="small"><b>Type:</b> grouped bar (2 samples &times; before/after). <b>y</b> = pH (0&ndash;8). Plasma barely changes (buffered by HCO&#8323;&minus;); water drops (no buffer).</p>
+  </div>
+  <div class="col">
+    <h2>Stress protocols: heart rate (practice data)</h2>
+    <div id="g_shr" class="chart"></div>
+    <p class="small"><b>Type:</b> grouped bar: <b>3 bars per stressor</b> (before / during / 5 min after) + key. <b>x</b> = Stressor. <b>y</b> = Heart rate (beats/min). Exercise gives the biggest rise; every stressor recovers toward baseline afterward.</p>
+
+    <h2>Stress protocols: systolic BP (practice data)</h2>
+    <div id="g_sbp" class="chart"></div>
+    <p class="small"><b>y</b> = Systolic BP (mm Hg). Note the <b>orthostatic dip</b> (118 &rarr; 108): standing pools blood in the legs before baroreceptors correct it. Cold raises BP through sympathetic vasoconstriction.</p>
+    <p class="small" style="color:#555">Practice data are sample numbers from the study site, not a real class. If the station gives you its own numbers, use the same layout.</p>
+
+    <h2>Interpreting any graph: sentence frame</h2>
+    <div class="tip">"[Series] increased from __ to __ [units] between __ and __ [time/condition], while [other series] stayed between __ and __. This shows ___, because ___ [mechanism from the lab page]."</div>
+    <p class="small"><b>Other comparisons to mention:</b> the biggest change, when it started (e.g. "after 60 min"), whether it leveled off, and any value that doesn't fit (likely error).</p>
+  </div>
+  </div>
+  <div class="foot"><span>Graphs</span><b>20</b></div>
+</section>
+
+<script>
+window.CHARTS = [
+  ['g_egg', {type:'line', title:'Change in Egg Mass Over Time in Salt Solutions', xlabel:'Time (min)', ylabel:'Change in mass (g)', xs:[0,15,30,45,60], ymin:-3, ymax:4, ystep:1, h:200,
+    series:[{name:'0% (DI water)',color:'#1f618d',vals:[0,1.6,2.5,3.0,3.8]},{name:'4% salt',color:'#1e8449',vals:[0,0.7,1.0,1.3,1.5]},{name:'20% salt',color:'#c0392b',vals:[0,-1.3,-2.0,-2.0,-1.9]},{name:'Unknown',color:'#7d3c98',dash:'5 3',vals:[0,1.5,1.8,2.2,2.3]}]}],
+  ['g_glu', {type:'line', title:'Blood Glucose After Drinking 1 L of Milk', xlabel:'Time after drinking milk (min)', ylabel:'Blood glucose (mg/dL)', xs:[0,15,30,45,60], ymin:80, ymax:170, ystep:10, h:215,
+    series:[{name:'Spencer W.',color:'#111',vals:[117,128,146,160,152]},{name:'Peter',color:'#1f618d',vals:[97,111,135,154,143]},{name:'Sarah',color:'#7d3c98',vals:[108,116,129,141,139]},{name:'Michael',color:'#17a589',vals:[94,109,128,143,140]},{name:'Rachel',color:'#c0392b',dash:'5 3',vals:[96,99,105,101,98]},{name:'Katherine',color:'#d35400',dash:'5 3',vals:[95,97,99,101,102]},{name:'Arthur',color:'#7f8c8d',dash:'5 3',vals:[97,96,94,83,88]}]}],
+  ['g_h2', {type:'line', title:'Breath Hydrogen After Drinking Milk', xlabel:'Time after drinking milk (min)', ylabel:'Breath hydrogen (ppm)', xs:[0,30,60,90,120], ymin:0, ymax:40, ystep:5, h:200,
+    series:[{name:'Lisa',color:'#1f618d',vals:[5,6,9,8,5]},{name:'Dan',color:'#c0392b',vals:[4,9,8,29,35]},{name:'Cindy',color:'#7d3c98',vals:[6,8,10,31,32]},{name:'Brian',color:'#1e8449',vals:[4,7,6,9,6]}]}],
+  ['g_sperm', {type:'line', title:'Sperm Concentration, Unselected Western Men', xlabel:'Year of sample collection', ylabel:'Sperm conc. (million/mL)', xs:[1973,1985,1998,2011], xmin:1970, xmax:2015, xticks:[1970,1980,1990,2000,2010], ymin:0, ymax:110, ystep:10, h:200,
+    legendW:100, series:[{name:'Unselected Western',color:'#34495e',width:2.5,vals:[99,83,65,47]}]}],
+  ['g_hr', {type:'bar', title:'Heart Rate During Push-up Sets', xlabel:'Condition', ylabel:'Heart rate (beats/min)', groups:['Baseline','Set 1\n(15 push-ups)','Set 2\n(15 push-ups)','Set 3\n(15 push-ups)'], ymin:0, ymax:140, ystep:20, h:196, valueLabels:true, legendW:70,
+    series:[{name:'Heart rate',color:'#a93226',vals:[82,104,109,118]}]}],
+  ['g_bp', {type:'bar', title:'Blood Pressure During Push-up Sets', xlabel:'Condition', ylabel:'Blood pressure (mm Hg)', groups:['Baseline','Set 1','Set 2','Set 3'], ymin:0, ymax:160, ystep:20, h:190, valueLabels:true, legendW:70,
+    series:[{name:'Systolic',color:'#1f618d',vals:[123,120,141,127]},{name:'Diastolic',color:'#85c1e9',vals:[81,75,84,84]}]}],
+  ['g_buf', {type:'bar', title:'pH Before and After Adding Acid', xlabel:'Sample', ylabel:'pH', groups:['Blood plasma','Distilled water'], ymin:0, ymax:8, ystep:1, h:180, valueLabels:true, legendW:92,
+    series:[{name:'Before HCl',color:'#1f618d',vals:[7.5,6.0]},{name:'After 2 drops',color:'#e67e22',vals:[7.4,4.5]}]}],
+  ['g_shr', {type:'bar', title:'Mean Heart Rate Before, During and After Stressors', xlabel:'Stressor', ylabel:'Heart rate (beats/min)', groups:['Exercise','Cold (ice water)','Mental (math)'], ymin:0, ymax:140, ystep:20, h:205, valueLabels:true, legendW:76,
+    series:[{name:'Before',color:'#aab7b8',vals:[72,72,72]},{name:'During',color:'#a93226',vals:[124,86,90]},{name:'5 min after',color:'#f1948a',vals:[84,75,76]}]}],
+  ['g_sbp', {type:'bar', title:'Mean Systolic BP Before, During and After Stressors', xlabel:'Stressor', ylabel:'Systolic BP (mm Hg)', groups:['Exercise','Cold (ice water)','Orthostatic'], ymin:0, ymax:160, ystep:20, h:205, valueLabels:true, legendW:76,
+    series:[{name:'Before',color:'#aab7b8',vals:[118,118,118]},{name:'During',color:'#1f618d',vals:[152,138,108]},{name:'5 min after',color:'#85c1e9',vals:[124,121,119]}]}]
+];
+</script>
+
+<!-- ================= PAGE 21: GLOSSARY ================= -->
+<section class="page c0 tz">
+  <div class="band b0"><h1>Key terms A&ndash;Z</h1><span class="sub">number = page with the details</span></div>
+  <div class="glos">
+    <p><b>Acinar cells</b>: exocrine pancreas cells; digestive enzymes into duct. 2, 13</p>
+    <p><b>Acidosis / alkalosis</b>: blood pH below 7.35 / above 7.45. 6</p>
+    <p><b>Acrosome</b>: enzyme cap on sperm head; digests path through zona. 16, 18</p>
+    <p><b>ACTH</b>: anterior pituitary hormone &rarr; cortisol from zona fasciculata. 3</p>
+    <p><b>ADH</b>: from hypothalamus via posterior pituitary; aquaporins &rarr; water reabsorbed. 3, 9</p>
+    <p><b>Afferent / efferent</b>: carrying toward / away (lymph node vessels; glomerular arterioles). 4, 14</p>
+    <p><b>Agglutination</b>: RBC clumping when antibodies bind surface antigens. 4</p>
+    <p><b>Aldosterone</b>: zona glomerulosa; kidneys keep Na&#8314; + water, lose K&#8314;. 2, 14</p>
+    <p><b>Ampulla</b>: wide part of uterine tube; fertilization site. 16</p>
+    <p><b>Antigen / antibody</b>: triggers immune response / plasma-cell protein that binds one antigen. 4</p>
+    <p><b>Antrum</b>: fluid space in secondary/Graafian follicle. 16</p>
+    <p><b>Arcuate artery</b>: arches over pyramid base, between interlobar and cortical radiate. 14</p>
+    <p><b>Baroreceptors</b>: BP sensors in carotid sinus + aortic arch. 3</p>
+    <p><b>Benedict's reagent</b>: blue = no sugar &rarr; green/yellow/orange/brick red = sugar. 12</p>
+    <p><b>Bicarbonate (HCO&#8323;&minus;)</b>: main blood buffer; binds H&#8314;. 6</p>
+    <p><b>Bile</b>: made by hepatocytes, stored in gallbladder; salts emulsify fat. 13</p>
+    <p><b>Bilirubin</b>: pigment from hemoglobin breakdown; jaundice when bile blocked. 8, 13</p>
+    <p><b>Blastocyst</b>: inner cell mass + trophoblast + cavity; implants day 6&ndash;7. 18</p>
+    <p><b>Brush border</b>: microvilli with lactase, maltase, sucrase. 7, 13</p>
+    <p><b>Calcitonin / PTH</b>: lowers / raises blood Ca&#178;&#8314;. 3</p>
+    <p><b>Calyx (minor, major)</b>: cups collecting urine from papillae &rarr; pelvis. 14</p>
+    <p><b>Casts</b>: protein molds of tubules; prove kidney origin. 9</p>
+    <p><b>CCK</b>: duodenal hormone; gallbladder contracts, pancreatic enzymes. 12</p>
+    <p><b>Chief cells</b>: parathyroid (PTH) or stomach (pepsinogen). 2, 11</p>
+    <p><b>Chylomicron / chyle</b>: fat particle / milky lymph in lacteals. 5, 13</p>
+    <p><b>Cisterna chyli</b>: sac where lumbar + intestinal trunks start the thoracic duct. 5</p>
+    <p><b>Cleavage</b>: rapid mitosis; more, smaller cells, same total size. 18</p>
+    <p><b>Colloid</b>: thyroglobulin inside thyroid follicles. 2</p>
+    <p><b>Corpus luteum / albicans</b>: post-ovulation follicle (progesterone) / its scar. 16</p>
+    <p><b>Cortical reaction</b>: Ca&#178;&#8314; &rarr; cortical granules harden zona; blocks polyspermy. 18</p>
+    <p><b>Cortisol</b>: zona fasciculata; raises glucose, suppresses inflammation. 3</p>
+    <p><b>Crenation / hemolysis</b>: cell shrinks (hypertonic) / bursts (hypotonic). 6</p>
+    <p><b>Denature</b>: heat/pH destroys enzyme shape and active site permanently. 12</p>
+    <p><b>Detrusor</b>: bladder wall smooth muscle. 15</p>
+    <p><b>Diabetes insipidus / mellitus</b>: no ADH effect (dilute, low SG) / no insulin effect (glucose, high SG). 9</p>
+    <p><b>Ductus (vas) deferens</b>: epididymis &rarr; ejaculatory duct; cut in vasectomy. 16</p>
+    <p><b>Ectoderm / mesoderm / endoderm</b>: outer / middle / inner germ layer. 18</p>
+    <p><b>Ectopic pregnancy</b>: implantation outside uterus, usually tube. 16</p>
+    <p><b>Edema / lymphedema</b>: tissue swelling / from blocked lymph drainage. 4, 5</p>
+    <p><b>Emulsification</b>: bile salts split fat into droplets for lipase. 12</p>
+    <p><b>Endocrine / exocrine</b>: hormones into blood (ductless) / secretions through ducts. 2</p>
+    <p><b>Enteropeptidase</b>: brush-border enzyme activating trypsinogen. 12</p>
+    <p><b>Erythropoietin (EPO)</b>: kidney hormone for RBC production. 14</p>
+    <p><b>Fimbriae</b>: fringe of uterine tube that sweeps in the oocyte. 16</p>
+    <p><b>First-pass metabolism</b>: absorbed drugs pass the liver first (codeine &rarr; morphine). 13</p>
+    <p><b>Follicle (thyroid / ovarian)</b>: colloid + follicular cells / oocyte + granulosa. 2, 16</p>
+    <p><b>Germinal center</b>: center of lymph follicle where B cells divide. 4</p>
+    <p><b>Glomerulus</b>: capillary tuft in Bowman capsule; filtration; cortex only. 15</p>
+    <p><b>GnRH</b>: hypothalamic hormone &rarr; FSH, LH (buserelin = agonist). 3</p>
+    <p><b>Goblet cells</b>: mucus cells; many in large intestine. 11, 13</p>
+    <p><b>Granulosa cells</b>: follicle cells around oocyte; estrogen. 2, 16</p>
+    <p><b>hCG</b>: trophoblast hormone; keeps corpus luteum; pregnancy test. 18</p>
+    <p><b>Hematuria / pyuria</b>: blood / white cells (pus) in urine. 8</p>
+    <p><b>Hepatic portal vein</b>: nutrient-rich blood from gut to liver. 13</p>
+    <p><b>Herd immunity</b>: enough immune people that a pathogen can't spread. 5</p>
+    <p><b>Hilum</b>: notch where vessels/ducts enter or leave an organ. 4, 14</p>
+    <p><b>Homologues</b>: male/female parts from same embryonic tissue. 18</p>
+    <p><b>Hydronephrosis</b>: swollen pelvis/calyces behind a blockage. 15</p>
+    <p><b>Hyponatremia</b>: low plasma Na&#8314;; cells (brain) swell. 6</p>
+    <p><b>Hypo-/iso-/hypertonic</b>: less / same / more solute than the cell. 6</p>
+    <p><b>Inner cell mass</b>: blastocyst cells that become the embryo. 18</p>
+    <p><b>Interstitial fluid</b>: fluid between cells; excess becomes lymph. 5</p>
+    <p><b>Intrinsic factor</b>: parietal cells; needed for B12 absorption. 11</p>
+    <p><b>Islets of Langerhans</b>: pale endocrine clusters (alpha glucagon, beta insulin). 2</p>
+    <p><b>Ketonuria</b>: ketones in urine; fat being burned. 8</p>
+    <p><b>Kupffer cells</b>: liver macrophages in sinusoids. 13</p>
+    <p><b>Lacteal</b>: lymph capillary in a villus; absorbs fat. 4, 13</p>
+    <p><b>Lactase persistence</b>: keeping lactase after weaning; glucose rises, H&#8322; flat. 7</p>
+    <p><b>Leydig cells</b>: between seminiferous tubules; testosterone. 2, 16</p>
+    <p><b>LH surge</b>: triggers ovulation (~day 14). 17</p>
+    <p><b>Meiosis / mitosis</b>: 4 different haploid gametes / 2 identical diploid cells. 17</p>
+    <p><b>Metastasis</b>: cancer spreading to another site, often via lymph. 4, 5</p>
+    <p><b>Morula</b>: solid ball of cells before blastocyst. 18</p>
+    <p><b>Negative / positive feedback</b>: output shuts off / strengthens its own stimulus. 3</p>
+    <p><b>Nephron</b>: capsule &rarr; PCT &rarr; loop &rarr; DCT &rarr; collecting duct. 15</p>
+    <p><b>Nitrite</b>: strip test for bacteria (with leukocytes = UTI). 8</p>
+    <p><b>Nondisjunction</b>: chromosomes fail to separate in meiosis. 17</p>
+    <p><b>Osmosis</b>: water across a membrane toward more solute. 6</p>
+    <p><b>Oxytocin</b>: labor contractions, milk let-down (positive feedback). 3, 18</p>
+    <p><b>Parietal cells</b>: HCl + intrinsic factor. 11</p>
+    <p><b>Pepsin / pepsinogen</b>: stomach protease, pH 1&ndash;2 / inactive form. 12</p>
+    <p><b>Peristalsis / segmentation</b>: propels one way / mixes back and forth. 11</p>
+    <p><b>Peritubular capillaries</b>: 2nd capillary bed from efferent arteriole. 14</p>
+    <p><b>Peyer patches</b>: lymphoid nodules in the ileum. 4</p>
+    <p><b>Phagocyte</b>: cell that engulfs bacteria/debris. 4</p>
+    <p><b>Phenol red</b>: magenta alkaline, red neutral, yellow acid. 6</p>
+    <p><b>Placenta</b>: exchanges O&#8322;, nutrients, wastes with fetus. 18</p>
+    <p><b>Portal triad</b>: portal vein + hepatic artery + bile ductule at lobule corners. 13</p>
+    <p><b>Primary / secondary lymphatic organs</b>: marrow, thymus / nodes, spleen, tonsils. 4</p>
+    <p><b>Pyelonephritis</b>: bacterial infection of renal pelvis + kidney. 15</p>
+    <p><b>Renal column / pyramid / papilla</b>: cortex between pyramids / medulla cone / its tip. 14</p>
+    <p><b>Renin</b>: from JG cells when kidney BP falls; starts RAAS. 14</p>
+    <p><b>Rugae</b>: stomach folds. 11</p>
+    <p><b>Secretin</b>: acid in duodenum &rarr; bicarbonate from pancreas. 12</p>
+    <p><b>Seminiferous tubules</b>: where sperm are made. 16</p>
+    <p><b>Sertoli cells</b>: nourish developing sperm; inhibin. 16</p>
+    <p><b>Sinusoids</b>: wide leaky liver capillaries. 13</p>
+    <p><b>Specific gravity</b>: urine density vs water; 1.001&ndash;1.030. 8, 9</p>
+    <p><b>Struvite</b>: "coffin lid" crystals, alkaline urine, UTI. 9</p>
+    <p><b>Taeniae coli / haustra</b>: colon muscle bands / pouches. 11</p>
+    <p><b>Thoracic duct</b>: drains all but upper right body &rarr; L subclavian v. 5</p>
+    <p><b>Toxoid</b>: inactivated toxin vaccine (tetanus). 5</p>
+    <p><b>Transitional epithelium</b>: stretchy bladder lining. 15</p>
+    <p><b>Trigone</b>: triangle between ureter openings + urethra. 15</p>
+    <p><b>Trophoblast</b>: outer blastocyst layer; placenta, hCG. 18</p>
+    <p><b>Urochrome</b>: yellow urine pigment. 8</p>
+    <p><b>Vasa recta</b>: capillaries alongside loops in medulla. 14</p>
+    <p><b>Villi / microvilli</b>: finger folds / cell-surface folds; surface area. 13</p>
+    <p><b>Zona pellucida</b>: glycoprotein layer around oocyte. 16, 18</p>
+    <p><b>Zygote</b>: fertilized egg (2n). 17, 18</p>
+  </div>
+  <div class="foot"><span>Glossary</span><b>21</b></div>
+</section>
+
+<script>
+/* ---------- tiny SVG chart helper ---------- */
+function el(tag, attrs, text){ const e=document.createElementNS('http://www.w3.org/2000/svg',tag); for(const k in attrs) e.setAttribute(k,attrs[k]); if(text!==undefined) e.textContent=text; return e; }
+function chart(id, o){
+  const host=document.getElementById(id); if(!host) return;
+  const W=o.w||330, H=o.h||210, L=46, R=o.legendW||78, T=22, B=34;
+  const pw=W-L-R, ph=H-T-B;
+  const s=el('svg',{width:W,height:H,viewBox:`0 0 ${W} ${H}`});
+  s.appendChild(el('text',{x:L+pw/2,y:12,'text-anchor':'middle','font-size':'10.5','font-weight':'700'},o.title));
+  const y=v=>T+ph-(v-o.ymin)/(o.ymax-o.ymin)*ph;
+  for(let v=o.ymin; v<=o.ymax+1e-9; v+=o.ystep){
+    s.appendChild(el('line',{x1:L,x2:L+pw,y1:y(v),y2:y(v),stroke:v===0&&o.ymin<0?'#555':'#ddd','stroke-width':v===0&&o.ymin<0?1:0.7}));
+    s.appendChild(el('text',{x:L-3,y:y(v)+3,'text-anchor':'end','font-size':'8.5'},(Math.round(v*100)/100).toString()));
+  }
+  let xpos;
+  if(o.type==='line'){
+    const xmin=o.xmin??o.xs[0], xmax=o.xmax??o.xs[o.xs.length-1];
+    xpos=v=>L+(v-xmin)/(xmax-xmin)*pw;
+    (o.xticks||o.xs).forEach(v=>{ s.appendChild(el('line',{x1:xpos(v),x2:xpos(v),y1:T+ph,y2:T+ph+3,stroke:'#333'})); s.appendChild(el('text',{x:xpos(v),y:T+ph+12,'text-anchor':'middle','font-size':'8.5'},v)); });
+    o.series.forEach(se=>{
+      const xs=se.xs||o.xs;
+      const d=se.vals.map((v,i)=>(i?'L':'M')+xpos(xs[i]).toFixed(1)+' '+y(v).toFixed(1)).join(' ');
+      s.appendChild(el('path',{d,fill:'none',stroke:se.color,'stroke-width':se.width||1.8,'stroke-dasharray':se.dash||''}));
+      se.vals.forEach((v,i)=>s.appendChild(el('circle',{cx:xpos(xs[i]),cy:y(v),r:2.3,fill:se.color})));
+    });
+  } else {
+    const n=o.groups.length, gw=pw/n, k=o.series.length, bw=Math.min(16,(gw-10)/k);
+    o.groups.forEach((g,gi)=>{
+      const cx=L+gw*gi+gw/2;
+      g.split('\n').forEach((ln,li)=>s.appendChild(el('text',{x:cx,y:T+ph+11+li*9,'text-anchor':'middle','font-size':'8.3'},ln)));
+      o.series.forEach((se,si)=>{
+        const v=se.vals[gi]; const x0=cx-(k*bw)/2+si*bw;
+        const y0=y(Math.max(v,Math.max(o.ymin,0))), y1=y(Math.min(v,Math.max(o.ymin,0)));
+        s.appendChild(el('rect',{x:x0,y:Math.min(y0,y1),width:bw-1.5,height:Math.abs(y1-y0),fill:se.color}));
+        if(o.valueLabels) s.appendChild(el('text',{x:x0+bw/2-0.7,y:y(v)-2,'text-anchor':'middle','font-size':'7'},v));
+      });
+    });
+  }
+  s.appendChild(el('line',{x1:L,x2:L,y1:T,y2:T+ph,stroke:'#111'}));
+  s.appendChild(el('line',{x1:L,x2:L+pw,y1:T+ph,y2:T+ph,stroke:'#111'}));
+  s.appendChild(el('text',{x:L+pw/2,y:H-3,'text-anchor':'middle','font-size':'9.5','font-weight':'600'},o.xlabel));
+  s.appendChild(el('text',{x:11,y:T+ph/2,'text-anchor':'middle','font-size':'9.5','font-weight':'600',transform:`rotate(-90 11 ${T+ph/2})`},o.ylabel));
+  o.series.forEach((se,i)=>{
+    const ly=T+6+i*13, lx=L+pw+8;
+    if(o.type==='line') s.appendChild(el('line',{x1:lx,x2:lx+14,y1:ly,y2:ly,stroke:se.color,'stroke-width':2.2,'stroke-dasharray':se.dash||''}));
+    else s.appendChild(el('rect',{x:lx,y:ly-5,width:11,height:9,fill:se.color}));
+    s.appendChild(el('text',{x:lx+17,y:ly+3,'font-size':'8.5'},se.name));
+  });
+  host.appendChild(s);
+}
+if(window.CHARTS) window.CHARTS.forEach(c=>chart(c[0],c[1]));
+/* ---------- overflow check + single-page view ---------- */
+const over=[];
+document.querySelectorAll('.page').forEach((p,pi)=>{
+  p.querySelectorAll('.col, .page').forEach(c=>{ if(c.scrollHeight>c.clientHeight+1) over.push('p'+(pi+1)+':'+(c.className)+':+'+(c.scrollHeight-c.clientHeight)+'px'); });
+  if(p.scrollHeight>p.clientHeight+1) over.push('p'+(pi+1)+':page:+'+(p.scrollHeight-p.clientHeight)+'px');
+});
+document.body.setAttribute('data-overflow', over.join(' | ')||'NONE');
+document.body.setAttribute('data-pages', document.querySelectorAll('.page').length);
+const m=location.search.match(/p=(\d+)/);
+if(m){ document.querySelectorAll('.page').forEach((p,i)=>{ if(i+1!=m[1]) p.style.display='none'; }); }
+</script>
+</body>
+</html>

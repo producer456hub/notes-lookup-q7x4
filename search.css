@@ -104,3 +104,23 @@ div.ans{margin:4px 0 8px;padding-left:10px;border-left:2px solid var(--pen)}
 .ma .label{margin-bottom:4px}
 .pts{font-size:13px;color:var(--dim);margin:8px 0 0;padding-left:20px}
 @media (min-width:760px){.sbar{top:45px}}
+
+/* exam packet blocks */
+.pk h2{font-size:20px;margin:6px 0 8px}
+.pk h3{font-size:15px;margin:12px 0 4px}
+.pk svg{display:block;max-width:100%;height:auto;background:#fff;border-radius:8px;margin:8px 0;padding:4px}
+.pk table{border-collapse:collapse;margin:8px 0;font-size:14px;max-width:100%}
+.pk td,.pk th{border:1px solid var(--line);padding:4px 7px;vertical-align:top;text-align:left}
+.pk .k{font-weight:700}
+.pk .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pk .chain{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:4px 8px;margin:4px 0}
+.pk .fix,.pk .tip,.pk .data{border-radius:6px;padding:4px 8px;margin:6px 0;font-size:14px;border:1px solid}
+.pk .fix{background:color-mix(in srgb,var(--warn) 12%,transparent);border-color:var(--warn)}
+.pk .fix::before{content:"FIXED: ";font-weight:700;color:var(--warn)}
+.pk .tip{background:color-mix(in srgb,var(--pen) 10%,transparent);border-color:var(--pen)}
+.pk .tip::before{content:"SAY THIS: ";font-weight:700;color:var(--pen)}
+.pk .data{background:var(--okbg);border-color:var(--ok)}
+.pk .data::before{content:"YOUR LAB DATA: ";font-weight:700;color:var(--ok)}
+.pk .foot{display:none}
+.fixed{color:var(--ok)}
+.fixnote{color:var(--warn)}
