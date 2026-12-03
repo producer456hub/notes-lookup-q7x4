@@ -882,7 +882,12 @@
     el.textContent = navigator.onLine ? (saved ? 'SAVED OFFLINE ✓' : 'ONLINE') : (saved ? 'OFFLINE · SAVED COPY' : 'OFFLINE');
   }
   function registerSW() {
-    if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
+    if (!('serviceWorker' in navigator) || location.protocol === 'file:' || location.protocol === 'app:') return;
+    // When an updated version finishes downloading, reload once so the new notes and code show right away.
+    var hadController = !!navigator.serviceWorker.controller, reloaded = false;
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (hadController && !reloaded) { reloaded = true; location.reload(); }
+    });
     navigator.serviceWorker.register('sw.js').then(function () {
       return navigator.serviceWorker.ready;
     }).then(function () {
